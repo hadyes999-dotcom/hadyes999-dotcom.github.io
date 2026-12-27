@@ -643,6 +643,21 @@ dialog[open]{animation:dlgIn .5s cubic-bezier(.16,.84,.3,1)}
 .video-grid figure.v-reel{max-width:420px;justify-self:center;width:100%}
 .video-grid figure.v-reel video{aspect-ratio:9/16!important;max-height:76vh}
 @media(max-width:700px){.video-grid{grid-template-columns:1fr!important}.video-grid figure.v-reel{width:min(88vw,380px)}}
+</style><style>
+/* Final stair composition */
+.video-grid{align-items:start!important;gap:34px 30px!important}
+.video-grid figure{transition:transform .5s ease,box-shadow .5s ease}
+.video-grid figure:nth-child(2){margin-top:96px!important}
+.video-grid figure:nth-child(3){margin-top:-36px!important}
+.video-grid figure:nth-child(4){margin-top:60px!important}
+.video-grid figure:hover{transform:translateY(-6px)}
+.video-grid figcaption{font-size:12.5px!important;opacity:.92}
+@media(max-width:700px){
+ .video-grid{gap:26px!important}
+ .video-grid figure:nth-child(n){margin-top:0!important}
+ .video-grid figure.v-land{width:96%;margin-right:auto!important}
+ .video-grid figure.v-reel{width:min(80vw,360px);margin-left:auto!important;margin-right:0!important}
+}
 </style></head><body>
 <div id="cursor"></div><div id="bar"></div>
 <nav><a href="#top">HADY YOUSEF</a><div><a href="#works">CORE WORK</a><a href="#data">DATA &amp; BI</a><a href="#code">CODE</a><a href="#slides">PRESENTATIONS</a><a href="#design">DESIGN</a><a href="#video">VIDEO</a><a href="#services">SERVICES</a></div><a href="#contact">CONTACT</a></nav><div class="mnav"><a href="#works">WORK</a><a href="#data">DATA</a><a href="#slides">SLIDES</a><a href="#design">DESIGN</a><a href="#video">VIDEO</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a></div>
