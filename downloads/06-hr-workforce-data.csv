@@ -1,0 +1,621 @@
+Employee ID,Employee Name,Department,Job Title,Job Level,Location,Employment Type,Gender,Hire Date,Exit Date,Status,Tenure (years),Exit Reason,Performance Rating,Monthly Salary (EGP)
+EMP-0223,Farah Ali,Customer Support,Support Team Lead,Senior,Cairo HQ,Full-time,Male,2015-11-11,,Active,10.14,,1,41400
+EMP-0441,Rania Ghanem,Customer Support,Quality Specialist,Specialist,Cairo HQ,Full-time,Male,2016-03-31,,Active,9.75,,4,24000
+EMP-0458,Wael Mohamed,Customer Support,Support Team Lead,Specialist,Alexandria,Full-time,Male,2016-04-14,2025-01-07,Left,8.73,Retirement,4,24500
+EMP-0111,Sara Saleh,Customer Support,Support Agent,Specialist,Cairo HQ,Contract,Female,2016-04-16,,Active,9.71,,4,27500
+EMP-0430,Adham Haddad,Customer Support,Support Team Lead,Manager,Cairo HQ,Part-time,Female,2016-09-16,,Active,9.29,,3,56700
+EMP-0527,Passant Wahba,Customer Support,Customer Success Specialist,Senior,Giza,Full-time,Female,2017-01-18,2025-03-11,Left,8.14,Involuntary exit,5,42200
+EMP-0236,Fady Saber,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Female,2017-03-04,2025-12-22,Left,8.80,Retirement,3,27400
+EMP-0129,Seif Mansour,Customer Support,Quality Specialist,Associate,Giza,Full-time,Male,2017-04-24,,Active,8.69,,3,14900
+EMP-0152,Maha Abdelrahman,Customer Support,Customer Success Specialist,Associate,Giza,Full-time,Female,2017-06-06,,Active,8.57,,5,13000
+EMP-0587,Walid Refaat,Customer Support,Quality Specialist,Senior,Giza,Full-time,Male,2018-04-07,2025-03-27,Left,6.97,Resignation,3,30500
+EMP-0567,Ziad Sharaf,Customer Support,Quality Specialist,Specialist,Alexandria,Full-time,Male,2018-09-17,2025-11-19,Left,7.17,Resignation,3,26000
+EMP-0571,Basem Barakat,Customer Support,Customer Success Specialist,Team Lead,Giza,Full-time,Male,2019-04-24,,Active,6.69,,3,39900
+EMP-0407,Hana Mekawy,Customer Support,Customer Success Specialist,Manager,Alexandria,Full-time,Female,2019-06-23,,Active,6.52,,5,64800
+EMP-0415,Dalal Saleh,Customer Support,Customer Success Specialist,Specialist,Cairo HQ,Full-time,Female,2019-07-22,,Active,6.44,,3,25100
+EMP-0594,Mostafa Sharaf,Customer Support,Support Team Lead,Senior,Cairo HQ,Full-time,Male,2019-10-05,,Active,6.24,,2,41700
+EMP-0500,Walid Sobhy,Customer Support,Support Agent,Senior,Alexandria,Full-time,Male,2019-12-11,,Active,6.06,,3,29600
+EMP-0360,Yasmin Mekawy,Customer Support,Support Agent,Specialist,Cairo HQ,Full-time,Male,2020-05-20,,Active,5.62,,2,23800
+EMP-0219,Fady Mostafa,Customer Support,Customer Success Specialist,Senior,Cairo HQ,Contract,Female,2020-05-25,,Active,5.60,,3,35400
+EMP-0403,Youssef Khalil,Customer Support,Support Agent,Senior,Giza,Full-time,Female,2020-06-19,,Active,5.53,,4,32400
+EMP-0476,Nour Sharaf,Customer Support,Support Agent,Team Lead,Alexandria,Contract,Female,2020-06-28,,Active,5.51,,3,40600
+EMP-0606,Sherif Tantawy,Customer Support,Quality Specialist,Associate,Cairo HQ,Full-time,Male,2020-07-08,,Active,5.48,,2,16200
+EMP-0550,Amira Khalil,Customer Support,Support Agent,Specialist,Giza,Full-time,Male,2020-08-21,2025-05-23,Left,4.75,Resignation,3,24600
+EMP-0456,Heba Fathy,Customer Support,Customer Success Specialist,Specialist,Alexandria,Full-time,Male,2020-10-05,,Active,5.24,,2,27900
+EMP-0580,Ahmed Seddik,Customer Support,Support Agent,Associate,Remote,Full-time,Female,2020-10-26,2025-02-26,Left,4.34,Resignation,2,15400
+EMP-0286,Tamer Sobhy,Customer Support,Support Team Lead,Manager,Giza,Full-time,Female,2020-12-10,,Active,5.06,,3,55500
+EMP-0201,Khaled Refaat,Customer Support,Customer Success Specialist,Associate,Cairo HQ,Full-time,Female,2021-01-20,2025-07-28,Left,4.52,Resignation,4,15400
+EMP-0460,Heba Ghanem,Customer Support,Support Team Lead,Senior,Giza,Full-time,Male,2021-01-30,,Active,4.92,,2,40900
+EMP-0232,Ashraf Wahba,Customer Support,Customer Success Specialist,Senior,Alexandria,Full-time,Male,2021-02-04,2025-03-18,Left,4.11,Involuntary exit,1,38700
+EMP-0302,Noha Aziz,Customer Support,Support Team Lead,Senior,Cairo HQ,Full-time,Male,2021-02-24,2025-04-16,Left,4.14,Resignation,3,31500
+EMP-0274,Shereen Elkady,Customer Support,Quality Specialist,Specialist,Cairo HQ,Contract,Female,2021-05-19,,Active,4.62,,2,26700
+EMP-0420,Yasmin Hassan,Customer Support,Support Team Lead,Associate,Cairo HQ,Full-time,Female,2021-08-13,,Active,4.38,,4,16700
+EMP-0317,Samar Rashad,Customer Support,Support Agent,Specialist,Cairo HQ,Full-time,Male,2021-09-18,2025-03-25,Left,3.52,End of contract,2,19000
+EMP-0294,Ramy Kamel,Customer Support,Customer Success Specialist,Associate,Cairo HQ,Full-time,Male,2022-01-15,,Active,3.96,,5,18000
+EMP-0079,Noha Fathy,Customer Support,Customer Success Specialist,Associate,Giza,Full-time,Male,2022-03-09,,Active,3.81,,3,12000
+EMP-0153,Ahmed Mostafa,Customer Support,Customer Success Specialist,Associate,Alexandria,Full-time,Female,2022-04-06,,Active,3.74,,3,15400
+EMP-0266,Rania Abdelrahman,Customer Support,Support Agent,Specialist,Alexandria,Full-time,Male,2022-05-26,2025-03-12,Left,2.80,Resignation,3,21600
+EMP-0411,Laila Tawfik,Customer Support,Customer Success Specialist,Specialist,Alexandria,Full-time,Female,2022-07-15,,Active,3.46,,2,28300
+EMP-0204,Sameh Refaat,Customer Support,Support Agent,Specialist,Cairo HQ,Full-time,Male,2022-07-21,,Active,3.45,,3,25800
+EMP-0138,Samar Elshamy,Customer Support,Support Agent,Senior,Cairo HQ,Contract,Female,2022-10-12,2025-11-29,Left,3.13,End of contract,4,41900
+EMP-0254,Amr Mansour,Customer Support,Support Agent,Associate,Giza,Contract,Male,2022-12-20,,Active,3.03,,4,18100
+EMP-0021,Ziad Kamel,Customer Support,Support Team Lead,Specialist,Alexandria,Full-time,Male,2022-12-22,,Active,3.03,,3,21000
+EMP-0022,Aya Sharaf,Customer Support,Quality Specialist,Specialist,Cairo HQ,Full-time,Male,2022-12-22,,Active,3.03,,5,25100
+EMP-0015,Menna Samy,Customer Support,Support Agent,Senior,Cairo HQ,Part-time,Female,2023-01-16,,Active,2.96,,2,41200
+EMP-0143,Sameh Samy,Customer Support,Customer Success Specialist,Senior,Remote,Full-time,Female,2023-01-16,2025-02-12,Left,2.08,Resignation,2,30100
+EMP-0516,Salma Mikhail,Customer Support,Customer Success Specialist,Senior,Alexandria,Full-time,Female,2023-03-09,,Active,2.81,,4,40800
+EMP-0466,Ziad Tantawy,Customer Support,Support Team Lead,Senior,Cairo HQ,Part-time,Male,2023-03-18,2025-03-08,Left,1.97,Resignation,3,29900
+EMP-0574,Sherif Soliman,Customer Support,Customer Success Specialist,Senior,Giza,Contract,Male,2023-04-06,,Active,2.74,,4,29700
+EMP-0387,Dalal Ali,Customer Support,Support Team Lead,Associate,Cairo HQ,Full-time,Female,2023-05-11,2025-10-21,Left,2.45,Resignation,3,14800
+EMP-0025,Dalal Hassan,Customer Support,Support Team Lead,Director,Cairo HQ,Contract,Female,2023-07-05,,Active,2.49,,5,114000
+EMP-0133,Ahmed Awad,Customer Support,Support Team Lead,Manager,Remote,Contract,Female,2023-07-06,,Active,2.49,,5,51800
+EMP-0499,Mahmoud Hafez,Customer Support,Support Team Lead,Senior,Remote,Full-time,Female,2023-07-06,,Active,2.49,,4,32500
+EMP-0576,Dalia Abdelrahman,Customer Support,Customer Success Specialist,Associate,Cairo HQ,Contract,Female,2023-07-18,,Active,2.46,,5,17200
+EMP-0593,Dalia Mekawy,Customer Support,Support Agent,Senior,Cairo HQ,Full-time,Male,2023-07-27,,Active,2.43,,4,36800
+EMP-0339,Ziad Saleh,Customer Support,Support Agent,Associate,Cairo HQ,Full-time,Female,2023-07-30,2025-11-14,Left,2.29,Resignation,4,15200
+EMP-0479,Samar Farouk,Customer Support,Quality Specialist,Associate,Cairo HQ,Full-time,Female,2023-08-10,2025-03-26,Left,1.63,Resignation,3,17100
+EMP-0330,Reem Mostafa,Customer Support,Quality Specialist,Specialist,Alexandria,Full-time,Male,2023-08-14,,Active,2.38,,4,21200
+EMP-0384,Ghada Lotfy,Customer Support,Support Team Lead,Associate,Giza,Full-time,Female,2023-08-24,,Active,2.35,,3,14600
+EMP-0192,Aya Saber,Customer Support,Quality Specialist,Senior,Cairo HQ,Full-time,Female,2023-08-31,2025-05-30,Left,1.75,Resignation,4,36400
+EMP-0268,Hany Ghanem,Customer Support,Quality Specialist,Specialist,Cairo HQ,Full-time,Male,2023-09-02,,Active,2.33,,5,22200
+EMP-0072,Maha Kamel,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Male,2023-09-11,,Active,2.31,,3,28800
+EMP-0395,Salma Elshamy,Customer Support,Support Agent,Senior,Alexandria,Full-time,Male,2023-09-11,2025-07-30,Left,1.88,Resignation,4,31000
+EMP-0424,Hesham Rizk,Customer Support,Support Team Lead,Specialist,Alexandria,Full-time,Female,2023-09-15,2025-12-13,Left,2.25,Resignation,1,28900
+EMP-0054,Karim Sobhy,Customer Support,Support Agent,Specialist,Cairo HQ,Full-time,Male,2023-09-25,,Active,2.27,,3,24300
+EMP-0080,Seif Hegazy,Customer Support,Customer Success Specialist,Manager,Cairo HQ,Full-time,Male,2023-10-02,,Active,2.25,,3,62500
+EMP-0506,Nadia Fahmy,Customer Support,Quality Specialist,Associate,Alexandria,Full-time,Female,2023-10-09,,Active,2.23,,3,18400
+EMP-0312,Sherif Elkady,Customer Support,Support Agent,Associate,Giza,Full-time,Female,2023-11-23,2025-05-22,Left,1.49,Resignation,4,13800
+EMP-0341,Adham Sharaf,Customer Support,Customer Success Specialist,Specialist,Cairo HQ,Full-time,Male,2023-11-29,,Active,2.09,,2,26200
+EMP-0158,Aya Rizk,Customer Support,Support Team Lead,Manager,Cairo HQ,Full-time,Female,2024-03-03,,Active,1.83,,5,64800
+EMP-0393,Fady Wahba,Customer Support,Support Agent,Team Lead,Alexandria,Part-time,Male,2024-03-13,2025-09-01,Left,1.47,Resignation,3,52800
+EMP-0238,Ahmed Fouad,Customer Support,Quality Specialist,Associate,Cairo HQ,Full-time,Male,2024-03-19,2025-07-06,Left,1.30,Involuntary exit,4,15700
+EMP-0116,Youssef Sharaf,Customer Support,Support Team Lead,Senior,Giza,Contract,Female,2024-04-30,2025-03-04,Left,0.84,Involuntary exit,2,41500
+EMP-0004,Hala Ghanem,Customer Support,Customer Success Specialist,Manager,Giza,Full-time,Female,2024-05-21,,Active,1.61,,3,65000
+EMP-0267,Mostafa Mohamed,Customer Support,Quality Specialist,Senior,Cairo HQ,Full-time,Female,2024-07-03,,Active,1.49,,3,36700
+EMP-0205,Ramy Mohamed,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Female,2024-07-06,,Active,1.49,,3,25400
+EMP-0485,Maha Farouk,Customer Support,Support Team Lead,Manager,Cairo HQ,Full-time,Male,2024-07-20,,Active,1.45,,4,70700
+EMP-0310,Mahmoud Khattab,Customer Support,Support Agent,Senior,Giza,Full-time,Male,2024-08-14,2025-03-30,Left,0.62,End of contract,3,42900
+EMP-0113,Hossam Mohamed,Customer Support,Quality Specialist,Senior,Cairo HQ,Full-time,Male,2024-09-04,2025-01-18,Left,0.37,Involuntary exit,1,31500
+EMP-0114,Amr Awad,Customer Support,Support Agent,Team Lead,Giza,Full-time,Female,2024-11-05,,Active,1.15,,3,43500
+EMP-0331,Maged Mansour,Customer Support,Customer Success Specialist,Specialist,Giza,Full-time,Male,2024-11-05,,Active,1.15,,3,26100
+EMP-0417,Nabil Ali,Customer Support,Quality Specialist,Senior,Cairo HQ,Full-time,Female,2024-11-07,2025-08-21,Left,0.79,Resignation,4,34500
+EMP-0595,Ashraf Elshamy,Customer Support,Support Team Lead,Senior,Cairo HQ,Full-time,Female,2024-12-25,,Active,1.02,,3,39500
+EMP-0488,Samar Gaber,Customer Support,Customer Success Specialist,Team Lead,Cairo HQ,Full-time,Male,2025-01-01,,Active,1.00,,3,49200
+EMP-0438,Amira Mostafa,Customer Support,Support Agent,Senior,Alexandria,Full-time,Female,2025-01-03,,Active,0.99,,2,37000
+EMP-0462,Amr Ibrahim,Customer Support,Customer Success Specialist,Specialist,Remote,Full-time,Female,2025-01-29,,Active,0.92,,3,20000
+EMP-0033,Laila Eissa,Customer Support,Quality Specialist,Associate,Alexandria,Full-time,Female,2025-03-05,,Active,0.82,,2,15800
+EMP-0542,Adel Khalil,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Female,2025-03-17,,Active,0.79,,3,27800
+EMP-0616,Dina Nasser,Customer Support,Customer Success Specialist,Specialist,Cairo HQ,Full-time,Female,2025-03-17,2025-08-22,Left,0.43,Resignation,4,25300
+EMP-0203,Maged Farouk,Customer Support,Customer Success Specialist,Manager,Alexandria,Contract,Male,2025-03-31,,Active,0.75,,3,76100
+EMP-0303,Maha Samy,Customer Support,Support Agent,Associate,Cairo HQ,Full-time,Female,2025-04-03,2025-11-18,Left,0.63,Resignation,4,17400
+EMP-0085,Seif Shawky,Customer Support,Support Agent,Senior,Alexandria,Full-time,Female,2025-04-09,2025-12-13,Left,0.68,Resignation,4,43700
+EMP-0607,Sameh Zaki,Customer Support,Customer Success Specialist,Specialist,Giza,Full-time,Male,2025-04-14,,Active,0.71,,3,20600
+EMP-0071,Ziad Mahmoud,Customer Support,Support Team Lead,Associate,Remote,Full-time,Male,2025-05-05,,Active,0.66,,3,18000
+EMP-0147,Amira Elgammal,Customer Support,Quality Specialist,Specialist,Cairo HQ,Full-time,Female,2025-07-18,2025-10-19,Left,0.25,End of contract,4,21200
+EMP-0092,Karim Elkady,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Male,2025-07-21,,Active,0.45,,3,21400
+EMP-0220,Maged Fathy,Customer Support,Quality Specialist,Specialist,Cairo HQ,Part-time,Female,2025-07-31,,Active,0.42,,4,25600
+EMP-0156,Basem Hegazy,Customer Support,Support Team Lead,Specialist,Cairo HQ,Contract,Male,2025-08-30,,Active,0.34,,3,27800
+EMP-0470,Shereen Ali,Customer Support,Quality Specialist,Manager,Giza,Full-time,Male,2025-09-12,,Active,0.30,,2,56900
+EMP-0475,Amira Mohamed,Customer Support,Quality Specialist,Associate,Alexandria,Full-time,Male,2025-09-19,,Active,0.28,,2,12300
+EMP-0572,Adel Gaber,Customer Support,Support Team Lead,Specialist,Cairo HQ,Full-time,Male,2025-10-20,,Active,0.20,,2,21700
+EMP-0338,Youssef Tawfik,Customer Support,Quality Specialist,Specialist,Alexandria,Full-time,Male,2025-10-26,,Active,0.18,,5,26800
+EMP-0416,Samar Mikhail,Customer Support,Support Team Lead,Manager,Remote,Full-time,Male,2025-11-13,,Active,0.13,,4,71000
+EMP-0240,Laila Gerges,Customer Support,Quality Specialist,Associate,Cairo HQ,Full-time,Male,2025-11-23,,Active,0.10,,3,15400
+EMP-0478,Samar Elmasry,Customer Support,Support Agent,Specialist,Alexandria,Full-time,Female,2025-12-02,,Active,0.08,,4,24600
+EMP-0084,Lobna Tantawy,Customer Support,Quality Specialist,Specialist,Cairo HQ,Full-time,Female,2025-12-19,,Active,0.03,,2,27100
+EMP-0272,Seif Ali,Engineering,QA Engineer,Team Lead,Alexandria,Full-time,Female,2015-07-10,,Active,10.48,,3,66100
+EMP-0429,Dina Wahba,Engineering,QA Engineer,Associate,Alexandria,Full-time,Male,2016-06-05,,Active,9.57,,2,16900
+EMP-0427,Walid Tantawy,Engineering,Data Engineer,Associate,Giza,Full-time,Male,2016-07-01,,Active,9.50,,3,25700
+EMP-0439,Farah Elgammal,Engineering,Data Engineer,Manager,Cairo HQ,Contract,Male,2016-08-09,,Active,9.39,,4,75800
+EMP-0305,Amira Farouk,Engineering,QA Engineer,Specialist,Cairo HQ,Full-time,Male,2017-05-06,,Active,8.65,,4,30400
+EMP-0121,Reem Hanna,Engineering,Data Engineer,Specialist,Alexandria,Contract,Male,2017-07-21,,Active,8.45,,3,26300
+EMP-0073,Adel Botros,Engineering,Data Engineer,Senior,Cairo HQ,Full-time,Female,2017-10-13,,Active,8.22,,5,46000
+EMP-0585,Ghada Ghanem,Engineering,DevOps Engineer,Associate,Cairo HQ,Full-time,Male,2018-10-19,,Active,7.20,,4,18200
+EMP-0214,Aya Khalil,Engineering,DevOps Engineer,Team Lead,Cairo HQ,Part-time,Female,2018-10-21,,Active,7.20,,4,54800
+EMP-0057,Hana Hanna,Engineering,QA Engineer,Senior,Cairo HQ,Full-time,Female,2018-11-10,,Active,7.14,,4,45000
+EMP-0159,Menna Botros,Engineering,Software Engineer,Senior,Cairo HQ,Full-time,Male,2018-12-17,,Active,7.04,,4,43100
+EMP-0243,Amira Hafez,Engineering,Data Engineer,Team Lead,Giza,Contract,Female,2019-03-23,,Active,6.78,,4,68400
+EMP-0003,Rania Haddad,Engineering,Data Engineer,Manager,Remote,Full-time,Female,2019-03-24,,Active,6.77,,3,77900
+EMP-0577,Nabil Hafez,Engineering,DevOps Engineer,Specialist,Cairo HQ,Full-time,Male,2019-04-14,,Active,6.72,,1,38400
+EMP-0459,Osama Badawy,Engineering,QA Engineer,Associate,Cairo HQ,Part-time,Female,2019-07-04,,Active,6.49,,3,24000
+EMP-0322,Mostafa Salem,Engineering,Data Engineer,Associate,Cairo HQ,Part-time,Male,2019-07-05,,Active,6.49,,4,19300
+EMP-0547,Seif Elshamy,Engineering,Software Engineer,Specialist,Cairo HQ,Full-time,Female,2019-07-16,,Active,6.46,,3,33900
+EMP-0050,Walid Saber,Engineering,Data Engineer,Specialist,Cairo HQ,Full-time,Male,2019-08-06,,Active,6.40,,4,27300
+EMP-0185,Mona Mekawy,Engineering,Data Engineer,Specialist,Cairo HQ,Full-time,Female,2019-08-30,,Active,6.34,,4,35300
+EMP-0335,Dina Anwar,Engineering,Data Engineer,Manager,Cairo HQ,Full-time,Female,2020-05-08,,Active,5.65,,4,71200
+EMP-0198,Mostafa Khalil,Engineering,Software Engineer,Director,Giza,Full-time,Female,2020-08-13,,Active,5.38,,3,140800
+EMP-0421,Salma Hafez,Engineering,DevOps Engineer,Senior,Alexandria,Contract,Male,2020-12-26,,Active,5.01,,4,58800
+EMP-0141,Hesham Hassan,Engineering,Software Engineer,Specialist,Giza,Full-time,Male,2021-02-11,,Active,4.88,,3,30500
+EMP-0224,Salma Eissa,Engineering,Data Engineer,Associate,Cairo HQ,Full-time,Male,2021-06-11,,Active,4.56,,2,21900
+EMP-0448,Lobna Farouk,Engineering,Data Engineer,Associate,Cairo HQ,Part-time,Female,2021-10-25,,Active,4.18,,4,17800
+EMP-0464,Farah Mansour,Engineering,Data Engineer,Senior,Alexandria,Full-time,Male,2021-11-04,,Active,4.16,,3,41800
+EMP-0110,Tamer Refaat,Engineering,DevOps Engineer,Manager,Giza,Part-time,Male,2021-12-17,,Active,4.04,,4,104800
+EMP-0512,Maha Fathy,Engineering,QA Engineer,Associate,Cairo HQ,Full-time,Male,2022-03-15,,Active,3.80,,3,23900
+EMP-0229,Noha Seddik,Engineering,DevOps Engineer,Specialist,Cairo HQ,Full-time,Male,2022-05-15,,Active,3.63,,3,30400
+EMP-0414,Ziad Mekawy,Engineering,Data Engineer,Specialist,Giza,Full-time,Female,2022-06-07,,Active,3.57,,5,32800
+EMP-0127,Tamer Wahba,Engineering,Software Engineer,Associate,Cairo HQ,Full-time,Male,2022-06-09,,Active,3.56,,3,18300
+EMP-0279,Dina Helmy,Engineering,QA Engineer,Specialist,Remote,Full-time,Male,2022-06-30,,Active,3.50,,3,27600
+EMP-0453,Omar Elgammal,Engineering,QA Engineer,Specialist,Alexandria,Contract,Male,2022-07-08,,Active,3.48,,5,38700
+EMP-0588,Hossam Sobhy,Engineering,QA Engineer,Associate,Cairo HQ,Full-time,Female,2022-07-29,,Active,3.43,,5,24700
+EMP-0074,Nabil Gaber,Engineering,QA Engineer,Specialist,Cairo HQ,Full-time,Female,2022-08-08,,Active,3.40,,3,31100
+EMP-0060,Ahmed Eid,Engineering,DevOps Engineer,Manager,Cairo HQ,Full-time,Male,2022-08-21,,Active,3.36,,3,101800
+EMP-0308,Mostafa Gaber,Engineering,QA Engineer,Manager,Remote,Full-time,Male,2022-09-09,,Active,3.31,,5,93400
+EMP-0251,Ahmed Mansour,Engineering,DevOps Engineer,Senior,Giza,Full-time,Male,2022-09-16,,Active,3.29,,3,60700
+EMP-0602,Omar Saber,Engineering,DevOps Engineer,Senior,Cairo HQ,Full-time,Male,2022-10-18,2025-02-22,Left,2.35,Resignation,2,53900
+EMP-0304,Lobna Ghanem,Engineering,Data Engineer,Associate,Remote,Full-time,Female,2022-11-26,,Active,3.10,,3,17000
+EMP-0148,Laila Elmasry,Engineering,Software Engineer,Specialist,Alexandria,Full-time,Female,2022-12-26,,Active,3.01,,1,36500
+EMP-0216,Lobna Mostafa,Engineering,Data Engineer,Senior,Remote,Full-time,Female,2023-04-10,,Active,2.73,,3,45200
+EMP-0397,Nabil Saleh,Engineering,Software Engineer,Specialist,Giza,Contract,Female,2023-04-29,,Active,2.67,,3,31200
+EMP-0313,Mona Shoukry,Engineering,Data Engineer,Senior,Alexandria,Full-time,Female,2023-05-10,,Active,2.64,,4,51300
+EMP-0182,Maha Tawfik,Engineering,Software Engineer,Manager,Cairo HQ,Full-time,Male,2023-05-13,,Active,2.64,,3,75500
+EMP-0353,Rania Zaki,Engineering,Software Engineer,Associate,Alexandria,Full-time,Male,2023-05-24,,Active,2.61,,4,21000
+EMP-0457,Karim Eid,Engineering,Data Engineer,Associate,Remote,Full-time,Male,2023-06-10,,Active,2.56,,3,20300
+EMP-0611,Shereen Khalil,Engineering,QA Engineer,Senior,Alexandria,Full-time,Male,2023-07-19,,Active,2.45,,4,41400
+EMP-0199,Ashraf Ali,Engineering,Software Engineer,Manager,Cairo HQ,Full-time,Male,2023-07-26,,Active,2.43,,5,81900
+EMP-0461,Fady Salem,Engineering,QA Engineer,Specialist,Cairo HQ,Full-time,Male,2023-09-04,,Active,2.32,,4,30600
+EMP-0612,Fady Badawy,Engineering,DevOps Engineer,Senior,Alexandria,Full-time,Female,2023-10-07,2025-03-18,Left,1.45,End of contract,4,46300
+EMP-0468,Ramy Nasser,Engineering,QA Engineer,Associate,Cairo HQ,Full-time,Male,2023-10-26,,Active,2.18,,3,23100
+EMP-0562,Hesham Fouad,Engineering,Data Engineer,Associate,Alexandria,Full-time,Male,2023-11-17,,Active,2.12,,3,21800
+EMP-0600,Salma Saleh,Engineering,QA Engineer,Associate,Giza,Full-time,Male,2023-12-04,,Active,2.08,,2,18700
+EMP-0404,Samar Shoukry,Engineering,Software Engineer,Manager,Remote,Full-time,Female,2023-12-29,,Active,2.01,,3,80900
+EMP-0044,Dina Kamel,Engineering,DevOps Engineer,Senior,Remote,Full-time,Female,2024-01-08,,Active,1.98,,4,51100
+EMP-0293,Salma Fahmy,Engineering,Data Engineer,Specialist,Cairo HQ,Full-time,Male,2024-03-05,,Active,1.82,,4,36000
+EMP-0039,Adham Elkady,Engineering,QA Engineer,Manager,Alexandria,Full-time,Male,2024-03-10,,Active,1.81,,3,103100
+EMP-0409,Laila Rizk,Engineering,Software Engineer,Associate,Cairo HQ,Full-time,Female,2024-03-15,2025-02-22,Left,0.94,Resignation,1,23800
+EMP-0282,Noha Refaat,Engineering,Software Engineer,Associate,Cairo HQ,Full-time,Female,2024-03-26,2025-11-15,Left,1.64,Resignation,5,16700
+EMP-0569,Dalal Hafez,Engineering,Data Engineer,Specialist,Alexandria,Full-time,Male,2024-05-02,,Active,1.66,,5,35800
+EMP-0191,Ghada Rizk,Engineering,QA Engineer,Senior,Cairo HQ,Full-time,Male,2024-06-16,,Active,1.54,,3,54000
+EMP-0107,Rasha Hanna,Engineering,DevOps Engineer,Senior,Alexandria,Full-time,Female,2024-06-17,,Active,1.54,,4,47200
+EMP-0046,Hana Ali,Engineering,Software Engineer,Senior,Giza,Full-time,Male,2024-06-24,2025-04-13,Left,0.80,Involuntary exit,3,43200
+EMP-0358,Adham Mohamed,Engineering,DevOps Engineer,Associate,Cairo HQ,Full-time,Male,2024-07-13,,Active,1.47,,4,23200
+EMP-0565,Laila Barakat,Engineering,QA Engineer,Associate,Cairo HQ,Full-time,Male,2024-07-28,2025-06-26,Left,0.91,Resignation,2,18300
+EMP-0008,Menna Gaber,Engineering,Data Engineer,Associate,Alexandria,Full-time,Male,2024-08-06,,Active,1.40,,5,19800
+EMP-0573,Noha Soliman,Engineering,Data Engineer,Director,Cairo HQ,Full-time,Female,2024-09-11,,Active,1.30,,3,139100
+EMP-0437,Reem Lotfy,Engineering,Data Engineer,Team Lead,Giza,Full-time,Male,2024-09-24,,Active,1.27,,2,66700
+EMP-0435,Hana Ibrahim,Engineering,Software Engineer,Specialist,Alexandria,Full-time,Female,2024-11-13,,Active,1.13,,2,37200
+EMP-0325,Adel Eid,Engineering,Software Engineer,Senior,Alexandria,Full-time,Male,2024-11-16,,Active,1.12,,2,60800
+EMP-0137,Rola Sobhy,Engineering,Software Engineer,Specialist,Cairo HQ,Full-time,Male,2024-12-25,2025-04-28,Left,0.34,Resignation,2,37800
+EMP-0106,Ramy Radwan,Engineering,QA Engineer,Specialist,Giza,Full-time,Male,2025-01-07,,Active,0.98,,3,35900
+EMP-0194,Hesham Saleh,Engineering,DevOps Engineer,Specialist,Alexandria,Full-time,Male,2025-03-07,,Active,0.82,,4,30800
+EMP-0245,Lobna Samy,Engineering,Software Engineer,Team Lead,Cairo HQ,Full-time,Male,2025-03-12,,Active,0.80,,4,64300
+EMP-0228,Karim Saber,Engineering,DevOps Engineer,Manager,Cairo HQ,Full-time,Female,2025-03-17,,Active,0.79,,3,73900
+EMP-0271,Ehab Zaki,Engineering,Software Engineer,Specialist,Giza,Full-time,Male,2025-04-26,,Active,0.68,,3,35000
+EMP-0329,Yasmin Ghanem,Engineering,Data Engineer,Associate,Alexandria,Full-time,Male,2025-05-22,,Active,0.61,,3,18700
+EMP-0619,Sameh Mostafa,Engineering,Software Engineer,Associate,Cairo HQ,Full-time,Male,2025-07-05,,Active,0.49,,4,16900
+EMP-0181,Ramy Hafez,Engineering,Data Engineer,Specialist,Alexandria,Full-time,Female,2025-07-28,,Active,0.43,,2,34200
+EMP-0174,Ahmed Shawky,Engineering,DevOps Engineer,Associate,Remote,Full-time,Male,2025-10-05,,Active,0.24,,3,23900
+EMP-0362,Farah Tantawy,Engineering,DevOps Engineer,Specialist,Alexandria,Full-time,Male,2025-11-13,,Active,0.13,,5,35500
+EMP-0190,Heba Radwan,Finance,Financial Analyst,Associate,Cairo HQ,Full-time,Male,2015-08-02,,Active,10.41,,2,23600
+EMP-0618,Maha Botros,Finance,Treasury Analyst,Director,Cairo HQ,Full-time,Female,2016-05-13,,Active,9.63,,3,104000
+EMP-0095,Mariam Haddad,Finance,Treasury Analyst,Specialist,Remote,Full-time,Male,2016-06-15,,Active,9.54,,4,35800
+EMP-0557,Ashraf Ibrahim,Finance,Financial Analyst,Specialist,Giza,Full-time,Female,2017-02-26,,Active,8.84,,3,25000
+EMP-0142,Mona Fouad,Finance,Treasury Analyst,Director,Remote,Full-time,Female,2018-01-13,,Active,7.96,,2,113200
+EMP-0306,Nour Helmy,Finance,Financial Analyst,Specialist,Remote,Full-time,Male,2019-02-05,,Active,6.90,,3,26600
+EMP-0017,Amr Kamel,Finance,Accountant,Specialist,Cairo HQ,Full-time,Female,2019-03-30,,Active,6.76,,3,32100
+EMP-0428,Osama Elshamy,Finance,Payroll Specialist,Specialist,Cairo HQ,Full-time,Male,2019-12-24,,Active,6.02,,3,27000
+EMP-0094,Shereen Elgammal,Finance,Treasury Analyst,Specialist,Cairo HQ,Full-time,Male,2019-12-25,,Active,6.02,,3,27100
+EMP-0187,Dina Shoukry,Finance,Payroll Specialist,Senior,Cairo HQ,Full-time,Female,2020-01-23,,Active,5.94,,5,49200
+EMP-0423,Wael Hanna,Finance,Accountant,Senior,Alexandria,Full-time,Male,2020-07-07,,Active,5.48,,5,48700
+EMP-0284,Wael Khattab,Finance,Financial Analyst,Associate,Cairo HQ,Full-time,Female,2020-07-18,,Active,5.45,,3,15800
+EMP-0450,Sara Azmy,Finance,Financial Analyst,Senior,Cairo HQ,Full-time,Female,2020-10-23,,Active,5.19,,3,48400
+EMP-0381,Nabil Eid,Finance,Accountant,Specialist,Giza,Full-time,Female,2021-02-13,,Active,4.88,,3,25900
+EMP-0543,Heba Mahmoud,Finance,Accountant,Senior,Giza,Full-time,Female,2021-04-22,,Active,4.69,,3,47700
+EMP-0301,Nadia Naguib,Finance,Payroll Specialist,Specialist,Giza,Full-time,Male,2021-07-04,,Active,4.49,,3,27400
+EMP-0170,Salma Abdelrahman,Finance,Payroll Specialist,Associate,Cairo HQ,Full-time,Female,2021-07-17,,Active,4.46,,3,16200
+EMP-0009,Tamer Fathy,Finance,Accountant,Specialist,Cairo HQ,Full-time,Female,2021-07-26,,Active,4.43,,4,29000
+EMP-0278,Ziad Rashad,Finance,Accountant,Associate,Alexandria,Full-time,Male,2021-11-10,,Active,4.14,,3,17000
+EMP-0123,Ghada Radwan,Finance,Treasury Analyst,Senior,Giza,Contract,Male,2021-12-26,2025-03-25,Left,3.24,Resignation,3,44600
+EMP-0297,Ghada Hassan,Finance,Accountant,Associate,Cairo HQ,Part-time,Male,2022-03-05,,Active,3.82,,5,18600
+EMP-0320,Tarek Abdelrahman,Finance,Financial Analyst,Specialist,Giza,Contract,Female,2022-03-28,,Active,3.76,,3,26600
+EMP-0558,Omar Sobhy,Finance,Accountant,Director,Cairo HQ,Full-time,Male,2022-09-16,,Active,3.29,,4,129700
+EMP-0321,Sara Tawfik,Finance,Treasury Analyst,Associate,Alexandria,Contract,Male,2023-02-03,,Active,2.91,,3,17700
+EMP-0171,Ahmed Khattab,Finance,Treasury Analyst,Manager,Giza,Full-time,Female,2023-02-21,2025-12-02,Left,2.78,Resignation,4,68000
+EMP-0504,Heba Seddik,Finance,Accountant,Associate,Giza,Full-time,Male,2023-02-22,,Active,2.86,,4,19100
+EMP-0592,Dina Elgammal,Finance,Accountant,Specialist,Remote,Contract,Female,2023-03-05,,Active,2.83,,3,29600
+EMP-0490,Dalia Ali,Finance,Payroll Specialist,Associate,Giza,Full-time,Female,2023-03-16,,Active,2.80,,4,17900
+EMP-0469,Mona Radwan,Finance,Financial Analyst,Specialist,Remote,Full-time,Male,2023-03-28,,Active,2.76,,4,31900
+EMP-0454,Ashraf Mekawy,Finance,Financial Analyst,Senior,Cairo HQ,Full-time,Male,2023-08-15,,Active,2.38,,2,45700
+EMP-0061,Adel Anwar,Finance,Treasury Analyst,Associate,Giza,Full-time,Male,2023-08-16,,Active,2.38,,4,23400
+EMP-0545,Amira Ali,Finance,Accountant,Manager,Remote,Full-time,Male,2023-09-06,,Active,2.32,,3,96700
+EMP-0426,Maged Abdelrahman,Finance,Treasury Analyst,Associate,Cairo HQ,Full-time,Male,2023-12-21,,Active,2.03,,3,21500
+EMP-0472,Ziad Ibrahim,Finance,Treasury Analyst,Specialist,Cairo HQ,Full-time,Male,2024-01-26,,Active,1.93,,3,25000
+EMP-0540,Ashraf Osman,Finance,Treasury Analyst,Senior,Remote,Full-time,Male,2024-02-19,2025-02-03,Left,0.96,Resignation,3,51000
+EMP-0482,Walid Mostafa,Finance,Payroll Specialist,Associate,Cairo HQ,Full-time,Female,2024-03-05,,Active,1.82,,3,16600
+EMP-0052,Rola Gerges,Finance,Financial Analyst,Associate,Cairo HQ,Full-time,Female,2024-03-16,,Active,1.79,,3,18900
+EMP-0537,Lobna Soliman,Finance,Financial Analyst,Associate,Cairo HQ,Full-time,Female,2024-05-30,,Active,1.59,,2,21800
+EMP-0029,Laila Nasser,Finance,Accountant,Senior,Giza,Full-time,Female,2024-06-23,,Active,1.52,,3,49200
+EMP-0024,Passant Awad,Finance,Financial Analyst,Specialist,Remote,Full-time,Female,2024-07-07,,Active,1.48,,1,30200
+EMP-0501,Hana Abdelrahman,Finance,Accountant,Associate,Giza,Full-time,Male,2024-07-08,,Active,1.48,,2,21200
+EMP-0226,Hesham Lotfy,Finance,Financial Analyst,Team Lead,Giza,Full-time,Male,2024-08-13,,Active,1.38,,3,62100
+EMP-0373,Maged Hanna,Finance,Financial Analyst,Associate,Giza,Full-time,Female,2024-11-15,,Active,1.13,,3,22200
+EMP-0183,Tamer Seddik,Finance,Treasury Analyst,Specialist,Remote,Part-time,Male,2024-11-26,2025-02-23,Left,0.24,Resignation,3,26300
+EMP-0264,Ahmed Botros,Finance,Accountant,Associate,Cairo HQ,Full-time,Male,2024-12-22,,Active,1.02,,2,23200
+EMP-0263,Khaled Farouk,Finance,Payroll Specialist,Specialist,Cairo HQ,Full-time,Male,2025-06-01,,Active,0.58,,4,32900
+EMP-0388,Mostafa Kamel,Finance,Financial Analyst,Specialist,Cairo HQ,Full-time,Male,2025-10-21,,Active,0.19,,3,35700
+EMP-0520,Nabil Sharaf,Finance,Payroll Specialist,Specialist,Cairo HQ,Full-time,Female,2025-12-05,,Active,0.07,,4,26800
+EMP-0425,Ahmed Badawy,Human Resources,HR Business Partner,Specialist,Cairo HQ,Full-time,Male,2016-12-28,,Active,9.01,,3,24900
+EMP-0474,Tarek Khalil,Human Resources,Learning Coordinator,Senior,Alexandria,Contract,Female,2017-05-12,,Active,8.64,,3,44000
+EMP-0324,Aya Khattab,Human Resources,HR Specialist,Specialist,Giza,Contract,Male,2017-11-30,,Active,8.08,,3,29700
+EMP-0447,Hala Haddad,Human Resources,Talent Acquisition Specialist,Associate,Alexandria,Part-time,Male,2018-07-24,2025-06-23,Left,6.92,Resignation,1,14300
+EMP-0408,Ahmed Gerges,Human Resources,Learning Coordinator,Specialist,Giza,Full-time,Female,2018-08-14,,Active,7.38,,3,21300
+EMP-0176,Laila Fouad,Human Resources,HR Business Partner,Specialist,Alexandria,Part-time,Male,2019-02-06,,Active,6.90,,2,28100
+EMP-0253,Tarek Naguib,Human Resources,Talent Acquisition Specialist,Senior,Cairo HQ,Full-time,Male,2019-04-08,,Active,6.73,,4,48200
+EMP-0359,Walid Haddad,Human Resources,HR Specialist,Specialist,Cairo HQ,Full-time,Male,2019-08-16,,Active,6.38,,4,24500
+EMP-0549,Adel Soliman,Human Resources,HR Specialist,Specialist,Cairo HQ,Full-time,Male,2019-10-28,,Active,6.18,,3,22700
+EMP-0497,Wael Haddad,Human Resources,Talent Acquisition Specialist,Team Lead,Alexandria,Full-time,Male,2019-11-08,,Active,6.15,,3,46100
+EMP-0578,Nabil Awad,Human Resources,Talent Acquisition Specialist,Specialist,Cairo HQ,Full-time,Male,2020-05-30,,Active,5.59,,4,27100
+EMP-0088,Tarek Rizk,Human Resources,HR Specialist,Senior,Giza,Full-time,Female,2022-01-27,,Active,3.93,,3,32400
+EMP-0086,Walid Zaki,Human Resources,Learning Coordinator,Specialist,Giza,Full-time,Female,2022-03-05,,Active,3.82,,3,23000
+EMP-0494,Dalal Sobhy,Human Resources,HR Business Partner,Associate,Alexandria,Full-time,Female,2022-03-08,,Active,3.82,,3,17700
+EMP-0531,Adham Saber,Human Resources,HR Business Partner,Director,Cairo HQ,Part-time,Male,2022-04-12,,Active,3.72,,3,125800
+EMP-0043,Maged Botros,Human Resources,HR Business Partner,Team Lead,Alexandria,Contract,Male,2022-07-26,2025-01-28,Left,2.51,Resignation,2,50300
+EMP-0581,Hala Awad,Human Resources,HR Specialist,Senior,Remote,Full-time,Male,2022-11-16,,Active,3.12,,4,44500
+EMP-0036,Adel Kamel,Human Resources,HR Business Partner,Specialist,Remote,Contract,Male,2023-02-02,,Active,2.91,,4,24300
+EMP-0150,Dalia Barakat,Human Resources,HR Specialist,Senior,Alexandria,Full-time,Male,2023-05-19,,Active,2.62,,3,35200
+EMP-0225,Aya Anwar,Human Resources,HR Business Partner,Senior,Alexandria,Full-time,Male,2023-11-20,,Active,2.11,,4,37400
+EMP-0300,Omar Mekawy,Human Resources,HR Business Partner,Specialist,Alexandria,Full-time,Male,2024-02-17,,Active,1.87,,5,21800
+EMP-0265,Lobna Naguib,Human Resources,Talent Acquisition Specialist,Associate,Alexandria,Contract,Female,2024-04-23,,Active,1.69,,3,15100
+EMP-0337,Passant Abdelrahman,Human Resources,HR Business Partner,Associate,Cairo HQ,Full-time,Male,2024-09-22,,Active,1.27,,5,15800
+EMP-0496,Salma Salem,Human Resources,Talent Acquisition Specialist,Specialist,Cairo HQ,Full-time,Male,2024-10-15,,Active,1.21,,4,24100
+EMP-0526,Youssef Wahba,Human Resources,HR Specialist,Senior,Giza,Full-time,Female,2024-11-11,2025-07-14,Left,0.67,Resignation,2,34700
+EMP-0620,Hala Barakat,Human Resources,HR Specialist,Associate,Giza,Part-time,Female,2025-01-01,2025-06-04,Left,0.42,Resignation,2,14000
+EMP-0155,Fady Refaat,Human Resources,HR Specialist,Associate,Cairo HQ,Full-time,Male,2025-02-04,,Active,0.90,,2,16200
+EMP-0157,Mahmoud Badawy,Human Resources,HR Specialist,Specialist,Cairo HQ,Full-time,Female,2025-03-23,,Active,0.77,,4,22400
+EMP-0561,Rasha Mekawy,Human Resources,Learning Coordinator,Senior,Cairo HQ,Contract,Female,2025-05-23,,Active,0.61,,3,34000
+EMP-0056,Amr Haddad,Human Resources,HR Business Partner,Specialist,Cairo HQ,Full-time,Female,2025-06-27,,Active,0.51,,4,29000
+EMP-0007,Hana Fathy,Human Resources,Talent Acquisition Specialist,Manager,Alexandria,Full-time,Female,2025-06-28,,Active,0.51,,5,79000
+EMP-0539,Adham Sobhy,Human Resources,Learning Coordinator,Senior,Alexandria,Full-time,Male,2025-10-29,,Active,0.17,,4,38100
+EMP-0292,Sara Elmasry,Human Resources,HR Business Partner,Specialist,Cairo HQ,Full-time,Male,2025-11-23,,Active,0.10,,4,23800
+EMP-0323,Adel Hafez,Human Resources,Learning Coordinator,Senior,Alexandria,Contract,Female,2025-11-25,,Active,0.10,,1,44600
+EMP-0209,Hany Abdelrahman,Logistics,Logistics Coordinator,Manager,Cairo HQ,Full-time,Female,2015-12-19,,Active,10.03,,3,56900
+EMP-0049,Youssef Gerges,Logistics,Logistics Coordinator,Associate,Giza,Full-time,Male,2016-03-15,,Active,9.80,,5,18400
+EMP-0534,Ashraf Badawy,Logistics,Supply Planner,Specialist,Cairo HQ,Full-time,Male,2016-12-02,,Active,9.08,,1,30900
+EMP-0434,Ashraf Fathy,Logistics,Logistics Coordinator,Manager,Cairo HQ,Full-time,Male,2017-03-18,,Active,8.79,,2,67700
+EMP-0179,Mona Saleh,Logistics,Logistics Coordinator,Director,Remote,Full-time,Male,2017-08-06,2025-12-17,Left,8.36,Retirement,3,85000
+EMP-0275,Lobna Kamel,Logistics,Warehouse Supervisor,Specialist,Remote,Full-time,Male,2017-09-24,,Active,8.27,,4,21600
+EMP-0422,Amr Fahmy,Logistics,Supply Planner,Associate,Cairo HQ,Full-time,Male,2017-10-24,,Active,8.19,,4,19100
+EMP-0244,Dina Mekawy,Logistics,Supply Planner,Specialist,Remote,Full-time,Female,2017-12-17,2025-12-05,Left,7.97,Resignation,5,26100
+EMP-0342,Seif Rizk,Logistics,Supply Planner,Specialist,Giza,Full-time,Male,2018-01-04,,Active,7.99,,4,24900
+EMP-0045,Ashraf Hafez,Logistics,Supply Planner,Senior,Alexandria,Full-time,Male,2018-06-05,,Active,7.57,,3,36500
+EMP-0215,Dalia Kamel,Logistics,Warehouse Supervisor,Senior,Remote,Full-time,Female,2019-03-01,,Active,6.84,,3,33000
+EMP-0239,Rasha Samy,Logistics,Fleet Coordinator,Team Lead,Cairo HQ,Full-time,Male,2019-06-10,,Active,6.56,,4,50700
+EMP-0440,Sameh Farouk,Logistics,Logistics Coordinator,Specialist,Cairo HQ,Full-time,Female,2019-06-21,,Active,6.53,,3,26700
+EMP-0104,Shereen Gaber,Logistics,Warehouse Supervisor,Director,Remote,Part-time,Male,2019-07-30,,Active,6.42,,4,108400
+EMP-0432,Tarek Shoukry,Logistics,Fleet Coordinator,Team Lead,Alexandria,Full-time,Female,2019-08-19,,Active,6.37,,5,46600
+EMP-0230,Ziad Tawfik,Logistics,Logistics Coordinator,Associate,Giza,Full-time,Female,2019-10-19,,Active,6.20,,3,17200
+EMP-0067,Sherif Anwar,Logistics,Warehouse Supervisor,Senior,Cairo HQ,Full-time,Female,2019-11-24,,Active,6.10,,3,38600
+EMP-0603,Ashraf Tantawy,Logistics,Logistics Coordinator,Specialist,Giza,Full-time,Male,2020-03-09,,Active,5.81,,3,21200
+EMP-0246,Omar Badawy,Logistics,Logistics Coordinator,Associate,Cairo HQ,Contract,Male,2020-05-29,,Active,5.59,,5,19700
+EMP-0140,Menna Barakat,Logistics,Supply Planner,Senior,Cairo HQ,Full-time,Male,2020-05-30,2025-06-10,Left,5.03,Resignation,3,46500
+EMP-0028,Sherif Refaat,Logistics,Fleet Coordinator,Specialist,Cairo HQ,Full-time,Female,2020-11-06,,Active,5.15,,4,29400
+EMP-0013,Dalal Shoukry,Logistics,Fleet Coordinator,Associate,Cairo HQ,Full-time,Male,2021-02-17,,Active,4.87,,3,14400
+EMP-0097,Dina Gerges,Logistics,Warehouse Supervisor,Specialist,Cairo HQ,Full-time,Male,2021-03-16,,Active,4.79,,2,27900
+EMP-0449,Maha Awad,Logistics,Logistics Coordinator,Senior,Giza,Full-time,Female,2021-04-13,,Active,4.72,,2,34400
+EMP-0328,Sara Nasser,Logistics,Warehouse Supervisor,Associate,Cairo HQ,Full-time,Male,2021-04-29,2025-03-20,Left,3.89,Resignation,1,16200
+EMP-0023,Maha Rizk,Logistics,Warehouse Supervisor,Specialist,Alexandria,Full-time,Male,2021-05-16,2025-09-15,Left,4.33,Resignation,3,30900
+EMP-0087,Noha Farouk,Logistics,Supply Planner,Senior,Alexandria,Full-time,Male,2021-05-24,2025-12-05,Left,4.53,End of contract,2,42200
+EMP-0394,Sherif Samy,Logistics,Supply Planner,Team Lead,Cairo HQ,Full-time,Female,2021-06-18,2025-06-11,Left,3.98,Involuntary exit,3,58400
+EMP-0206,Heba Samy,Logistics,Fleet Coordinator,Senior,Cairo HQ,Full-time,Female,2021-08-26,2025-08-21,Left,3.99,Resignation,2,46900
+EMP-0188,Sherif Sobhy,Logistics,Supply Planner,Senior,Alexandria,Full-time,Male,2021-12-03,,Active,4.08,,3,32600
+EMP-0011,Nour Tawfik,Logistics,Fleet Coordinator,Associate,Cairo HQ,Full-time,Male,2022-01-27,,Active,3.93,,5,19100
+EMP-0367,Youssef Khattab,Logistics,Supply Planner,Associate,Alexandria,Full-time,Male,2022-01-31,,Active,3.92,,3,17200
+EMP-0167,Rasha Lotfy,Logistics,Logistics Coordinator,Senior,Giza,Full-time,Female,2022-03-22,2025-01-11,Left,2.81,Resignation,4,44500
+EMP-0368,Samar Ali,Logistics,Fleet Coordinator,Specialist,Remote,Contract,Female,2022-04-20,2025-07-11,Left,3.23,Resignation,3,23000
+EMP-0405,Rania Mekawy,Logistics,Warehouse Supervisor,Team Lead,Cairo HQ,Full-time,Male,2022-05-02,,Active,3.67,,5,51100
+EMP-0318,Omar Eissa,Logistics,Supply Planner,Associate,Cairo HQ,Full-time,Female,2022-05-19,2025-03-28,Left,2.86,Resignation,2,15200
+EMP-0553,Samar Tawfik,Logistics,Logistics Coordinator,Associate,Alexandria,Full-time,Male,2022-06-09,,Active,3.56,,3,15400
+EMP-0613,Ashraf Rashad,Logistics,Supply Planner,Senior,Cairo HQ,Full-time,Female,2022-07-20,,Active,3.45,,4,39700
+EMP-0233,Youssef Zaki,Logistics,Warehouse Supervisor,Specialist,Cairo HQ,Contract,Female,2022-09-09,2025-12-04,Left,3.24,Resignation,3,31000
+EMP-0568,Sameh Tantawy,Logistics,Warehouse Supervisor,Manager,Alexandria,Full-time,Male,2022-10-12,,Active,3.22,,3,82000
+EMP-0262,Farah Abdelrahman,Logistics,Fleet Coordinator,Specialist,Remote,Full-time,Female,2022-12-25,2025-05-08,Left,2.37,Resignation,1,21700
+EMP-0064,Youssef Mostafa,Logistics,Fleet Coordinator,Specialist,Cairo HQ,Full-time,Female,2023-03-02,,Active,2.83,,2,22500
+EMP-0041,Tarek Haddad,Logistics,Fleet Coordinator,Associate,Cairo HQ,Full-time,Male,2023-04-20,,Active,2.70,,3,20200
+EMP-0145,Yasmin Badawy,Logistics,Fleet Coordinator,Specialist,Alexandria,Full-time,Male,2023-05-01,,Active,2.67,,3,28600
+EMP-0212,Sameh Soliman,Logistics,Fleet Coordinator,Associate,Alexandria,Full-time,Female,2023-06-16,,Active,2.54,,3,17100
+EMP-0005,Seif Mahmoud,Logistics,Fleet Coordinator,Manager,Remote,Part-time,Female,2023-06-18,,Active,2.54,,4,57500
+EMP-0001,Sara Mikhail,Logistics,Supply Planner,Associate,Cairo HQ,Full-time,Female,2023-08-18,,Active,2.37,,3,15200
+EMP-0336,Shereen Rashad,Logistics,Logistics Coordinator,Director,Cairo HQ,Full-time,Male,2023-08-23,,Active,2.36,,3,95300
+EMP-0346,Sameh Elmasry,Logistics,Fleet Coordinator,Director,Cairo HQ,Contract,Male,2023-09-19,,Active,2.28,,5,119700
+EMP-0273,Ramy Naguib,Logistics,Logistics Coordinator,Associate,Cairo HQ,Full-time,Male,2023-09-27,,Active,2.26,,4,16800
+EMP-0037,Menna Ali,Logistics,Supply Planner,Senior,Cairo HQ,Full-time,Female,2023-10-21,,Active,2.20,,4,40300
+EMP-0392,Khaled Lotfy,Logistics,Supply Planner,Specialist,Cairo HQ,Full-time,Female,2023-11-18,,Active,2.12,,4,29600
+EMP-0124,Salma Elgammal,Logistics,Warehouse Supervisor,Specialist,Cairo HQ,Full-time,Female,2023-11-22,2025-05-27,Left,1.51,Resignation,3,21500
+EMP-0522,Maged Khalil,Logistics,Warehouse Supervisor,Associate,Giza,Full-time,Male,2023-12-06,,Active,2.07,,4,17700
+EMP-0027,Ghada Badawy,Logistics,Fleet Coordinator,Specialist,Alexandria,Contract,Female,2024-01-06,,Active,1.98,,4,28300
+EMP-0026,Tamer Elgammal,Logistics,Fleet Coordinator,Associate,Cairo HQ,Full-time,Female,2024-05-10,,Active,1.64,,3,13500
+EMP-0089,Wael Samy,Logistics,Logistics Coordinator,Associate,Cairo HQ,Full-time,Male,2024-06-13,,Active,1.55,,3,17500
+EMP-0608,Adham Awad,Logistics,Supply Planner,Associate,Alexandria,Full-time,Male,2024-06-29,,Active,1.51,,1,15300
+EMP-0495,Walid Samy,Logistics,Logistics Coordinator,Associate,Alexandria,Full-time,Female,2024-10-30,,Active,1.17,,5,13800
+EMP-0412,Nadia Khattab,Logistics,Warehouse Supervisor,Manager,Remote,Full-time,Female,2024-11-12,,Active,1.13,,4,61700
+EMP-0467,Nour Badawy,Logistics,Logistics Coordinator,Associate,Remote,Full-time,Male,2024-11-25,,Active,1.10,,4,18400
+EMP-0269,Maha Saber,Logistics,Fleet Coordinator,Senior,Cairo HQ,Full-time,Female,2024-11-28,,Active,1.09,,3,33400
+EMP-0010,Hala Elgammal,Logistics,Warehouse Supervisor,Specialist,Alexandria,Contract,Male,2024-12-05,,Active,1.07,,5,24700
+EMP-0314,Passant Naguib,Logistics,Warehouse Supervisor,Specialist,Cairo HQ,Full-time,Female,2025-01-05,2025-08-31,Left,0.65,Resignation,3,25100
+EMP-0016,Reem Seddik,Logistics,Logistics Coordinator,Senior,Alexandria,Full-time,Female,2025-01-20,,Active,0.94,,4,33600
+EMP-0031,Mahmoud Sobhy,Logistics,Supply Planner,Associate,Cairo HQ,Full-time,Male,2025-02-09,2025-12-13,Left,0.84,Resignation,1,13300
+EMP-0352,Dina Tantawy,Logistics,Supply Planner,Specialist,Giza,Full-time,Male,2025-02-13,,Active,0.88,,3,26700
+EMP-0351,Dina Seddik,Logistics,Fleet Coordinator,Specialist,Cairo HQ,Full-time,Male,2025-02-24,,Active,0.85,,5,30700
+EMP-0047,Wael Elgammal,Logistics,Fleet Coordinator,Director,Giza,Full-time,Male,2025-02-27,,Active,0.84,,4,95600
+EMP-0546,Noha Fouad,Logistics,Warehouse Supervisor,Specialist,Remote,Full-time,Male,2025-03-05,,Active,0.82,,4,26100
+EMP-0327,Mona Eid,Logistics,Supply Planner,Senior,Cairo HQ,Full-time,Female,2025-04-29,,Active,0.67,,4,39800
+EMP-0372,Basem Shoukry,Logistics,Warehouse Supervisor,Senior,Cairo HQ,Full-time,Male,2025-05-05,,Active,0.66,,3,33600
+EMP-0172,Ghada Saleh,Logistics,Fleet Coordinator,Team Lead,Cairo HQ,Part-time,Male,2025-05-11,,Active,0.64,,4,53600
+EMP-0250,Amr Naguib,Logistics,Fleet Coordinator,Senior,Alexandria,Full-time,Male,2025-06-28,,Active,0.51,,4,40000
+EMP-0380,Adel Rashad,Logistics,Fleet Coordinator,Senior,Giza,Full-time,Female,2025-06-29,,Active,0.51,,3,38800
+EMP-0443,Heba Helmy,Logistics,Fleet Coordinator,Senior,Remote,Full-time,Male,2025-07-22,,Active,0.44,,5,46200
+EMP-0507,Iman Seddik,Logistics,Warehouse Supervisor,Specialist,Remote,Full-time,Male,2025-07-31,,Active,0.42,,4,25200
+EMP-0234,Nadia Khalil,Logistics,Warehouse Supervisor,Associate,Cairo HQ,Full-time,Female,2025-08-05,,Active,0.41,,3,17600
+EMP-0596,Passant Elshamy,Logistics,Warehouse Supervisor,Specialist,Cairo HQ,Full-time,Male,2025-08-20,,Active,0.36,,3,24100
+EMP-0109,Rasha Sharaf,Logistics,Supply Planner,Specialist,Cairo HQ,Full-time,Male,2025-08-23,,Active,0.36,,3,28800
+EMP-0048,Walid Gerges,Logistics,Fleet Coordinator,Specialist,Remote,Contract,Male,2025-09-02,2025-11-02,Left,0.17,Resignation,3,22800
+EMP-0077,Wael Gerges,Logistics,Supply Planner,Senior,Alexandria,Full-time,Male,2025-09-22,,Active,0.27,,4,36300
+EMP-0163,Aya Radwan,Logistics,Logistics Coordinator,Team Lead,Cairo HQ,Full-time,Female,2025-10-16,,Active,0.21,,4,52500
+EMP-0575,Tarek Ibrahim,Logistics,Supply Planner,Associate,Alexandria,Full-time,Female,2025-11-26,,Active,0.10,,4,20000
+EMP-0363,Hala Sobhy,Logistics,Warehouse Supervisor,Specialist,Remote,Contract,Female,2025-12-12,,Active,0.05,,3,27000
+EMP-0452,Iman Awad,Logistics,Warehouse Supervisor,Senior,Cairo HQ,Full-time,Male,2025-12-14,,Active,0.05,,3,38400
+EMP-0510,Mostafa Elkady,Marketing,Content Strategist,Senior,Cairo HQ,Full-time,Male,2015-10-31,,Active,10.17,,3,43900
+EMP-0511,Dalia Khattab,Marketing,Digital Marketer,Associate,Alexandria,Full-time,Female,2016-08-21,,Active,9.36,,5,14900
+EMP-0249,Heba Anwar,Marketing,Marketing Specialist,Manager,Cairo HQ,Full-time,Male,2017-02-14,,Active,8.88,,4,67000
+EMP-0544,Laila Hassan,Marketing,Content Strategist,Specialist,Cairo HQ,Full-time,Female,2017-07-20,,Active,8.45,,3,30500
+EMP-0277,Nour Kamel,Marketing,Marketing Specialist,Specialist,Alexandria,Contract,Male,2018-02-05,,Active,7.90,,4,24100
+EMP-0177,Fady Tantawy,Marketing,Marketing Specialist,Senior,Cairo HQ,Full-time,Male,2018-12-11,,Active,7.06,,3,40100
+EMP-0586,Khaled Mohamed,Marketing,Digital Marketer,Associate,Alexandria,Full-time,Male,2019-05-31,,Active,6.59,,3,16700
+EMP-0257,Hany Eid,Marketing,Digital Marketer,Specialist,Cairo HQ,Contract,Male,2020-01-03,,Active,5.99,,2,25600
+EMP-0315,Omar Mahmoud,Marketing,Marketing Specialist,Director,Cairo HQ,Full-time,Male,2020-03-28,,Active,5.76,,3,109700
+EMP-0091,Mona Ibrahim,Marketing,Content Strategist,Specialist,Alexandria,Full-time,Male,2020-05-21,,Active,5.61,,2,22700
+EMP-0348,Menna Rashad,Marketing,Digital Marketer,Associate,Cairo HQ,Full-time,Male,2020-05-22,,Active,5.61,,5,20400
+EMP-0307,Ramy Tantawy,Marketing,Content Strategist,Specialist,Remote,Part-time,Female,2020-07-20,2025-01-08,Left,4.47,Resignation,3,29000
+EMP-0135,Samar Ibrahim,Marketing,Brand Designer,Manager,Giza,Full-time,Male,2020-11-26,2025-08-26,Left,4.75,Resignation,4,71100
+EMP-0396,Menna Awad,Marketing,Brand Designer,Associate,Cairo HQ,Full-time,Female,2020-12-08,,Active,5.06,,3,16100
+EMP-0144,Adham Abdelrahman,Marketing,Digital Marketer,Associate,Giza,Full-time,Male,2021-03-05,,Active,4.82,,3,14400
+EMP-0255,Hala Eissa,Marketing,Marketing Specialist,Associate,Giza,Full-time,Male,2021-03-20,,Active,4.78,,3,18900
+EMP-0525,Dalal Seddik,Marketing,Digital Marketer,Manager,Cairo HQ,Full-time,Female,2021-08-27,,Active,4.34,,3,72800
+EMP-0529,Maged Seddik,Marketing,Brand Designer,Associate,Remote,Full-time,Male,2021-09-08,,Active,4.31,,3,19500
+EMP-0042,Ghada Rashad,Marketing,Marketing Specialist,Senior,Alexandria,Full-time,Male,2021-12-14,,Active,4.05,,2,40000
+EMP-0340,Ashraf Awad,Marketing,Digital Marketer,Specialist,Cairo HQ,Full-time,Male,2022-08-02,,Active,3.41,,3,32800
+EMP-0513,Rania Osman,Marketing,Brand Designer,Associate,Cairo HQ,Full-time,Male,2022-08-11,,Active,3.39,,4,14700
+EMP-0090,Walid Eid,Marketing,Content Strategist,Senior,Giza,Full-time,Male,2022-11-28,,Active,3.09,,4,46600
+EMP-0125,Menna Rizk,Marketing,Content Strategist,Specialist,Alexandria,Full-time,Male,2022-11-30,,Active,3.09,,5,28500
+EMP-0538,Basem Shawky,Marketing,Content Strategist,Specialist,Giza,Contract,Male,2023-01-31,,Active,2.92,,2,23400
+EMP-0489,Shereen Fahmy,Marketing,Digital Marketer,Specialist,Giza,Contract,Male,2023-02-10,2025-03-04,Left,2.06,End of contract,4,27400
+EMP-0210,Iman Saleh,Marketing,Content Strategist,Associate,Alexandria,Contract,Female,2023-02-22,,Active,2.86,,3,17700
+EMP-0197,Hala Gerges,Marketing,Digital Marketer,Senior,Alexandria,Full-time,Female,2023-03-12,,Active,2.81,,3,34700
+EMP-0120,Amira Mansour,Marketing,Digital Marketer,Associate,Cairo HQ,Full-time,Male,2023-06-28,,Active,2.51,,3,14700
+EMP-0389,Ehab Soliman,Marketing,Content Strategist,Specialist,Giza,Full-time,Female,2023-08-05,,Active,2.41,,4,22500
+EMP-0332,Amira Shoukry,Marketing,Content Strategist,Specialist,Cairo HQ,Contract,Male,2023-11-29,,Active,2.09,,4,22800
+EMP-0564,Nour Radwan,Marketing,Marketing Specialist,Senior,Cairo HQ,Full-time,Male,2023-12-05,,Active,2.07,,3,41000
+EMP-0101,Maged Salem,Marketing,Marketing Specialist,Manager,Cairo HQ,Full-time,Female,2023-12-24,,Active,2.02,,3,79000
+EMP-0609,Shereen Mahmoud,Marketing,Content Strategist,Senior,Cairo HQ,Full-time,Female,2024-02-15,,Active,1.88,,3,47300
+EMP-0383,Nabil Elkady,Marketing,Marketing Specialist,Specialist,Alexandria,Part-time,Male,2024-03-01,,Active,1.83,,3,33800
+EMP-0146,Mahmoud Shoukry,Marketing,Content Strategist,Associate,Alexandria,Full-time,Male,2024-07-05,2025-11-20,Left,1.38,Resignation,1,22000
+EMP-0326,Amr Azmy,Marketing,Content Strategist,Associate,Cairo HQ,Full-time,Female,2024-08-23,,Active,1.36,,3,15600
+EMP-0370,Dina Mansour,Marketing,Brand Designer,Senior,Cairo HQ,Full-time,Male,2024-08-25,2025-01-23,Left,0.41,Resignation,2,45100
+EMP-0551,Hesham Azmy,Marketing,Digital Marketer,Specialist,Remote,Full-time,Male,2025-01-11,2025-09-12,Left,0.67,Involuntary exit,3,25200
+EMP-0401,Kareem Ibrahim,Marketing,Digital Marketer,Specialist,Cairo HQ,Full-time,Male,2025-02-06,,Active,0.90,,4,29100
+EMP-0062,Mariam Soliman,Marketing,Content Strategist,Associate,Cairo HQ,Full-time,Male,2025-03-01,2025-08-01,Left,0.42,Resignation,2,18700
+EMP-0591,Ziad Mohamed,Marketing,Content Strategist,Associate,Cairo HQ,Full-time,Male,2025-03-16,2025-08-23,Left,0.44,Resignation,5,14600
+EMP-0258,Dina Naguib,Marketing,Brand Designer,Specialist,Giza,Full-time,Female,2025-03-23,,Active,0.77,,3,29700
+EMP-0035,Dalal Khattab,Marketing,Digital Marketer,Specialist,Alexandria,Full-time,Male,2025-04-03,,Active,0.74,,5,26000
+EMP-0532,Dalia Wahba,Marketing,Content Strategist,Specialist,Giza,Full-time,Female,2025-04-22,,Active,0.69,,3,25900
+EMP-0601,Ehab Tantawy,Marketing,Content Strategist,Specialist,Cairo HQ,Full-time,Male,2025-04-29,,Active,0.67,,3,24200
+EMP-0248,Mariam Khalil,Marketing,Content Strategist,Team Lead,Remote,Full-time,Female,2025-05-02,,Active,0.67,,5,56300
+EMP-0012,Hany Elmasry,Marketing,Content Strategist,Associate,Remote,Full-time,Male,2025-05-15,,Active,0.63,,2,18800
+EMP-0369,Osama Azmy,Marketing,Digital Marketer,Associate,Giza,Part-time,Male,2025-06-07,,Active,0.57,,5,19300
+EMP-0604,Salma Rashad,Marketing,Digital Marketer,Senior,Cairo HQ,Full-time,Male,2025-07-16,2025-12-07,Left,0.39,Resignation,3,36900
+EMP-0541,Hany Helmy,Marketing,Brand Designer,Manager,Alexandria,Full-time,Female,2025-09-07,,Active,0.31,,4,62700
+EMP-0517,Adel Azmy,Marketing,Content Strategist,Team Lead,Giza,Full-time,Male,2025-09-11,,Active,0.30,,5,57400
+EMP-0165,Tarek Mahmoud,Marketing,Content Strategist,Senior,Giza,Full-time,Female,2025-11-02,,Active,0.16,,4,42300
+EMP-0515,Hany Mansour,Operations,Operations Coordinator,Team Lead,Cairo HQ,Full-time,Male,2015-07-27,,Active,10.43,,3,63100
+EMP-0078,Reem Mikhail,Operations,Workflow Analyst,Associate,Cairo HQ,Contract,Male,2015-10-10,,Active,10.23,,5,18800
+EMP-0483,Passant Mikhail,Operations,Workflow Analyst,Team Lead,Cairo HQ,Full-time,Male,2016-04-11,,Active,9.72,,3,61100
+EMP-0122,Hany Sobhy,Operations,Operations Supervisor,Senior,Giza,Full-time,Female,2016-05-02,,Active,9.66,,3,35900
+EMP-0032,Hala Radwan,Operations,Process Specialist,Specialist,Giza,Full-time,Male,2016-05-25,,Active,9.60,,3,25100
+EMP-0276,Fady Kamel,Operations,Workflow Analyst,Specialist,Cairo HQ,Full-time,Male,2016-07-12,2025-06-14,Left,8.92,Retirement,3,32300
+EMP-0299,Lobna Hassan,Operations,Operations Supervisor,Associate,Alexandria,Full-time,Female,2016-07-31,,Active,9.42,,2,14300
+EMP-0131,Adel Awad,Operations,Operations Coordinator,Associate,Remote,Full-time,Male,2016-09-11,,Active,9.30,,3,18500
+EMP-0356,Ashraf Elgammal,Operations,Operations Supervisor,Associate,Alexandria,Full-time,Male,2017-03-23,,Active,8.77,,4,16600
+EMP-0554,Menna Mekawy,Operations,Workflow Analyst,Specialist,Alexandria,Full-time,Female,2017-05-05,2025-01-11,Left,7.69,Resignation,1,31100
+EMP-0556,Khaled Aziz,Operations,Process Specialist,Senior,Cairo HQ,Full-time,Male,2017-09-20,,Active,8.28,,3,38900
+EMP-0211,Sherif Elgammal,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Female,2018-01-09,,Active,7.98,,3,20000
+EMP-0164,Noha Tawfik,Operations,Process Specialist,Associate,Cairo HQ,Full-time,Male,2018-03-06,,Active,7.82,,3,20500
+EMP-0451,Mariam Azmy,Operations,Workflow Analyst,Senior,Cairo HQ,Full-time,Female,2018-08-16,,Active,7.38,,1,39600
+EMP-0492,Ehab Nasser,Operations,Process Specialist,Specialist,Cairo HQ,Full-time,Female,2018-11-17,2025-04-10,Left,6.40,End of contract,4,31800
+EMP-0560,Osama Samy,Operations,Process Specialist,Team Lead,Cairo HQ,Full-time,Male,2019-01-30,,Active,6.92,,4,52000
+EMP-0006,Sara Haddad,Operations,Process Specialist,Associate,Alexandria,Full-time,Female,2019-03-13,,Active,6.80,,3,15500
+EMP-0455,Menna Farouk,Operations,Operations Supervisor,Specialist,Cairo HQ,Full-time,Female,2019-03-30,,Active,6.76,,2,31600
+EMP-0598,Menna Helmy,Operations,Workflow Analyst,Manager,Cairo HQ,Full-time,Female,2019-04-10,2025-03-21,Left,5.95,Resignation,4,65300
+EMP-0481,Mona Lotfy,Operations,Process Specialist,Team Lead,Alexandria,Full-time,Male,2019-05-08,,Active,6.65,,5,49200
+EMP-0498,Rola Helmy,Operations,Operations Coordinator,Senior,Cairo HQ,Full-time,Male,2019-06-23,,Active,6.52,,3,48200
+EMP-0406,Maged Mekawy,Operations,Workflow Analyst,Specialist,Cairo HQ,Full-time,Male,2019-06-26,,Active,6.52,,3,23200
+EMP-0597,Rola Sharaf,Operations,Operations Coordinator,Specialist,Remote,Contract,Male,2019-08-24,,Active,6.35,,4,26400
+EMP-0357,Kareem Anwar,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2019-09-04,,Active,6.32,,4,19300
+EMP-0030,Reem Elmasry,Operations,Operations Coordinator,Associate,Alexandria,Full-time,Male,2019-09-28,,Active,6.26,,4,21900
+EMP-0096,Maha Shawky,Operations,Workflow Analyst,Manager,Cairo HQ,Full-time,Female,2019-12-09,,Active,6.06,,4,88000
+EMP-0161,Khaled Ghanem,Operations,Process Specialist,Specialist,Remote,Full-time,Male,2019-12-09,,Active,6.06,,4,24400
+EMP-0491,Tarek Hassan,Operations,Process Specialist,Specialist,Giza,Full-time,Male,2020-01-11,,Active,5.97,,1,25200
+EMP-0463,Ahmed Elmasry,Operations,Workflow Analyst,Senior,Alexandria,Full-time,Male,2020-01-19,,Active,5.95,,4,49600
+EMP-0221,Youssef Hanna,Operations,Operations Supervisor,Senior,Alexandria,Full-time,Male,2020-02-10,,Active,5.89,,3,44100
+EMP-0256,Ahmed Wahba,Operations,Operations Coordinator,Senior,Cairo HQ,Full-time,Female,2020-02-28,,Active,5.84,,3,45500
+EMP-0548,Mona Elshamy,Operations,Workflow Analyst,Manager,Cairo HQ,Full-time,Female,2020-05-11,,Active,5.64,,3,90000
+EMP-0298,Dalia Rashad,Operations,Process Specialist,Specialist,Alexandria,Full-time,Female,2020-06-06,,Active,5.57,,3,26300
+EMP-0487,Mariam Saleh,Operations,Workflow Analyst,Specialist,Alexandria,Contract,Male,2020-06-11,,Active,5.56,,2,26600
+EMP-0081,Karim Fathy,Operations,Operations Coordinator,Associate,Alexandria,Full-time,Male,2020-06-28,,Active,5.51,,5,18600
+EMP-0118,Wael Elmasry,Operations,Process Specialist,Director,Cairo HQ,Contract,Male,2020-10-04,,Active,5.24,,3,105100
+EMP-0103,Mona Rizk,Operations,Workflow Analyst,Senior,Cairo HQ,Full-time,Male,2020-10-11,,Active,5.22,,2,43000
+EMP-0151,Amira Tawfik,Operations,Operations Supervisor,Senior,Cairo HQ,Full-time,Male,2020-10-12,2025-01-27,Left,4.29,Resignation,2,46200
+EMP-0180,Mahmoud Elgammal,Operations,Operations Coordinator,Specialist,Alexandria,Full-time,Male,2021-01-05,2025-02-28,Left,4.15,End of contract,4,33700
+EMP-0002,Basem Fathy,Operations,Process Specialist,Specialist,Cairo HQ,Part-time,Female,2021-03-19,,Active,4.79,,4,32500
+EMP-0105,Tamer Aziz,Operations,Workflow Analyst,Specialist,Cairo HQ,Full-time,Female,2021-03-30,,Active,4.76,,1,25400
+EMP-0566,Basem Rashad,Operations,Operations Coordinator,Senior,Cairo HQ,Full-time,Female,2021-04-27,,Active,4.68,,4,34800
+EMP-0505,Samar Hanna,Operations,Process Specialist,Specialist,Cairo HQ,Full-time,Male,2021-05-11,,Active,4.64,,3,28000
+EMP-0465,Mariam Ibrahim,Operations,Process Specialist,Manager,Remote,Part-time,Male,2021-06-08,2025-11-08,Left,4.42,Resignation,1,72200
+EMP-0419,Laila Badawy,Operations,Operations Coordinator,Associate,Giza,Contract,Female,2021-07-02,,Active,4.50,,3,19200
+EMP-0281,Dalal Aziz,Operations,Workflow Analyst,Senior,Alexandria,Full-time,Male,2021-07-11,,Active,4.47,,3,51100
+EMP-0366,Ehab Gaber,Operations,Process Specialist,Specialist,Cairo HQ,Contract,Male,2021-09-14,,Active,4.30,,3,25500
+EMP-0055,Walid Osman,Operations,Workflow Analyst,Manager,Cairo HQ,Full-time,Female,2021-09-28,,Active,4.26,,4,68300
+EMP-0502,Yasmin Kamel,Operations,Operations Coordinator,Specialist,Cairo HQ,Contract,Female,2021-11-10,,Active,4.14,,5,27900
+EMP-0184,Khaled Hegazy,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2021-12-23,,Active,4.02,,3,15700
+EMP-0259,Mariam Naguib,Operations,Workflow Analyst,Senior,Remote,Full-time,Male,2022-01-25,,Active,3.93,,3,38900
+EMP-0309,Laila Sobhy,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2022-02-14,2025-03-22,Left,3.10,Resignation,3,17400
+EMP-0345,Amira Soliman,Operations,Operations Coordinator,Specialist,Cairo HQ,Contract,Female,2022-02-21,,Active,3.86,,4,26000
+EMP-0399,Mahmoud Samy,Operations,Process Specialist,Associate,Cairo HQ,Full-time,Female,2022-04-25,,Active,3.69,,3,16500
+EMP-0149,Seif Farouk,Operations,Operations Supervisor,Associate,Cairo HQ,Full-time,Female,2022-06-15,,Active,3.55,,3,16500
+EMP-0319,Osama Fouad,Operations,Process Specialist,Senior,Cairo HQ,Full-time,Male,2022-07-09,,Active,3.48,,4,35700
+EMP-0112,Sara Elgammal,Operations,Workflow Analyst,Team Lead,Remote,Contract,Female,2022-07-19,,Active,3.45,,5,51000
+EMP-0344,Ehab Ibrahim,Operations,Operations Supervisor,Associate,Giza,Full-time,Male,2022-10-01,,Active,3.25,,3,15300
+EMP-0402,Amira Saleh,Operations,Operations Supervisor,Senior,Giza,Full-time,Male,2022-12-12,,Active,3.05,,5,51800
+EMP-0235,Reem Refaat,Operations,Process Specialist,Team Lead,Alexandria,Full-time,Male,2023-01-02,,Active,3.00,,2,45400
+EMP-0076,Dalia Hanna,Operations,Operations Coordinator,Specialist,Cairo HQ,Full-time,Male,2023-01-22,,Active,2.94,,3,27200
+EMP-0333,Ghada Hegazy,Operations,Process Specialist,Specialist,Alexandria,Full-time,Male,2023-01-27,,Active,2.93,,3,32800
+EMP-0519,Noha Hegazy,Operations,Operations Supervisor,Team Lead,Giza,Full-time,Female,2023-03-14,,Active,2.80,,2,53800
+EMP-0555,Ramy Refaat,Operations,Operations Coordinator,Senior,Giza,Part-time,Male,2023-04-14,,Active,2.72,,3,51000
+EMP-0014,Ahmed Anwar,Operations,Process Specialist,Specialist,Remote,Part-time,Male,2023-04-20,,Active,2.70,,3,28100
+EMP-0316,Samar Samy,Operations,Operations Coordinator,Specialist,Remote,Full-time,Male,2023-04-27,,Active,2.68,,3,26000
+EMP-0126,Nour Wahba,Operations,Operations Coordinator,Senior,Cairo HQ,Full-time,Female,2023-05-19,,Active,2.62,,4,48400
+EMP-0038,Reem Badawy,Operations,Workflow Analyst,Specialist,Cairo HQ,Full-time,Female,2023-07-04,,Active,2.49,,3,26200
+EMP-0119,Fady Aziz,Operations,Process Specialist,Specialist,Remote,Full-time,Male,2023-07-30,,Active,2.42,,4,28500
+EMP-0386,Iman Haddad,Operations,Operations Coordinator,Associate,Cairo HQ,Contract,Male,2023-08-13,,Active,2.38,,3,20900
+EMP-0115,Khaled Mostafa,Operations,Process Specialist,Team Lead,Cairo HQ,Full-time,Female,2023-10-09,,Active,2.23,,4,49500
+EMP-0098,Yasmin Eid,Operations,Process Specialist,Senior,Cairo HQ,Part-time,Female,2023-10-11,2025-02-13,Left,1.34,Resignation,3,41900
+EMP-0068,Passant Elmasry,Operations,Operations Supervisor,Senior,Alexandria,Full-time,Male,2023-10-19,,Active,2.20,,3,37400
+EMP-0583,Hala Anwar,Operations,Workflow Analyst,Senior,Alexandria,Full-time,Male,2023-11-25,,Active,2.10,,5,38900
+EMP-0614,Shereen Elshamy,Operations,Operations Coordinator,Associate,Cairo HQ,Full-time,Male,2023-12-06,,Active,2.07,,3,16700
+EMP-0252,Sara Abdelrahman,Operations,Operations Supervisor,Associate,Cairo HQ,Full-time,Male,2023-12-14,2025-03-06,Left,1.23,Involuntary exit,3,16000
+EMP-0018,Noha Helmy,Operations,Process Specialist,Manager,Remote,Full-time,Male,2023-12-19,,Active,2.03,,3,73300
+EMP-0193,Lobna Mohamed,Operations,Operations Supervisor,Associate,Giza,Full-time,Female,2023-12-20,,Active,2.03,,3,14300
+EMP-0102,Fady Mahmoud,Operations,Operations Coordinator,Specialist,Cairo HQ,Full-time,Male,2023-12-22,,Active,2.03,,3,24700
+EMP-0524,Seif Azmy,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2024-01-21,,Active,1.94,,3,19600
+EMP-0486,Rania Fahmy,Operations,Operations Supervisor,Specialist,Cairo HQ,Full-time,Male,2024-02-08,,Active,1.89,,5,30800
+EMP-0136,Farah Nasser,Operations,Workflow Analyst,Specialist,Cairo HQ,Full-time,Male,2024-02-09,,Active,1.89,,4,31300
+EMP-0070,Rasha Rizk,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2024-03-09,,Active,1.81,,3,15700
+EMP-0283,Hala Aziz,Operations,Operations Coordinator,Specialist,Remote,Full-time,Female,2024-04-07,2025-11-18,Left,1.62,Resignation,3,30800
+EMP-0311,Dina Ali,Operations,Operations Supervisor,Associate,Giza,Full-time,Female,2024-04-26,,Active,1.68,,3,21000
+EMP-0058,Nabil Anwar,Operations,Operations Supervisor,Team Lead,Remote,Full-time,Female,2024-05-22,,Active,1.61,,2,63900
+EMP-0227,Fady Eid,Operations,Workflow Analyst,Manager,Cairo HQ,Full-time,Male,2024-05-27,,Active,1.60,,3,63700
+EMP-0374,Shereen Rizk,Operations,Process Specialist,Specialist,Cairo HQ,Full-time,Male,2024-06-22,2025-05-13,Left,0.89,End of contract,2,22100
+EMP-0579,Hala Sharaf,Operations,Process Specialist,Specialist,Cairo HQ,Full-time,Male,2024-06-25,2025-01-30,Left,0.60,Resignation,4,31800
+EMP-0418,Nadia Helmy,Operations,Workflow Analyst,Senior,Cairo HQ,Full-time,Female,2024-07-13,,Active,1.47,,3,51200
+EMP-0242,Hesham Fahmy,Operations,Operations Supervisor,Specialist,Cairo HQ,Full-time,Male,2024-08-09,2025-01-27,Left,0.47,Resignation,1,31300
+EMP-0287,Iman Mekawy,Operations,Workflow Analyst,Specialist,Giza,Part-time,Female,2024-09-01,2025-11-24,Left,1.23,Resignation,3,31600
+EMP-0093,Hesham Ghanem,Operations,Process Specialist,Team Lead,Giza,Full-time,Male,2024-09-06,,Active,1.32,,3,59600
+EMP-0589,Rania Mostafa,Operations,Operations Coordinator,Associate,Alexandria,Full-time,Female,2024-09-21,2025-01-31,Left,0.36,End of contract,3,16300
+EMP-0413,Hesham Mahmoud,Operations,Process Specialist,Associate,Cairo HQ,Full-time,Female,2024-10-22,2025-08-11,Left,0.80,Resignation,5,14900
+EMP-0431,Laila Khattab,Operations,Workflow Analyst,Senior,Cairo HQ,Full-time,Male,2024-10-22,2025-05-02,Left,0.53,Resignation,3,35100
+EMP-0222,Sara Ali,Operations,Process Specialist,Senior,Alexandria,Full-time,Female,2024-10-23,,Active,1.19,,3,35200
+EMP-0433,Yasmin Elmasry,Operations,Process Specialist,Senior,Remote,Full-time,Male,2024-10-29,,Active,1.17,,5,36500
+EMP-0605,Mona Anwar,Operations,Operations Coordinator,Senior,Alexandria,Part-time,Female,2025-01-01,,Active,1.00,,4,41700
+EMP-0375,Iman Barakat,Operations,Process Specialist,Specialist,Cairo HQ,Full-time,Female,2025-01-14,,Active,0.96,,2,31200
+EMP-0059,Hana Mikhail,Operations,Workflow Analyst,Senior,Giza,Part-time,Male,2025-01-18,,Active,0.95,,4,42400
+EMP-0132,Lobna Elkady,Operations,Workflow Analyst,Senior,Alexandria,Contract,Female,2025-02-01,,Active,0.91,,3,37400
+EMP-0503,Youssef Hafez,Operations,Process Specialist,Team Lead,Cairo HQ,Full-time,Female,2025-02-01,,Active,0.91,,1,47900
+EMP-0376,Tamer Tantawy,Operations,Operations Coordinator,Specialist,Giza,Full-time,Female,2025-03-22,,Active,0.78,,4,29200
+EMP-0166,Heba Hegazy,Operations,Operations Supervisor,Manager,Cairo HQ,Contract,Male,2025-04-11,,Active,0.72,,3,71900
+EMP-0063,Wael Hafez,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Female,2025-04-29,,Active,0.67,,5,16500
+EMP-0040,Fady Samy,Operations,Workflow Analyst,Senior,Cairo HQ,Contract,Male,2025-05-05,,Active,0.66,,1,41600
+EMP-0361,Walid Wahba,Operations,Operations Supervisor,Senior,Cairo HQ,Full-time,Male,2025-06-02,,Active,0.58,,3,49000
+EMP-0208,Menna Badawy,Operations,Process Specialist,Associate,Cairo HQ,Full-time,Female,2025-06-29,,Active,0.51,,3,19500
+EMP-0295,Seif Sharaf,Operations,Operations Supervisor,Specialist,Alexandria,Full-time,Male,2025-08-03,,Active,0.41,,3,23500
+EMP-0019,Adel Seddik,Operations,Operations Coordinator,Manager,Alexandria,Full-time,Female,2025-08-12,2025-10-09,Left,0.16,Resignation,2,83200
+EMP-0590,Karim Barakat,Operations,Operations Coordinator,Specialist,Alexandria,Full-time,Male,2025-08-12,,Active,0.39,,3,29700
+EMP-0260,Nour Shawky,Operations,Workflow Analyst,Associate,Cairo HQ,Full-time,Male,2025-08-25,,Active,0.35,,3,16200
+EMP-0082,Noha Awad,Operations,Operations Supervisor,Specialist,Alexandria,Part-time,Male,2025-08-26,,Active,0.35,,4,28400
+EMP-0410,Laila Hegazy,Operations,Operations Supervisor,Specialist,Cairo HQ,Full-time,Female,2025-09-14,,Active,0.30,,4,28600
+EMP-0615,Nabil Elshamy,Operations,Operations Supervisor,Manager,Remote,Full-time,Female,2025-09-29,,Active,0.25,,1,86500
+EMP-0196,Sameh Mekawy,Operations,Process Specialist,Senior,Alexandria,Full-time,Female,2025-10-20,,Active,0.20,,4,40900
+EMP-0237,Youssef Sobhy,Operations,Process Specialist,Associate,Giza,Full-time,Male,2025-11-13,,Active,0.13,,3,16200
+EMP-0514,Passant Zaki,Sales,Sales Representative,Senior,Cairo HQ,Full-time,Female,2016-03-08,,Active,9.82,,3,41100
+EMP-0069,Reem Helmy,Sales,Account Executive,Senior,Giza,Full-time,Male,2016-05-08,,Active,9.65,,4,51300
+EMP-0289,Rola Elgammal,Sales,Sales Team Lead,Specialist,Remote,Full-time,Male,2016-12-11,,Active,9.05,,4,32100
+EMP-0559,Reem Tawfik,Sales,Sales Representative,Senior,Alexandria,Full-time,Male,2016-12-16,,Active,9.04,,4,49400
+EMP-0247,Adham Ali,Sales,Account Executive,Specialist,Cairo HQ,Full-time,Female,2017-01-18,,Active,8.95,,2,26200
+EMP-0563,Shereen Shawky,Sales,Sales Representative,Specialist,Giza,Full-time,Female,2017-06-28,,Active,8.51,,4,31400
+EMP-0523,Seif Khattab,Sales,Sales Representative,Associate,Remote,Full-time,Male,2017-07-16,,Active,8.46,,4,22500
+EMP-0610,Mahmoud Refaat,Sales,Sales Representative,Associate,Cairo HQ,Full-time,Female,2017-10-07,,Active,8.23,,5,17000
+EMP-0533,Yasmin Hanna,Sales,Sales Representative,Senior,Cairo HQ,Full-time,Male,2018-07-02,,Active,7.50,,4,50500
+EMP-0189,Nabil Mostafa,Sales,Account Executive,Team Lead,Alexandria,Full-time,Female,2018-07-11,,Active,7.47,,3,67100
+EMP-0231,Karim Salem,Sales,Sales Team Lead,Director,Cairo HQ,Full-time,Male,2018-10-05,,Active,7.24,,5,96200
+EMP-0128,Mahmoud Barakat,Sales,Business Development Specialist,Associate,Remote,Full-time,Female,2018-11-09,2025-09-20,Left,6.86,End of contract,4,21100
+EMP-0582,Reem Samy,Sales,Business Development Specialist,Team Lead,Giza,Full-time,Female,2019-01-27,2025-08-14,Left,6.55,Involuntary exit,3,57700
+EMP-0509,Farah Awad,Sales,Sales Representative,Associate,Cairo HQ,Full-time,Male,2019-05-20,,Active,6.62,,4,21900
+EMP-0169,Maha Azmy,Sales,Account Executive,Team Lead,Cairo HQ,Full-time,Male,2019-06-29,,Active,6.51,,3,57400
+EMP-0436,Wael Saleh,Sales,Account Executive,Specialist,Giza,Full-time,Female,2019-08-31,,Active,6.34,,4,35400
+EMP-0334,Mahmoud Aziz,Sales,Sales Team Lead,Team Lead,Alexandria,Part-time,Male,2019-11-26,,Active,6.10,,3,67500
+EMP-0066,Amira Eissa,Sales,Sales Team Lead,Specialist,Cairo HQ,Full-time,Female,2020-01-16,,Active,5.96,,3,31000
+EMP-0053,Sameh Kamel,Sales,Account Executive,Senior,Giza,Full-time,Female,2020-02-07,,Active,5.90,,5,40300
+EMP-0521,Nour Fouad,Sales,Sales Representative,Specialist,Alexandria,Full-time,Male,2020-05-10,,Active,5.64,,2,34500
+EMP-0552,Shereen Osman,Sales,Sales Representative,Associate,Giza,Contract,Male,2020-05-15,,Active,5.63,,5,18400
+EMP-0099,Rola Hanna,Sales,Business Development Specialist,Manager,Cairo HQ,Full-time,Male,2020-05-16,2025-05-29,Left,5.03,Resignation,2,94000
+EMP-0173,Mona Badawy,Sales,Account Executive,Associate,Cairo HQ,Full-time,Female,2020-06-26,,Active,5.51,,3,20500
+EMP-0100,Ehab Farouk,Sales,Account Executive,Senior,Giza,Full-time,Male,2020-09-01,,Active,5.33,,2,46000
+EMP-0349,Ahmed Gaber,Sales,Sales Team Lead,Senior,Giza,Contract,Male,2021-05-06,,Active,4.65,,2,41500
+EMP-0202,Reem Khalil,Sales,Sales Representative,Specialist,Remote,Full-time,Male,2021-05-16,,Active,4.63,,3,30700
+EMP-0186,Maged Tantawy,Sales,Sales Team Lead,Associate,Alexandria,Full-time,Female,2021-05-27,2025-10-09,Left,4.37,Resignation,4,22800
+EMP-0083,Khaled Elkady,Sales,Account Executive,Associate,Alexandria,Full-time,Female,2021-06-08,,Active,4.56,,3,17800
+EMP-0390,Fady Haddad,Sales,Sales Team Lead,Senior,Giza,Full-time,Female,2021-08-05,,Active,4.41,,3,49100
+EMP-0536,Amira Barakat,Sales,Account Executive,Senior,Alexandria,Full-time,Male,2021-08-14,,Active,4.38,,3,39900
+EMP-0365,Ramy Rizk,Sales,Account Executive,Associate,Cairo HQ,Full-time,Male,2021-08-20,,Active,4.36,,4,15900
+EMP-0217,Wael Badawy,Sales,Sales Representative,Specialist,Giza,Full-time,Male,2021-08-27,,Active,4.34,,4,28400
+EMP-0530,Sara Hanna,Sales,Sales Team Lead,Associate,Cairo HQ,Full-time,Male,2021-09-03,,Active,4.33,,2,21200
+EMP-0178,Nour Mikhail,Sales,Business Development Specialist,Associate,Cairo HQ,Full-time,Male,2021-09-25,2025-03-12,Left,3.46,End of contract,1,18900
+EMP-0130,Hany Seddik,Sales,Sales Representative,Specialist,Cairo HQ,Full-time,Male,2021-10-05,,Active,4.24,,3,35200
+EMP-0134,Adham Botros,Sales,Account Executive,Specialist,Remote,Full-time,Female,2021-12-15,,Active,4.04,,4,26100
+EMP-0484,Rania Ali,Sales,Sales Team Lead,Specialist,Cairo HQ,Full-time,Male,2022-01-11,,Active,3.97,,3,31700
+EMP-0391,Ashraf Farouk,Sales,Business Development Specialist,Associate,Remote,Full-time,Male,2022-04-30,2025-03-13,Left,2.87,Resignation,3,18500
+EMP-0400,Sara Khalil,Sales,Sales Representative,Associate,Alexandria,Full-time,Female,2022-05-16,2025-11-25,Left,3.53,Resignation,3,19900
+EMP-0355,Tamer Nasser,Sales,Sales Team Lead,Associate,Remote,Full-time,Female,2022-08-30,,Active,3.34,,3,16400
+EMP-0377,Reem Kamel,Sales,Account Executive,Manager,Alexandria,Full-time,Male,2022-09-09,2025-01-17,Left,2.36,Involuntary exit,3,87000
+EMP-0378,Seif Kamel,Sales,Sales Representative,Senior,Alexandria,Contract,Female,2022-09-25,,Active,3.27,,4,50600
+EMP-0471,Passant Hafez,Sales,Business Development Specialist,Senior,Remote,Full-time,Female,2022-12-16,,Active,3.04,,5,48600
+EMP-0108,Ashraf Saber,Sales,Account Executive,Senior,Giza,Full-time,Female,2022-12-28,2025-10-09,Left,2.78,Resignation,4,53200
+EMP-0599,Aya Elkady,Sales,Sales Team Lead,Associate,Giza,Full-time,Female,2023-02-11,,Active,2.89,,4,20100
+EMP-0379,Ziad Aziz,Sales,Sales Team Lead,Team Lead,Alexandria,Full-time,Female,2023-02-12,,Active,2.88,,2,50700
+EMP-0480,Dalal Shawky,Sales,Account Executive,Senior,Cairo HQ,Full-time,Female,2023-02-16,,Active,2.87,,4,43200
+EMP-0354,Rania Farouk,Sales,Sales Representative,Associate,Alexandria,Full-time,Male,2023-02-24,2025-04-06,Left,2.11,Resignation,2,15500
+EMP-0382,Seif Tawfik,Sales,Account Executive,Senior,Alexandria,Full-time,Female,2023-03-04,,Active,2.83,,5,40300
+EMP-0139,Seif Elkady,Sales,Account Executive,Senior,Giza,Full-time,Female,2023-03-23,,Active,2.78,,3,40500
+EMP-0168,Mariam Wahba,Sales,Sales Team Lead,Associate,Cairo HQ,Full-time,Male,2023-04-27,,Active,2.68,,3,21500
+EMP-0261,Heba Refaat,Sales,Account Executive,Specialist,Alexandria,Full-time,Female,2023-08-17,,Active,2.37,,2,33500
+EMP-0207,Yasmin Radwan,Sales,Sales Team Lead,Associate,Cairo HQ,Contract,Female,2023-08-28,2025-02-19,Left,1.48,Resignation,2,17700
+EMP-0473,Hany Naguib,Sales,Sales Team Lead,Manager,Cairo HQ,Full-time,Male,2023-08-31,,Active,2.34,,3,91900
+EMP-0034,Sherif Elmasry,Sales,Sales Team Lead,Senior,Cairo HQ,Contract,Female,2023-09-28,2025-11-21,Left,2.15,Resignation,3,51100
+EMP-0371,Ziad Gaber,Sales,Sales Representative,Senior,Cairo HQ,Full-time,Male,2023-10-08,2025-07-26,Left,1.80,Resignation,2,46200
+EMP-0445,Karim Khalil,Sales,Business Development Specialist,Associate,Cairo HQ,Full-time,Female,2023-10-29,,Active,2.17,,3,18000
+EMP-0218,Iman Shawky,Sales,Business Development Specialist,Senior,Cairo HQ,Full-time,Male,2023-11-06,,Active,2.15,,5,43200
+EMP-0270,Mariam Mahmoud,Sales,Account Executive,Senior,Cairo HQ,Full-time,Female,2023-11-08,,Active,2.15,,5,36000
+EMP-0477,Ehab Shawky,Sales,Sales Representative,Associate,Remote,Contract,Female,2023-12-04,,Active,2.08,,2,21200
+EMP-0280,Tarek Ghanem,Sales,Account Executive,Associate,Cairo HQ,Full-time,Male,2024-01-03,,Active,1.99,,3,17300
+EMP-0051,Rola Abdelrahman,Sales,Sales Team Lead,Specialist,Giza,Full-time,Male,2024-01-28,,Active,1.92,,4,30600
+EMP-0195,Dalia Mikhail,Sales,Business Development Specialist,Specialist,Giza,Full-time,Male,2024-02-04,,Active,1.91,,3,34600
+EMP-0075,Ghada Khattab,Sales,Sales Representative,Team Lead,Alexandria,Full-time,Male,2024-04-09,2025-09-01,Left,1.40,Involuntary exit,3,60800
+EMP-0154,Rasha Botros,Sales,Business Development Specialist,Specialist,Alexandria,Full-time,Male,2024-05-21,,Active,1.61,,3,24700
+EMP-0385,Dalal Wahba,Sales,Account Executive,Senior,Cairo HQ,Contract,Male,2024-06-06,,Active,1.57,,3,44400
+EMP-0117,Adham Badawy,Sales,Business Development Specialist,Senior,Cairo HQ,Full-time,Male,2024-06-09,2025-01-09,Left,0.59,Resignation,3,40900
+EMP-0213,Rola Ibrahim,Sales,Account Executive,Specialist,Cairo HQ,Contract,Male,2024-06-09,,Active,1.56,,3,24100
+EMP-0065,Heba Saleh,Sales,Sales Representative,Specialist,Cairo HQ,Full-time,Male,2024-06-30,2025-03-24,Left,0.73,Resignation,5,34400
+EMP-0288,Walid Elkady,Sales,Account Executive,Specialist,Cairo HQ,Full-time,Male,2024-09-05,2025-12-23,Left,1.30,Resignation,4,29100
+EMP-0584,Rola Barakat,Sales,Sales Representative,Specialist,Remote,Full-time,Female,2024-09-09,2025-10-06,Left,1.07,Resignation,3,34000
+EMP-0290,Wael Mostafa,Sales,Sales Team Lead,Associate,Alexandria,Full-time,Male,2024-11-05,,Active,1.15,,3,17200
+EMP-0160,Maha Gerges,Sales,Sales Representative,Team Lead,Cairo HQ,Contract,Female,2024-12-07,,Active,1.07,,3,58600
+EMP-0200,Samar Awad,Sales,Sales Representative,Specialist,Cairo HQ,Contract,Female,2024-12-18,,Active,1.03,,2,28300
+EMP-0020,Lobna Anwar,Sales,Account Executive,Senior,Alexandria,Full-time,Female,2024-12-19,,Active,1.03,,3,35800
+EMP-0535,Nabil Abdelrahman,Sales,Business Development Specialist,Senior,Alexandria,Full-time,Female,2025-01-09,,Active,0.97,,3,50700
+EMP-0343,Adel Samy,Sales,Sales Representative,Associate,Remote,Full-time,Male,2025-01-12,2025-06-30,Left,0.46,Resignation,2,22900
+EMP-0291,Tarek Elshamy,Sales,Business Development Specialist,Specialist,Giza,Full-time,Male,2025-01-30,2025-10-01,Left,0.67,Resignation,3,25300
+EMP-0175,Tarek Botros,Sales,Sales Representative,Specialist,Giza,Full-time,Male,2025-02-08,,Active,0.89,,5,35200
+EMP-0493,Dalal Fouad,Sales,Business Development Specialist,Associate,Alexandria,Full-time,Female,2025-02-27,2025-06-30,Left,0.34,Resignation,4,20300
+EMP-0364,Fady Fathy,Sales,Sales Representative,Specialist,Alexandria,Full-time,Male,2025-03-23,,Active,0.77,,4,27600
+EMP-0398,Ramy Elshamy,Sales,Account Executive,Associate,Cairo HQ,Full-time,Female,2025-04-11,,Active,0.72,,5,15000
+EMP-0508,Mona Azmy,Sales,Business Development Specialist,Associate,Cairo HQ,Full-time,Male,2025-04-15,,Active,0.71,,3,17600
+EMP-0446,Osama Tawfik,Sales,Account Executive,Manager,Cairo HQ,Full-time,Male,2025-06-08,2025-08-09,Left,0.17,Resignation,4,80600
+EMP-0442,Ghada Hafez,Sales,Account Executive,Specialist,Giza,Full-time,Male,2025-06-13,,Active,0.55,,3,32300
+EMP-0570,Farah Anwar,Sales,Account Executive,Associate,Remote,Part-time,Male,2025-06-19,2025-08-19,Left,0.17,Resignation,3,19900
+EMP-0347,Nour Elshamy,Sales,Sales Representative,Associate,Remote,Part-time,Female,2025-06-26,,Active,0.51,,3,21300
+EMP-0350,Mona Tawfik,Sales,Sales Team Lead,Specialist,Cairo HQ,Full-time,Male,2025-07-02,,Active,0.50,,3,28600
+EMP-0518,Sara Kamel,Sales,Business Development Specialist,Team Lead,Giza,Full-time,Male,2025-08-05,,Active,0.41,,3,62900
+EMP-0617,Wael Abdelrahman,Sales,Sales Team Lead,Associate,Giza,Full-time,Female,2025-09-04,,Active,0.32,,5,17500
+EMP-0444,Ghada Tawfik,Sales,Account Executive,Senior,Giza,Full-time,Male,2025-09-10,,Active,0.31,,4,48900
+EMP-0241,Rania Shoukry,Sales,Business Development Specialist,Associate,Cairo HQ,Full-time,Male,2025-09-14,,Active,0.30,,3,21300
+EMP-0162,Maged Hafez,Sales,Sales Team Lead,Associate,Cairo HQ,Full-time,Female,2025-09-19,,Active,0.28,,5,19600
+EMP-0285,Rola Mekawy,Sales,Business Development Specialist,Senior,Alexandria,Full-time,Female,2025-10-25,,Active,0.18,,5,44500
+EMP-0528,Passant Khalil,Sales,Sales Team Lead,Associate,Cairo HQ,Full-time,Female,2025-10-29,,Active,0.17,,5,19800
+EMP-0296,Wael Fahmy,Sales,Sales Team Lead,Specialist,Cairo HQ,Part-time,Female,2025-12-07,,Active,0.07,,4,33200
