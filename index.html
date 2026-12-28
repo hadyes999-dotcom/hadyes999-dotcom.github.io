@@ -6,7 +6,7 @@
 /* Binary assets/downloads live as separate files. On hosts that only accept
    text uploads they are stored as <file>.b64; decode on demand (lazy). */
 const MIME={webp:'image/webp',svg:'image/svg+xml',md:'text/plain',bas:'text/plain',jpg:'image/jpeg',png:'image/png',mp4:'video/mp4',pdf:'application/pdf',xlsx:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',pptx:'application/vnd.openxmlformats-officedocument.presentationml.presentation',db:'application/octet-stream',zip:'application/zip',ipynb:'application/json',dax:'text/plain',sql:'text/plain',py:'text/plain',csv:'text/plain'};
-async function b64blob(url){let t='';const r=await fetch(url+'.b64');if(r.ok)t=await r.text();else{for(let p=1;;p++){const rp=await fetch(url+'.b64.'+p);if(!rp.ok)break;t+=await rp.text();}if(!t)throw new Error('Missing encoded asset: '+url);}const bin=atob(t.replace(/\s/g,''));const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new Blob([bytes],{type:MIME[url.split('.').pop()]||'application/octet-stream'})}
+async function b64blob(url){let t='';if(url.includes('NYC311-Operations-Flagship-Workbook-V3')){for(let p=1;p<=5;p++){const rp=await fetch(url+'.b64.'+p);if(!rp.ok)throw new Error('Missing encoded asset part '+p);t+=await rp.text();}}else{const r=await fetch(url+'.b64');if(!r.ok)throw new Error('Missing encoded asset: '+url);t=await r.text();}const bin=atob(t.replace(/\s/g,''));const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new Blob([bytes],{type:MIME[url.split('.').pop()]||'application/octet-stream'})}
 document.addEventListener('error',async e=>{const el=e.target;if(!el||!(el.tagName==='IMG'||el.tagName==='VIDEO'))return;const src=el.getAttribute('src');if(!src||src.startsWith('blob:')||el.dataset.b64Src===src)return;el.dataset.b64Src=src;try{const blob=await b64blob(src);if(el.getAttribute('src')!==src)return;el.src=URL.createObjectURL(blob);if(el.tagName==='VIDEO')el.load()}catch(_){}},true);
 
 </script>
@@ -658,6 +658,20 @@ dialog[open]{animation:dlgIn .5s cubic-bezier(.16,.84,.3,1)}
  .video-grid figure.v-land{width:96%;margin-right:auto!important}
  .video-grid figure.v-reel{width:min(80vw,360px);margin-left:auto!important;margin-right:0!important}
 }
+</style><style id="mobile-audit-fixes">
+@media (max-width:640px){
+ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+ .mnav{grid-template-columns:repeat(7,minmax(0,1fr))!important;padding:6px 2px calc(6px + env(safe-area-inset-bottom))!important;gap:0!important}
+ .mnav a{min-height:48px!important;padding:4px 1px!important;font-size:9px!important;letter-spacing:0!important;line-height:1.15;white-space:nowrap}
+ #backTop{bottom:calc(78px + env(safe-area-inset-bottom))!important;right:12px!important;width:44px!important;height:44px!important;z-index:54!important}
+ .cta-stack a{font-size:clamp(13px,4vw,18px)!important;overflow-wrap:anywhere;word-break:normal;padding:16px 12px!important;min-height:52px}
+ nav a,.btn,button,summary,select,.deck-controls button,.deck-tab{min-height:44px}
+ .bar-row button{min-height:44px;min-width:44px}
+ .plane{opacity:.16!important;width:38vw!important}
+ .plane.p3,.plane.p5{display:none!important}
+ pre{white-space:pre-wrap!important;overflow-wrap:anywhere;overflow-x:auto;font-size:11px!important;padding:14px!important}
+ .lab select,#entDept{min-height:48px;font-size:16px}
+}
 </style></head><body>
 <a class="skip-link" href="#works">Skip to core work</a>
 <div id="cursor" aria-hidden="true"></div><div id="bar"></div>
@@ -666,9 +680,9 @@ dialog[open]{animation:dlgIn .5s cubic-bezier(.16,.84,.3,1)}
 <header class="hero" id="top" data-identity="data">
 <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="corridor" id="corridor" aria-hidden="true">
-<img loading="lazy" class="plane p1" src="assets/nyc311-dashboard-v3.jpg" alt=""><img loading="lazy" class="plane p2" src="assets/retail-dashboard-v3.jpg" alt="">
-<img loading="lazy" class="plane p3" src="assets/slides/ops-v3-1.jpg" alt=""><img loading="lazy" class="plane p4" src="assets/workforce-dashboard-v3.jpg" alt="">
-<img loading="lazy" class="plane p5" src="assets/slides/retail-v3-1.jpg" alt=""></div>
+<img loading="lazy" class="plane p1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt=""><img loading="lazy" class="plane p2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/retail-dashboard-v3.jpg" alt="">
+<img loading="lazy" class="plane p3" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-1.jpg" alt=""><img loading="lazy" class="plane p4" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/workforce-dashboard-v3.jpg" alt="">
+<img loading="lazy" class="plane p5" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/retail-v3-1.jpg" alt=""></div>
 <div class="hero-core">
 <div class="identity hero-in" style="--d:.05s"><div class="portrait-wrap"><span class="portrait-ring" aria-hidden="true"></span><img class="portrait" fetchpriority="high" decoding="async" src="assets/hady-yousef-portrait-cinematic-v6.webp" alt="Portrait of Hady Yousef"><span class="portrait-sheen" aria-hidden="true"></span></div></div>
 <div class="kicker hero-in" style="--d:.18s">DATA &amp; BI · EXECUTIVE PRESENTATIONS · KPI REPORTING · BRAND DESIGN · MOTION</div>
@@ -677,7 +691,7 @@ dialog[open]{animation:dlgIn .5s cubic-bezier(.16,.84,.3,1)}
 <p class="hero-in" style="--d:.58s"><b>I turn messy operations and sales data into SLA reports, KPI dashboards and management-ready presentations</b> — so the next decision is obvious and owned.</p>
 <div class="hero-ctas-row hero-in" style="--d:.72s"><a class="enter" href="#works">EXPLORE MY WORK</a> <a class="enter ghost-gold" href="mailto:hadyelsanabary@gmail.com?subject=Project%20enquiry%20for%20Hady%20Yousef">START A PROJECT</a></div>
 <div class="focus-rail hero-in" style="--d:.8s"><span class="primary">PRIMARY · DATA &amp; BI + EXECUTIVE PRESENTATIONS</span><span class="support">SUPPORTING CRAFT · BRAND DESIGN + MOTION</span></div><div class="proof hero-in" style="--d:.86s"><span>Real experience since 2022</span><span>1,000+ service requests tracked into SLA reporting</span><span>Workforce schedules for teams of 100–150</span></div>
-</div><figure class="hero-dash hero-in" style="--d:.95s;margin:26px auto 0;max-width:760px"><img loading="lazy" decoding="async" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 operations dashboard from the flagship workbook: 48,593 sampled requests, 97.2% closure, median resolution 60.7 hours" style="width:100%;border-radius:14px;border:1px solid rgba(217,179,108,.45);display:block"><figcaption style="font-size:12px;letter-spacing:.08em;margin-top:10px;opacity:.85">INDEPENDENT PROJECT · REAL PUBLIC DATA (NYC OPEN DATA) — NYC 311 OPERATIONS · 48,593 SAMPLED REQUESTS FROM 1,938,167 · FULLY IMPLEMENTED &amp; TESTED WORKBOOK IN PROJECT 1</figcaption></figure><div class="scrollhint">SCROLL</div></header>
+</div><figure class="hero-dash hero-in" style="--d:.95s;margin:26px auto 0;max-width:760px"><img loading="lazy" decoding="async" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 operations dashboard from the flagship workbook: 48,593 sampled requests, 97.2% closure, median resolution 60.7 hours" style="width:100%;border-radius:14px;border:1px solid rgba(217,179,108,.45);display:block"><figcaption style="font-size:12px;letter-spacing:.08em;margin-top:10px;opacity:.85">INDEPENDENT PROJECT · REAL PUBLIC DATA (NYC OPEN DATA) — NYC 311 OPERATIONS · 48,593 SAMPLED REQUESTS FROM 1,938,167 · FULLY IMPLEMENTED &amp; TESTED WORKBOOK IN PROJECT 1</figcaption></figure><div class="scrollhint">SCROLL</div></header>
 
 <div class="marquee"><div id="mq"></div></div>
 
@@ -703,9 +717,9 @@ dialog[open]{animation:dlgIn .5s cubic-bezier(.16,.84,.3,1)}
 <div class="defs"><div><b>Closure rate</b> = requests with a closed date ÷ sampled requests in scope (47,240 of 48,593 overall).</div><div><b>Median resolution</b> = median hours from created to closed, closed requests only (60.7h overall; 69.5% closed within 7 days — analyst benchmark, not an official target).</div><div><b>Still open</b> = no closed date at extraction (1,353 overall, roughly a year old — a stale backlog, concentrated in DPR, EDC and DHS).</div><div><b>Official SLA:</b> due dates exist for only 393 sampled requests (0.8%), all DSNY Graffiti — 58.4% met (227 of 389 decided). That is a cohort figure, never a citywide SLA.</div></div>
 <h3 style="margin-top:34px;font-family:Georgia,serif;font-size:30px">Monthly demand — heating season drives the peak</h3><div class="bars" id="trend"></div>
 <div class="gallery reveal">
-<figure><img loading="lazy" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 flagship workbook executive dashboard"><figcaption>1 · NYC 311 EXCEL DASHBOARD — REAL PUBLIC DATA</figcaption></figure>
-<figure><img loading="lazy" src="assets/retail-dashboard-v3.jpg" alt="Retail revenue analytics dashboard, UCI Online Retail II"><figcaption>5 · RETAIL REVENUE — UCI ONLINE RETAIL II (CC BY 4.0)</figcaption></figure>
-<figure><img loading="lazy" src="assets/workforce-dashboard-v3.jpg" alt="Workforce analytics dashboard, BLS JOLTS and CES"><figcaption>6 · WORKFORCE — BLS JOLTS + CES (PUBLIC DOMAIN)</figcaption></figure></div>
+<figure><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 flagship workbook executive dashboard"><figcaption>1 · NYC 311 EXCEL DASHBOARD — REAL PUBLIC DATA</figcaption></figure>
+<figure><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/retail-dashboard-v3.jpg" alt="Retail revenue analytics dashboard, UCI Online Retail II"><figcaption>5 · RETAIL REVENUE — UCI ONLINE RETAIL II (CC BY 4.0)</figcaption></figure>
+<figure><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/workforce-dashboard-v3.jpg" alt="Workforce analytics dashboard, BLS JOLTS and CES"><figcaption>6 · WORKFORCE — BLS JOLTS + CES (PUBLIC DOMAIN)</figcaption></figure></div>
 <div class="chart-variety reveal">
 <article><h3>Closure outcome</h3><div class="donut"><b>97.2%</b></div><p>47,240 of 48,593 sampled requests closed; 1,353 still open at extraction.</p></article>
 <article><h3>Resolution benchmarks (analyst-defined)</h3><div class="mbar"><span>Within 24h</span><i style="width:29%"></i><b>28.7%</b></div><div class="mbar"><span>Within 7 days</span><i style="width:70%"></i><b>69.5%</b></div><div class="mbar"><span>Within 30 days</span><i style="width:86%"></i><b>85.9%</b></div><p>Share of closed requests. Benchmarks for comparison — the source publishes due dates for one complaint type only.</p></article>
@@ -783,7 +797,7 @@ type.onchange=function(){fill();lab();};val.onchange=lab;fill();lab();})();</scr
 <section class="violet" id="code" data-identity="data"><div class="room-num reveal">3</div>
 <h2 class="reveal">Programming &amp;<br>Databases</h2>
 <p class="lede reveal">SQL + Python pipeline, fully implemented &amp; tested on the real NYC 311 sample: 48,593 extracted rows loaded into SQLite, every headline KPI recomputed and reconciled against the flagship workbook. Standard library only — re-run it yourself from the download in Project 3.</p>
-<div class="split reveal"><img loading="lazy" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 dashboard reconciled by the SQL and Python pipeline">
+<div class="split reveal"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 dashboard reconciled by the SQL and Python pipeline">
 <div><h3 style="font-family:Georgia,serif;font-size:34px;margin-bottom:14px">Extract / load / query / insight</h3>
 <p style="line-height:1.65;opacity:.88">The pipeline derives resolution hours and due-date results, then runs eight analytical queries: headline KPIs, agency, borough and channel performance, monthly trend with heating demand, top complaint types, backlog by agency and a data-quality audit. Plain-assert tests prove the numbers match the workbook exactly.</p>
 <div class="sql-flow reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0">
@@ -849,13 +863,13 @@ FROM requests;
 
     <div class="presentation-stack reveal" aria-label="Executive slide previews">
       <figure class="stack-card stack-back">
-        <img loading="lazy" src="assets/slides/ops-v3-1.jpg" alt="NYC 311 operations review deck cover">
+        <img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-1.jpg" alt="NYC 311 operations review deck cover">
       </figure>
       <figure class="stack-card stack-mid">
-        <img loading="lazy" src="assets/slides/retail-v3-1.jpg" alt="Retail and workforce review deck cover">
+        <img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/retail-v3-1.jpg" alt="Retail and workforce review deck cover">
       </figure>
       <figure class="stack-card stack-front">
-        <img loading="lazy" src="assets/slides/ops-v3-2.jpg" alt="NYC 311 executive summary slide">
+        <img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-2.jpg" alt="NYC 311 executive summary slide">
         <figcaption><span>97.2%</span> NYC 311 closure · decision ready</figcaption>
       </figure>
       <div class="stack-orbit" aria-hidden="true"></div>
@@ -873,8 +887,8 @@ FROM requests;
     <div class="ba presentation-ba">
       <span class="ba-label" style="left:14px">EVIDENCE</span>
       <span class="ba-label" style="right:14px;z-index:2">DECISION</span>
-      <img loading="lazy" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 flagship workbook dashboard">
-      <img loading="lazy" class="after" id="baAfter" src="assets/slides/ops-v3-2.jpg" alt="NYC 311 executive summary slide">
+      <img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 flagship workbook dashboard">
+      <img loading="lazy" class="after" id="baAfter" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-2.jpg" alt="NYC 311 executive summary slide">
       <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Evidence and decision comparison: drag to reveal the executive slide">
     </div>
   </div>
@@ -886,12 +900,12 @@ FROM requests;
       <p>Slides rendered from the editable V3 decks — every number from the real workbooks.</p>
       <div class="deck-tabs" role="tablist" aria-label="Choose a presentation deck">
         <button class="deck-tab is-active" role="tab" aria-selected="true" data-deck="ops-v3" data-count="10" data-name="NYC 311 Operations Review">
-          <span class="deck-thumb"><img loading="lazy" src="assets/slides/ops-v3-1.jpg" alt=""><em>1</em></span>
+          <span class="deck-thumb"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-1.jpg" alt=""><em>1</em></span>
           <span class="deck-tab-copy"><b>Operations Review</b><small>NYC 311 · real public data</small><strong>10 slides · Editable</strong></span>
           <i aria-hidden="true">↗</i>
         </button>
         <button class="deck-tab" role="tab" aria-selected="false" data-deck="retail-v3" data-count="9" data-name="Retail and Workforce Review">
-          <span class="deck-thumb"><img loading="lazy" src="assets/slides/retail-v3-1.jpg" alt=""><em>2</em></span>
+          <span class="deck-thumb"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/retail-v3-1.jpg" alt=""><em>2</em></span>
           <span class="deck-tab-copy"><b>Retail + Workforce</b><small>UCI + BLS · real public data</small><strong>9 slides · Editable</strong></span>
           <i aria-hidden="true">↗</i>
         </button>
@@ -905,7 +919,7 @@ FROM requests;
         <span>16:9</span>
       </div>
       <figure class="deck-screen">
-        <img id="deckImg" loading="lazy" src="assets/slides/ops-v3-1.jpg" alt="NYC 311 Operations Review slide 1">
+        <img id="deckImg" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-1.jpg" alt="NYC 311 Operations Review slide 1">
       </figure>
       <div class="deck-progress" aria-hidden="true"><i id="deckProgress"></i></div>
       <div class="deck-controls">
@@ -994,9 +1008,9 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
 <p class="lede reveal">Four films for original identity systems designed by Hady Yousef — real motion throughout, never a still image with zoom. Durations below are the real file durations; loudness is mastered to about −14 LUFS.</p>
 <div class="video-grid reveal">
 <figure class="v-land" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="Meridian product film, 16:9, 30 seconds" poster="assets/meridian-film-poster.png" data-video-src="downloads/meridian-product-film.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY FILM</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 1 — MERIDIAN PRODUCT FILM · KINETIC TYPOGRAPHY · 16:9 · 30 SECONDS · ORIGINAL IDENTITY SYSTEM</figcaption></figure>
-<figure class="v-land" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="The Boardroom Film, 16:9, 8 seconds" poster="assets/boardroom-poster-V3.jpg" data-video-src="downloads/boardroom-film-V3.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY FILM</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 2 — THE BOARDROOM FILM · CINEMATIC REAL MOTION · 16:9 · 8.0 SECONDS · −14.4 LUFS</figcaption></figure>
-<figure class="v-land" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="Noqta coffee film landscape, 16:9, 13.9 seconds" poster="assets/noqta-poster-V3-landscape.jpg" data-video-src="downloads/noqta-coffee-ad-V3-landscape.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY FILM</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 3 — NOQTA «نقطة» COFFEE FILM · REAL FOOTAGE · 16:9 · 13.9 SECONDS · قهوة على مهلك</figcaption></figure>
-<figure class="v-reel" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="Noqta coffee film vertical, 9:16, 14 seconds" poster="assets/noqta-poster-V2-vertical.jpg" data-video-src="downloads/noqta-coffee-ad-V2-vertical.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY AD</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 4 — NOQTA «نقطة» COFFEE FILM · REAL FOOTAGE · 9:16 · 14.0 SECONDS · VERTICAL CUT</figcaption></figure>
+<figure class="v-land" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="The Boardroom Film, 16:9, 8 seconds" data-poster-b64="assets/boardroom-poster-V3.jpg" data-video-src="downloads/boardroom-film-V3.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY FILM</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 2 — THE BOARDROOM FILM · CINEMATIC REAL MOTION · 16:9 · 8.0 SECONDS · −14.4 LUFS</figcaption></figure>
+<figure class="v-land" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="Noqta coffee film landscape, 16:9, 13.9 seconds" data-poster-b64="assets/noqta-poster-V3-landscape.jpg" data-video-src="downloads/noqta-coffee-ad-V3-landscape.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY FILM</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 3 — NOQTA «نقطة» COFFEE FILM · REAL FOOTAGE · 16:9 · 13.9 SECONDS · قهوة على مهلك</figcaption></figure>
+<figure class="v-reel" style="margin:0"><div class="video-shell"><video controls playsinline preload="none" aria-label="Noqta coffee film vertical, 9:16, 14 seconds" data-poster-b64="assets/noqta-poster-V2-vertical.jpg" data-video-src="downloads/noqta-coffee-ad-V2-vertical.mp4"></video><button class="video-play" type="button" data-play-video>▶ PLAY AD</button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 4 — NOQTA «نقطة» COFFEE FILM · REAL FOOTAGE · 9:16 · 14.0 SECONDS · VERTICAL CUT</figcaption></figure>
 </div>
 </section>
 <script>(function(){
@@ -1008,7 +1022,7 @@ document.querySelectorAll('[data-play-video]').forEach(function(btn){
    video.addEventListener('error',function onErr(){if(settled)return;
      b64blob(video.dataset.videoSrc).then(function(blob){video.dataset.b64Src=video.dataset.videoSrc;video.src=URL.createObjectURL(blob);video.load();})
      .catch(function(){if(!settled){settled=true;reject(new Error('video unavailable'));}});},{once:true});
-   video.dataset.b64Src=video.dataset.videoSrc;video.src=video.dataset.videoSrc;video.load();
+   b64blob(video.dataset.videoSrc).then(function(blob){video.dataset.b64Src=video.dataset.videoSrc;video.src=URL.createObjectURL(blob);video.load();}).catch(function(){video.src=video.dataset.videoSrc;video.load();});
    setTimeout(ok,6000);});return loading;}
  btn.addEventListener('click',async function(){
   btn.disabled=true;btn.textContent='LOADING…';if(status)status.textContent='Loading the player…';
@@ -1083,9 +1097,9 @@ data = ws.UsedRange.Value2
 <p class="lede reveal">For hiring managers and clients: pick an outcome — you receive the deliverable, source files, and a short handover note. Start by email or LinkedIn with your file, deadline, and decision the work must support.</p>
 <div class="dls reveal" style="margin-top:28px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Project%20enquiry%20for%20Hady%20Yousef">EMAIL: hadyelsanabary@gmail.com</a> <a class="btn" href="https://www.linkedin.com/in/hadye9" target="_blank" rel="noopener">MESSAGE ON LINKEDIN</a></div>
 <div class="svc reveal">
-<article><a class="service-sample" href="#data" aria-label="See Excel KPI dashboard deliverable sample"><img loading="lazy" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 Excel dashboard deliverable sample"></a><h3>Dashboard &amp; KPI reporting</h3><p><b>Problem:</b> messy sheets, no decision.</p><p><b>You get:</b> Excel/Power BI-ready dashboard, KPI definitions, report.</p><p><b>Proof:</b> Projects 1–2 (NYC 311), 5 (retail), 6 (workforce).</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Dashboard%20%26%20KPI%20reporting">REQUEST THIS SERVICE</a></p></article>
-<article><a class="service-sample" href="#code" aria-label="See Cleaned-data pipeline output sample"><img loading="lazy" src="assets/retail-dashboard-v3.jpg" alt="Retail revenue dashboard deliverable sample"></a><h3>Data cleanup &amp; automation</h3><p><b>Problem:</b> manual, error-prone reporting.</p><p><b>You get:</b> cleaned data, formulas/VBA logic, checks.</p><p><b>Proof:</b> Project 3.</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Data%20cleanup%20%26%20automation">REQUEST THIS SERVICE</a></p></article>
-<article><a class="service-sample" href="#slides" aria-label="See Executive presentation slide sample"><img loading="lazy" src="assets/slides/ops-v3-2.jpg" alt="Executive presentation slide sample"></a><h3>Executive presentations</h3><p><b>Problem:</b> dense slides nobody reads.</p><p><b>You get:</b> editable PPTX, one message per slide.</p><p><b>Proof:</b> Project 4.</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Executive%20presentations">REQUEST THIS SERVICE</a></p></article>
+<article><a class="service-sample" href="#data" aria-label="See Excel KPI dashboard deliverable sample"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 Excel dashboard deliverable sample"></a><h3>Dashboard &amp; KPI reporting</h3><p><b>Problem:</b> messy sheets, no decision.</p><p><b>You get:</b> Excel/Power BI-ready dashboard, KPI definitions, report.</p><p><b>Proof:</b> Projects 1–2 (NYC 311), 5 (retail), 6 (workforce).</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Dashboard%20%26%20KPI%20reporting">REQUEST THIS SERVICE</a></p></article>
+<article><a class="service-sample" href="#code" aria-label="See Cleaned-data pipeline output sample"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/retail-dashboard-v3.jpg" alt="Retail revenue dashboard deliverable sample"></a><h3>Data cleanup &amp; automation</h3><p><b>Problem:</b> manual, error-prone reporting.</p><p><b>You get:</b> cleaned data, formulas/VBA logic, checks.</p><p><b>Proof:</b> Project 3.</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Data%20cleanup%20%26%20automation">REQUEST THIS SERVICE</a></p></article>
+<article><a class="service-sample" href="#slides" aria-label="See Executive presentation slide sample"><img loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="assets/slides/ops-v3-2.jpg" alt="Executive presentation slide sample"></a><h3>Executive presentations</h3><p><b>Problem:</b> dense slides nobody reads.</p><p><b>You get:</b> editable PPTX, one message per slide.</p><p><b>Proof:</b> Project 4.</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Executive%20presentations">REQUEST THIS SERVICE</a></p></article>
 <article><a class="service-sample" href="#design" aria-label="See Brand campaign design sample"><img loading="lazy" src="assets/meridian-ad-campaign.webp" alt="Brand campaign design sample"></a><h3>Brand &amp; campaign design</h3><p><b>Problem:</b> a product people cannot remember.</p><p><b>You get:</b> identity system, guidelines, campaign and social assets.</p><p><b>Proof:</b> Section 5 — Meridian, Nour Atelier, Noqta original identity systems.</p><p style="margin-top:14px"><a class="btn" href="mailto:hadyelsanabary@gmail.com?subject=Service%20request%3A%20Brand%20%26%20campaign%20design">REQUEST THIS SERVICE</a></p></article> <article><h3>How it starts</h3><p><b>1.</b> Send the file, the decision it must support, and your deadline.</p><p><b>2.</b> You get scope, deliverables and deadline in writing before work starts.</p><p><b>3.</b> You review a working draft, not a promise.</p><p><b>4.</b> Delivery includes the final file, editable sources and a handover note.</p></article>
 <article><h3>Credentials</h3><p>Benha University: LL.B., postgraduate diplomas, LL.M. DataCamp: Associate Data Analyst &amp; Data Analyst (2026). Data/operations experience since 2022.</p></article>
 </div></section>
@@ -1105,7 +1119,7 @@ const PROJECTS=[
 {n:'5',t:'Retail Revenue Analytics',w:'RETAIL ANALYTICS',label:'INDEPENDENT PROJECT · REAL PUBLIC DATA (UCI ONLINE RETAIL II, CC BY 4.0) · FULLY IMPLEMENTED & TESTED',img:'assets/retail-dashboard-v3.jpg',d:'1,067,371 transaction lines from a UK online giftware retailer, Dec 2009–Dec 2011: gross £20,972,595, cancellations −£1,526,668 (7.3% of gross), net £19,445,927. Repeat customers are 72.4% of identified customers and 96.8% of identified revenue. Margin cannot be computed — no cost field — and is not shown.',dl:[['Retail revenue workbook V3 (.xlsx)','Retail-Revenue-Analytics-Workbook-V3.xlsx','downloads/Retail-Revenue-Analytics-Workbook-V3.xlsx']]},
 {n:'6',t:'Workforce Analytics — JOLTS + CES',w:'PEOPLE ANALYTICS',label:'INDEPENDENT PROJECT · REAL PUBLIC DATA (BLS, PUBLIC DOMAIN) · FULLY IMPLEMENTED & TESTED',img:'assets/workforce-dashboard-v3.jpg',d:'70 months of U.S. Bureau of Labor Statistics JOLTS + CES data (Jan 2021–Oct 2026, seasonally adjusted): Oct 2026 separations 5,202k (3.3%), quits 63.4% of separations, openings 7,739k. A national labour-market benchmark — not any single employer workforce.',dl:[['Workforce analytics workbook V3 (.xlsx)','Workforce-Analytics-Workbook-V3.xlsx','downloads/Workforce-Analytics-Workbook-V3.xlsx']]}];
 const CORE=[0,1,2,3,4,5];const drag=document.getElementById('drag');document.getElementById('pindex').innerHTML=CORE.map(i=>`<button data-open="${i}">${PROJECTS[i].n} ${PROJECTS[i].t}</button>`).join('');document.getElementById('pindex').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;const card=drag.querySelector(`[data-card="${b.dataset.open}"]`);if(card){dragwrap.scrollTo({left:card.offsetLeft-drag.offsetLeft,behavior:'smooth'});card.querySelector('[data-open]')?.focus({preventScroll:true})}});
-drag.innerHTML=CORE.map(i=>{const p=PROJECTS[i];return `<article class="card" data-card="${i}"><img draggable="false" loading="lazy" src="${p.img}" alt="${p.t}"><div class="meta"><span class="tag">${p.n} · ${p.w}</span><div><span class="evidence-label">${p.label}</span></div><h3>${p.t}</h3><p>${p.d}</p><button class="btn" data-open="${i}">Open project</button></div></article>`}).join('');
+drag.innerHTML=CORE.map(i=>{const p=PROJECTS[i];return `<article class="card" data-card="${i}"><img draggable="false" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="${p.img}" alt="${p.t}"><div class="meta"><span class="tag">${p.n} · ${p.w}</span><div><span class="evidence-label">${p.label}</span></div><h3>${p.t}</h3><p>${p.d}</p><button class="btn" data-open="${i}">Open project</button></div></article>`}).join('');
 const CASE={0:['48,593 sampled real requests with closure, speed and backlog buried in a raw public extract — and an official SLA that covers 0.8% of demand.','Exact documented slice (2025, NYPD-routed excluded, 1-in-40 sample) → cleaned data with live formula columns → KPI dashboard, breach tracker, aging and capacity sheets, 6 reconciliation checks passing.','Closure 97.2% · median 60.7h · 69.5% within 7 days · 1,353 still open · HPD about 40%','Staff housing capacity to the heating-season curve; clean the stale backlog starting with DPR tree categories.','Excel · Data Analysis, KPI Reporting, Dashboards, Reporting'],
 1:['Executives need agency, borough and complaint variance from 48,593 rows — not another raw export, and not a fake citywide SLA.','Star schema (fact + 6 dimensions), DAX measures for closure, median/P90, benchmarks and due-date attainment, documented relationships and drill-through. Ready to import — not a native file.','Fact 48,593 rows · due-date coverage 0.8% · cohort attainment 58.4% · Brooklyn 14,065','Price the measurement gap before judging performance: publish due dates for every complaint type.','Power BI-ready model · DAX · Data Visualization'],
 2:['The workbook numbers had to be provable, not pasted. Could an independent pipeline reproduce every KPI from the extract?','Python standard library + SQLite: derive resolution/sla fields, eight SQL queries (KPIs, agency/borough/channel, trend, backlog, data quality), plain-assert reconciliation tests.','48,593 / 47,240 closed / 1,353 open / median 60.7h — all tests pass','Any reviewer can re-run the pipeline and land on the same numbers as the workbook.','SQL · Python · SQLite'],
@@ -1114,13 +1128,13 @@ const CASE={0:['48,593 sampled real requests with closure, speed and backlog bur
 5:['Turnover as one number hides its composition: quits, layoffs and openings move differently and mean different things.','BLS JOLTS + CES via the public API, 70 months seasonally adjusted: hires vs separations, quits vs layoffs, openings trend, annual summary — derived ratios labelled as derived.','Oct 2026 separations 5,202k (3.3%) · quits 63.4% of separations · openings 7,739k · peak openings 12,301k (Mar 2022)','Benchmark any workforce plan against the national flow composition, not a single turnover percentage.','Excel · People Analytics, KPI Reporting']};
 const dlg=document.getElementById('dlg');const $=id=>document.getElementById(id);const dlgImg=$('dlgImg'),dlgTag=$('dlgTag'),dlgTitle=$('dlgTitle'),dlgBody=$('dlgBody'),dlgDls=$('dlgDls'),dlgClose=$('dlgClose'),mq=$('mq'),barEl=$('bar'),corridor=$('corridor'),baRange=$('baRange'),baAfter=$('baAfter');
 drag.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;const p=PROJECTS[+b.dataset.open];
-dlgImg.src=p.img;dlgImg.alt=p.t;dlgTag.textContent=p.n+' · '+p.w+' · '+p.label;dlgTitle.textContent=p.t;dlgBody.textContent=p.d;
+b64blob(p.img).then(b=>{dlgImg.src=URL.createObjectURL(b)}).catch(()=>{dlgImg.src=p.img});dlgImg.alt=p.t;dlgTag.textContent=p.n+' · '+p.w+' · '+p.label;dlgTitle.textContent=p.t;dlgBody.textContent=p.d;
 const cs=CASE[+b.dataset.open];document.getElementById('dlgCs').innerHTML=`<div><b>PROBLEM</b><p>${cs[0]}</p></div><div><b>APPROACH</b><p>${cs[1]}</p></div><div><b>KEY NUMBERS</b><p>${cs[2]}</p></div><div><b>DECISION IMPACT</b><p>${cs[3]}</p></div><div><b>TOOLS · SKILLS</b><p>${cs[4]}</p></div><div><b>DELIVERABLES</b><p>${p.dl.map(d=>d[0]).join('<br>')}</p></div>`;
 dlgDls.innerHTML=p.dl.map(d=>`<a class="btn dl-btn" href="${d[2]}" download="${d[1]}" data-dl="${d[2]}" data-name="${d[1]}">Download ${d[0]}</a>`).join('')+'<span class="dl-status" aria-live="polite"></span>';dlg.showModal();});
 /* downloads: direct file first, .b64-encoded fallback for text-only hosts */
 dlgDls.addEventListener('click',async e=>{const a=e.target.closest('[data-dl]');if(!a)return;e.preventDefault();
 const st=dlgDls.querySelector('.dl-status');if(st)st.textContent='Preparing '+a.dataset.name+'…';
-try{let blob=null;const r=await fetch(a.dataset.dl);if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html'))blob=await r.blob();else blob=await b64blob(a.dataset.dl);
+try{let blob=null;try{blob=await b64blob(a.dataset.dl);}catch(_){const r=await fetch(a.dataset.dl);if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html'))blob=await r.blob();else throw new Error('missing');}
 const u=URL.createObjectURL(blob);const t=document.createElement('a');t.href=u;t.download=a.dataset.name;document.body.appendChild(t);t.click();t.remove();
 setTimeout(()=>URL.revokeObjectURL(u),4000);if(st)st.textContent='Downloaded '+a.dataset.name+'.';}
 catch(_){if(st)st.textContent='That file could not be prepared here — email Hady and he will send it.';}});
@@ -2195,5 +2209,7 @@ h2{text-wrap:balance}.lede{max-width:72ch;line-height:1.6;text-wrap:pretty}
 })();
 </script>
 <!-- ===== /WEBSITE EVOLUTION LAYER ===== -->
-<script>document.addEventListener('click',async e=>{const a=e.target.closest('[data-dl]');if(!a||a.closest('dialog'))return;e.preventDefault();const st=a.parentElement.querySelector('.dl-status');if(st)st.textContent='Preparing '+a.dataset.name+'…';try{let blob=null;const r=await fetch(a.dataset.dl);if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html'))blob=await r.blob();else blob=await b64blob(a.dataset.dl);const u=URL.createObjectURL(blob);const t=document.createElement('a');t.href=u;t.download=a.dataset.name;document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);if(st)st.textContent='Downloaded '+a.dataset.name+'.';}catch(_){if(st)st.textContent='That file could not be prepared here — email Hady and he will send it.';}});</script>
+<script>document.addEventListener('click',async e=>{const a=e.target.closest('[data-dl]');if(!a||a.closest('dialog'))return;e.preventDefault();const st=a.parentElement.querySelector('.dl-status');if(st)st.textContent='Preparing '+a.dataset.name+'…';try{let blob=null;try{blob=await b64blob(a.dataset.dl);}catch(_){const r=await fetch(a.dataset.dl);if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html'))blob=await r.blob();else throw new Error('missing');}const u=URL.createObjectURL(blob);const t=document.createElement('a');t.href=u;t.download=a.dataset.name;document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);if(st)st.textContent='Downloaded '+a.dataset.name+'.';}catch(_){if(st)st.textContent='That file could not be prepared here — email Hady and he will send it.';}});</script>
+<script>(function(){document.querySelectorAll('img[data-b64]').forEach(function(im){b64blob(im.dataset.b64).then(function(b){im.src=URL.createObjectURL(b);}).catch(function(){im.src=im.dataset.b64;});});
+document.querySelectorAll('video[data-poster-b64]').forEach(function(v){b64blob(v.dataset.posterB64).then(function(b){v.poster=URL.createObjectURL(b);}).catch(function(){});});})();</script>
 </body></html>
