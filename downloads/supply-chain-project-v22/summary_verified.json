@@ -1,0 +1,172 @@
+{
+  "kpis": [
+    {
+      "total_orders": 5000,
+      "on_time_orders": 3011,
+      "late_orders": 1989,
+      "otd_pct": 60.2,
+      "avg_delivery_days": 2.7,
+      "total_gmv_usd": 790338.94,
+      "revenue_at_risk_usd": 311985.46,
+      "avg_ship_cost_usd": 3.49
+    }
+  ],
+  "by_region": [
+    {
+      "region": "Cairo & Giza",
+      "orders": 2282,
+      "on_time_orders": 914,
+      "otd_pct": 40.1,
+      "avg_days": 2.56,
+      "risk_usd": 213275.0
+    },
+    {
+      "region": "Alexandria & Delta",
+      "orders": 1393,
+      "on_time_orders": 985,
+      "otd_pct": 70.7,
+      "avg_days": 2.68,
+      "risk_usd": 65664.0
+    },
+    {
+      "region": "Red Sea & Canal",
+      "orders": 734,
+      "on_time_orders": 639,
+      "otd_pct": 87.1,
+      "avg_days": 2.83,
+      "risk_usd": 15545.0
+    },
+    {
+      "region": "Upper Egypt",
+      "orders": 591,
+      "on_time_orders": 473,
+      "otd_pct": 80.0,
+      "avg_days": 3.11,
+      "risk_usd": 17502.0
+    }
+  ],
+  "by_carrier": [
+    {
+      "carrier": "MetroDrop",
+      "orders": 1272,
+      "otd_pct": 86.0,
+      "avg_days": 1.83,
+      "avg_cost_usd": 4.47
+    },
+    {
+      "carrier": "SwiftLine",
+      "orders": 1245,
+      "otd_pct": 76.4,
+      "avg_days": 2.22,
+      "avg_cost_usd": 3.79
+    },
+    {
+      "carrier": "NileExpress",
+      "orders": 1271,
+      "otd_pct": 51.5,
+      "avg_days": 2.95,
+      "avg_cost_usd": 3.08
+    },
+    {
+      "carrier": "CargoCore",
+      "orders": 1212,
+      "otd_pct": 25.7,
+      "avg_days": 3.84,
+      "avg_cost_usd": 2.59
+    }
+  ],
+  "delay_reasons": [
+    {
+      "delay_reason": "Traffic / Route",
+      "late_orders": 560,
+      "pct_of_late": 28.2
+    },
+    {
+      "delay_reason": "Warehouse Pick Delay",
+      "late_orders": 478,
+      "pct_of_late": 24.0
+    },
+    {
+      "delay_reason": "Carrier Capacity",
+      "late_orders": 400,
+      "pct_of_late": 20.1
+    },
+    {
+      "delay_reason": "Address Incomplete",
+      "late_orders": 363,
+      "pct_of_late": 18.3
+    },
+    {
+      "delay_reason": "Customs / Hub Hold",
+      "late_orders": 188,
+      "pct_of_late": 9.5
+    }
+  ],
+  "monthly_otd": [
+    {
+      "order_month": "2026-01",
+      "orders": 440,
+      "otd_pct": 62.3
+    },
+    {
+      "order_month": "2026-02",
+      "orders": 402,
+      "otd_pct": 61.9
+    },
+    {
+      "order_month": "2026-03",
+      "orders": 437,
+      "otd_pct": 61.6
+    },
+    {
+      "order_month": "2026-04",
+      "orders": 413,
+      "otd_pct": 57.9
+    },
+    {
+      "order_month": "2026-05",
+      "orders": 463,
+      "otd_pct": 61.6
+    },
+    {
+      "order_month": "2026-06",
+      "orders": 400,
+      "otd_pct": 59.3
+    },
+    {
+      "order_month": "2026-07",
+      "orders": 416,
+      "otd_pct": 57.7
+    },
+    {
+      "order_month": "2026-08",
+      "orders": 424,
+      "otd_pct": 60.8
+    },
+    {
+      "order_month": "2026-09",
+      "orders": 408,
+      "otd_pct": 58.1
+    },
+    {
+      "order_month": "2026-10",
+      "orders": 438,
+      "otd_pct": 66.2
+    },
+    {
+      "order_month": "2026-11",
+      "orders": 413,
+      "otd_pct": 57.4
+    },
+    {
+      "order_month": "2026-12",
+      "orders": 346,
+      "otd_pct": 56.6
+    }
+  ],
+  "meta": {
+    "dataset": "synthetic_5000_orders",
+    "seed": 20261228,
+    "is_real_client": false
+  }
+}
