@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-28-ELITE-v25.2-lux-calibration spotless neo-pharaonic -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-28-ELITE-v26-motion-visuals marquee-fixed visual-strip mobile-sc-fixed -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: six independent projects on three real public datasets — NYC 311, UCI Online Retail II and BLS JOLTS/CES — with interactive dashboards, executive decks and a tested SQL + Python pipeline.">
@@ -933,6 +933,28 @@ img{content-visibility:auto}
 </nav><div class="scrollhint">SCROLL</div></header>
 
 <div class="marquee"><div id="mq"></div></div>
+<!-- V26:STRIP --><div class="v26-strip" aria-label="Four worlds visual preview strip">
+  <a class="v26-tile" href="#supply-chain-lab">
+    <img src="assets/v22/supply-chain-cover.webp" loading="lazy" decoding="async" alt="Supply Chain and Delivery SLA Intelligence">
+    <span><small>WORLD 01 · DATA &amp; BI</small><b>Supply Chain SLA</b></span>
+  </a>
+  <a class="v26-tile" href="#flagship-brands">
+    <img src="assets/v22/khemet-hero.webp" loading="lazy" decoding="async" alt="KHEMET Egyptian hospitality identity">
+    <span><small>WORLD 03 · LUXURY BRAND</small><b>KHEMET Hospitality</b></span>
+  </a>
+  <a class="v26-tile" href="#flagship-brands">
+    <img src="assets/v22/pulsegrid-hero.webp" loading="lazy" decoding="async" alt="PULSEGRID clean-energy EV hardware brand">
+    <span><small>WORLD 03 · TECH IDENTITY</small><b>PULSEGRID EV</b></span>
+  </a>
+  <a class="v26-tile" href="#flagship-brands">
+    <img src="assets/v22/monolith-swiss-bw.webp" loading="lazy" decoding="async" alt="MONOLITH Swiss brutalist monochrome posters">
+    <span><small>WORLD 03 · EDITORIAL B&amp;W</small><b>MONOLITH Posters</b></span>
+  </a>
+  <a class="v26-tile" href="#video">
+    <img src="assets/v22/motion-cinema-frame.webp" loading="lazy" decoding="async" alt="Screening Room motion direction frame">
+    <span><small>WORLD 04 · MOTION</small><b>Screening Room</b></span>
+  </a>
+</div><!-- /V26:STRIP -->
 
 <section id="works" data-identity="data"><div class="room-num reveal">1</div>
 <h2 class="reveal">Six core<br>projects.</h2>
@@ -3327,4 +3349,210 @@ footer#contact{
 }
 </style><!-- /V25:CSS -->
 
+<!-- V26:CSS --><style id="elite-v26-motion-visuals">
+/* ── 1) BULLETPROOF SILKY 60FPS MARQUEE (HIGH CONTRAST, NEVER STUCK) ─ */
+.marquee{
+  overflow:hidden!important;
+  background:#0d131d!important;
+  border-top:1px solid rgba(201,168,106,.55)!important;
+  border-bottom:1px solid rgba(201,168,106,.55)!important;
+  padding:15px 0!important;
+  transform:rotate(-0.8deg) translateZ(0)!important;
+  box-shadow:0 12px 32px rgba(0,0,0,.42)!important;
+  position:relative!important;
+  z-index:5!important;
+  animation:none!important;
+  contain:layout paint!important;
+}
+.marquee::before,.marquee::after{
+  content:""!important;
+  position:absolute!important;
+  top:0;bottom:0;width:min(90px,14vw);
+  z-index:2!important;
+  pointer-events:none!important;
+}
+.marquee::before{left:0;background:linear-gradient(90deg,#0b0d11,transparent)!important}
+.marquee::after{right:0;background:linear-gradient(270deg,#0b0d11,transparent)!important}
+#mq,.marquee div{
+  display:flex!important;
+  gap:0!important;
+  width:max-content!important;
+  color:#e8cf97!important;
+  font-weight:800!important;
+  font-size:13px!important;
+  letter-spacing:.22em!important;
+  white-space:nowrap!important;
+  will-change:transform!important;
+  transform:translate3d(0,0,0);
+  animation:v26Marquee 28s linear infinite!important;
+  animation-play-state:running!important;
+}
+.marquee.is-offscreen #mq,.marquee.is-offscreen div{
+  animation-play-state:running!important;
+}
+.marquee:hover #mq,.marquee:hover div{
+  animation-play-state:paused!important;
+}
+#mq>span{flex:0 0 auto!important;padding-right:36px!important}
+@keyframes v26Marquee{
+  0%{transform:translate3d(0,0,0)}
+  100%{transform:translate3d(-50%,0,0)}
+}
+
+/* ── 2) VISUALS STRIP UNDER MARQUEE (5 STUDIO PLATES, LUXURY MOTION) ─ */
+.v26-strip{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:12px;
+  padding:28px 4vw 18px;
+  max-width:1380px;
+  margin:0 auto;
+  position:relative;
+  z-index:3;
+}
+.v26-tile{
+  position:relative;
+  display:block;
+  border-radius:14px;
+  overflow:hidden;
+  aspect-ratio:16/10;
+  border:1px solid rgba(201,168,106,.28);
+  background:#0e1219;
+  text-decoration:none;
+  color:#efe7d7;
+  transition:transform .45s cubic-bezier(.22,.61,.36,1),border-color .35s ease,box-shadow .45s ease;
+}
+.v26-tile img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .65s cubic-bezier(.22,.61,.36,1),filter .45s ease;
+  filter:brightness(.86) contrast(1.04);
+}
+.v26-tile::after{
+  content:"";
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 35%,rgba(8,10,15,.88) 100%);
+  pointer-events:none;
+}
+.v26-tile span{
+  position:absolute;left:12px;right:12px;bottom:10px;z-index:2;
+  display:flex;flex-direction:column;gap:2px;
+}
+.v26-tile small{
+  font-size:9px;font-weight:800;letter-spacing:.14em;color:#e3c992;text-transform:uppercase;
+}
+.v26-tile b{
+  font-family:Georgia,serif;font-size:14.5px;line-height:1.15;color:#fff;font-weight:700;
+}
+.v26-tile:hover{
+  transform:translateY(-4px);
+  border-color:rgba(227,201,146,.72);
+  box-shadow:0 18px 38px rgba(0,0,0,.48),0 0 0 1px rgba(201,168,106,.22);
+}
+.v26-tile:hover img{transform:scale(1.045);filter:brightness(1) contrast(1.06)}
+
+/* ── 3) CLASSY LUXURY MICRO-MOTIONS (CALM, ARCHITECTURAL, ZERO JUNK) ─ */
+/* Subtle breathing gold aura on Neo-Pharaonic Sun-Disk */
+.pharaoh-emblem-bg{
+  animation:v26SunAura 12s ease-in-out infinite alternate!important;
+}
+@keyframes v26SunAura{
+  0%{opacity:.09;transform:translateX(-50%) scale(1)}
+  100%{opacity:.17;transform:translateX(-50%) scale(1.025)}
+}
+/* Shimmer glint across the stepped antique-gold Pharaonic dividers */
+.pharaoh-rule svg{
+  animation:v26EmblemGlow 5.5s ease-in-out infinite alternate!important;
+}
+@keyframes v26EmblemGlow{
+  0%{filter:drop-shadow(0 0 0 rgba(201,168,106,0));opacity:.78}
+  100%{filter:drop-shadow(0 0 8px rgba(201,168,106,.65));opacity:1}
+}
+/* Diagonal luxury light sweep across cards on hover (Cartier / museum glass) */
+.card,.v26-tile,#services article{position:relative;overflow:hidden}
+.card::after,#services article::after{
+  content:"";
+  position:absolute;
+  top:-40%;left:-120%;
+  width:60%;height:180%;
+  background:linear-gradient(105deg,transparent 0%,rgba(227,201,146,.12) 50%,transparent 100%);
+  transform:skewX(-18deg);
+  pointer-events:none;
+  transition:left .75s cubic-bezier(.22,.61,.36,1);
+}
+.card:hover::after,#services article:hover::after{left:145%}
+/* Subtle ambient drift on hero background radials */
+.hero{
+  background-size:130% 130%!important;
+  animation:v26HeroLight 18s ease-in-out infinite alternate!important;
+}
+@keyframes v26HeroLight{
+  0%{background-position:35% 15%,50% 100%,0 0}
+  100%{background-position:65% 25%,50% 90%,0 0}
+}
+/* Subtle crisp entrance pulse on floating equalizer in Screening Room */
+.vd-eq i{animation:vdBeat 1.05s ease-in-out infinite alternate!important}
+/* Scroll-reveal soft lift polish for .v26-tile */
+@media(max-width:980px){
+  .v26-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:22px 16px 14px}
+  .v26-tile:last-child{grid-column:1/-1;aspect-ratio:21/9}
+}
+@media(max-width:640px){
+  /* Fix minor right-edge clipping inside #supply-chain-lab on 390px screens */
+  #supply-chain-lab .sc-panel{padding:14px!important;min-width:0!important;max-width:100%!important;overflow:hidden!important}
+  #supply-chain-lab .sc-bar-row{grid-template-columns:96px minmax(0,1fr) 44px!important;gap:8px!important;font-size:11.5px!important}
+  #supply-chain-lab .sc-bar-row span{white-space:normal!important;overflow-wrap:anywhere!important}
+  #supply-chain-lab .sc-table{font-size:11px!important}
+  #supply-chain-lab .sc-table th,#supply-chain-lab .sc-table td{padding:6px 4px!important}
+  #supply-chain-lab .sc-kpis{gap:10px!important}
+  #supply-chain-lab .sc-kpi{padding:14px 12px!important}
+  .v26-strip{padding:18px 14px 10px}
+  #mq,.marquee div{font-size:11.5px!important;letter-spacing:.18em!important}
+}
+/* Honor accessibility: calm static fallback if OS explicitly sets reduced motion */
+@media(prefers-reduced-motion:reduce){
+  .pharaoh-emblem-bg,.pharaoh-rule svg,.hero,.vd-eq i{animation:none!important}
+  #mq,.marquee div{animation:v26Marquee 55s linear infinite!important}
+}
+</style>
+<script id="elite-v26-motion-js">
+(function(){
+  /* Ensure marquee is ALWAYS populated & smoothly running (removes stuck is-offscreen pause) */
+  var mq=document.getElementById('mq');
+  var mWrap=document.querySelector('.marquee');
+  if(mq && !mq.textContent.trim()){
+    var w='DATA & BI ✦ EXECUTIVE PRESENTATIONS ✦ BRAND & GRAPHIC DESIGN ✦ VIDEO & MOTION ✦ DECISIONS ✦ ';
+    mq.innerHTML='<span>'+w.repeat(4)+'</span><span>'+w.repeat(4)+'</span>';
+  }
+  if(mWrap){
+    mWrap.classList.remove('is-offscreen');
+    setInterval(function(){mWrap.classList.remove('is-offscreen');}, 2000);
+  }
+  /* Subtle one-shot stat entrance animation inside #about when entering viewport */
+  var aboutStats=[].slice.call(document.querySelectorAll('#about .about-proof b'));
+  if(aboutStats.length && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target;io.unobserve(el);
+        var txt=el.textContent.trim();
+        var m=txt.match(/^([\d,]+)(\+?)$/);
+        if(!m)return;
+        var target=parseInt(m[1].replace(/,/g,''),10), suf=m[2];
+        if(isNaN(target)||target<10)return;
+        var start=target>1900?target-12:0, dur=900, t0=performance.now();
+        function step(now){
+          var k=Math.min(1,(now-t0)/dur);
+          var ease=1-Math.pow(1-k,3);
+          var val=Math.round(start+(target-start)*ease);
+          el.textContent=(target>=1000 && target<1900?val.toLocaleString():val)+suf;
+          if(k<1)requestAnimationFrame(step);
+          else el.textContent=txt;
+        }
+        requestAnimationFrame(step);
+      });
+    },{threshold:.3});
+    aboutStats.forEach(function(b){io.observe(b);});
+  }
+})();
+</script><!-- /V26:CSS -->
 </body></html>
