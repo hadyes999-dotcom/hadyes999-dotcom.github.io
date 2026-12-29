@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v37+ELITE50 dashboards-and-slides-upgrade -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v37.1+ELITE50 final-polish-code-lb-decktab -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: 7 flagship case studies (NYC 311, Supply Chain SLA, UCI Online Retail II, BLS JOLTS/CES, Executive Decks) plus a 50-project library.">
@@ -1256,7 +1256,7 @@ type.onchange=function(){fill();lab();};val.onchange=lab;fill();lab();})();</scr
 <section class="violet" id="code" data-identity="data"><div class="room-num reveal">3</div><p class="world-chip reveal">WORLD 1 · DATA &amp; BI — CODE AS PROOF</p>
 <h2 class="reveal">Programming &amp;<br>Databases</h2>
 <p class="lede reveal">SQL + Python pipeline, fully implemented &amp; tested on the real NYC 311 extract: 48,593 extracted rows loaded into SQLite, every headline KPI recomputed and reconciled against the flagship workbook. Standard library only — re-run it yourself from the download in Project 3.</p>
-<div class="split reveal"><img loading="lazy" decoding="async" src="assets/v37/nyc311-exec-v37.webp" alt="NYC 311 dashboard reconciled by the SQL and Python pipeline">
+<div class="split reveal"><img loading="lazy" decoding="async" src="assets/v37/sql-pipeline-v37.webp" alt="NYC 311 SQL + Python reconciled data pipeline">
 <div><h3 style="font-family:Georgia,serif;font-size:34px;margin-bottom:14px">Extract / load / query / insight</h3>
 <p style="line-height:1.65;opacity:.88">The pipeline derives resolution hours and due-date results, then runs eight analytical queries: headline KPIs, agency, borough and channel performance, monthly trend with heating demand, top complaint types, backlog by agency and a data-quality audit. Plain-assert tests prove the numbers match the workbook exactly.</p>
 <div class="sql-flow reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0">
@@ -3111,7 +3111,7 @@ Object.keys(ids).forEach(function(id){var el=document.getElementById(id);if(el)i
 <script>
 (function(){var lb=document.getElementById('lb'),img=document.getElementById('lbImg'),cap=document.getElementById('lbCap'),items=[],idx=0;
 function collect(el){var g=el.closest('.creative-grid,.poster-row,.gallery,.arabic-grid,.graphic-grid')||el.closest('section')||document;items=[].slice.call(g.querySelectorAll('figure img'));if(items.indexOf(el)<0)items=[el];idx=items.indexOf(el)}
-function show(){var el=items[idx];img.src=el.currentSrc||el.src;if(el.dataset&&el.dataset.b64&&(el.src||'').indexOf('data:image/gif')===0&&window.b64blob){var cur=el;b64blob(el.dataset.b64).then(function(b){if(items[idx]===cur)img.src=URL.createObjectURL(b)}).catch(function(){})}img.alt=el.alt||'';var f=el.closest('figure'),c=f?f.querySelector('figcaption'):null;cap.textContent=(c?c.textContent.trim():el.alt||'')+'  ·  '+(idx+1)+' / '+items.length;document.getElementById('lbPrev').style.display=items.length>1?'flex':'none';document.getElementById('lbNext').style.display=items.length>1?'flex':'none'}
+function show(){var el=items[idx];img.src=el.currentSrc||el.src;if(el.dataset&&el.dataset.b64&&(el.src||'').indexOf('data:image/gif')===0&&window.b64blob){var cur=el;b64blob(el.dataset.b64).then(function(b){if(items[idx]===cur)img.src=URL.createObjectURL(b)}).catch(function(){})}img.alt=el.alt||'';var f=el.closest('figure'),c=f?f.querySelector('figcaption'):null;var cTxt=c?((c.innerText||c.textContent||'').replace(/\s*\n+\s*/g,' — ').replace(/\s{2,}/g,' ').trim()):(el.alt||'');cap.textContent=cTxt+'  ·  '+(idx+1)+' / '+items.length;document.getElementById('lbPrev').style.display=items.length>1?'flex':'none';document.getElementById('lbNext').style.display=items.length>1?'flex':'none'}
 function open(el){collect(el);show();lb.classList.add('open');document.body.style.overflow='hidden'}
 function close(){lb.classList.remove('open');document.body.style.overflow='';img.removeAttribute('src')}
 document.addEventListener('click',function(e){var el=e.target.closest('.creative-grid img,.poster-row img,.gallery img,.showcase-fig img,.arabic-grid img,.graphic-grid img,figure img');if(el&&(el.closest('#dlg')||el.closest('.deck-tab')||el.closest('.hero-showcase')||el.classList.contains('plane')||el.classList.contains('portrait')||el.id==='deckImg'))return;if(!el)return;e.preventDefault();open(el)},true);
@@ -6598,6 +6598,19 @@ setTimeout(function(){
   .rtl-s3-grid{grid-template-columns:1fr 1fr}
   .rtl-s4-wrap{grid-template-columns:1fr}
   .rtl-s4-arr{transform:rotate(-90deg)}
+}
+/* ELITE-v37.1: stabilize deck-tab grid against scroll translate / narrow rail overlap */
+#slides .deck-tab{
+  display:grid!important;grid-template-columns:104px minmax(0,1fr) 30px!important;
+  gap:14px!important;align-items:center!important;translate:none!important;
+  box-sizing:border-box!important;
+}
+#slides .deck-tab .deck-thumb{width:104px!important;min-width:104px!important;max-width:104px!important;flex:none!important;position:relative!important;overflow:hidden!important}
+#slides .deck-tab .deck-tab-copy{min-width:0!important;display:flex!important;flex-direction:column!important;gap:2px!important;overflow:hidden!important;text-align:left!important;padding-left:2px!important}
+#slides .deck-tab .deck-tab-copy small,#slides .deck-tab .deck-tab-copy strong{overflow-wrap:anywhere!important;white-space:normal!important;line-height:1.3!important}
+@media(max-width:640px){
+  #slides .deck-tab{grid-template-columns:82px minmax(0,1fr) 28px!important;gap:12px!important}
+  #slides .deck-tab .deck-thumb{width:82px!important;min-width:82px!important;max-width:82px!important}
 }
 </style>
 
