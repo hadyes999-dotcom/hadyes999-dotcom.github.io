@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v36+ELITE50 cinematic-data-analytics-10systems -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v36.1+ELITE50 cinematic-data-analytics-svg-fix -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: 7 flagship case studies (NYC 311, Supply Chain SLA, UCI Online Retail II, BLS JOLTS/CES, Executive Decks) plus a 50-project library.">
@@ -6159,14 +6159,14 @@ setTimeout(function(){
       var mx = Math.max.apply(null, s.data.map(function(d){return d.v;}));
       var rh = (H-16)/s.data.length;
       var out = '<svg viewBox="0 0 '+W+' '+H+'">';
-      var lblW = big ? 130 : 96, valW = big ? 84 : 58, bwMax = W - lblW - valW - 14;
+      var lblW = big ? 162 : 126, valW = big ? 84 : 56, bwMax = W - lblW - valW - 14;
       s.data.forEach(function(d,i){
         var y = 10 + i*rh, bh = Math.min(20, rh-12), w = Math.max(8, (d.v/mx)*bwMax);
         var valTxt = s.chartType==='reconcile' ? '£'+d.v.toFixed(2)+'M' : d.v.toLocaleString()+'k';
-        out += '<text x="4" y="'+(y+bh*0.76)+'" font-size="'+(big?12:10)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<text x="4" y="'+(y+bh*0.76)+'" font-size="'+(big?12:9.5)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
         out += '<rect x="'+lblW+'" y="'+y+'" width="'+bwMax+'" height="'+bh+'" rx="5" fill="'+gridCol+'"/>';
         out += '<rect class="da-hit da-draw-bar" x="'+lblW+'" y="'+y+'" width="'+w.toFixed(1)+'" height="'+bh+'" rx="5" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="'+valTxt+' · '+d.note+'"/>';
-        out += '<text x="'+(W-4)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:10)+'" font-weight="800" fill="'+ink+'">'+valTxt+'</text>';
+        out += '<text x="'+(W-4)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:9.8)+'" font-weight="800" fill="'+ink+'">'+valTxt+'</text>';
       });
       return out+'</svg>';
     }
@@ -6191,14 +6191,14 @@ setTimeout(function(){
     }
 
     if(s.chartType === 'sim'){
-      var pl=12, rh=(H-16)/s.data.length, lblW=big?210:142, bwMax=W-lblW-(big?120:72);
+      var pl=4, rh=(H-16)/s.data.length, lblW=big?236:176, bwMax=W-lblW-(big?92:52);
       var out = '<svg viewBox="0 0 '+W+' '+H+'">';
       s.data.forEach(function(d,i){
         var y=12+i*rh, bh=Math.min(20,rh-16);
-        out += '<text x="'+pl+'" y="'+(y+bh*0.76)+'" font-size="'+(big?12:9.8)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<text x="'+pl+'" y="'+(y+bh*0.76)+'" font-size="'+(big?12:9.2)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
         out += '<rect x="'+lblW+'" y="'+y+'" width="'+bwMax+'" height="'+bh+'" rx="5" fill="'+gridCol+'"/>';
         out += '<rect class="da-hit da-draw-bar" x="'+lblW+'" y="'+y+'" width="'+(d.otd/100*bwMax).toFixed(1)+'" height="'+bh+'" rx="5" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="Network OTD: '+d.otd+'% · Cairo: '+d.cairo+'% · Cost Δ: '+d.cost+' · '+d.gmv+'"/>';
-        out += '<text x="'+(W-8)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:10)+'" font-weight="800" fill="'+d.c+'">'+d.otd+'%</text>';
+        out += '<text x="'+(W-4)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:9.8)+'" font-weight="800" fill="'+d.c+'">'+d.otd+'%</text>';
       });
       return out+'</svg>';
     }
@@ -6234,12 +6234,12 @@ setTimeout(function(){
     }
 
     if(s.chartType === 'gantt'){
-      var pl = big ? 136 : 98, pw = W-pl-14, pt = 20, rh = (H-pt-8)/s.data.length;
+      var pl = big ? 156 : 124, pw = W-pl-14, pt = 20, rh = (H-pt-8)/s.data.length;
       var out = '<svg viewBox="0 0 '+W+' '+H+'">';
       for(var w=0;w<=12;w+=3){ var wx=pl+(w/12)*pw; out+='<line x1="'+wx+'" y1="'+pt+'" x2="'+wx+'" y2="'+(H-6)+'" stroke="'+gridCol+'"/><text x="'+wx+'" y="13" text-anchor="middle" font-size="9" fill="'+mut+'">W'+w+'</text>'; }
       s.data.forEach(function(d,i){
         var y=pt+i*rh+4, bh=Math.min(16,rh-10), x=pl+(d.s/12)*pw, bw=(d.d/12)*pw;
-        out += '<text x="4" y="'+(y+bh*0.8)+'" font-size="'+(big?11.5:9.2)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<text x="4" y="'+(y+bh*0.8)+'" font-size="'+(big?11.5:9.0)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
         out += '<rect x="'+x.toFixed(1)+'" y="'+y+'" width="'+bw.toFixed(1)+'" height="'+bh+'" rx="4" fill="rgba(255,255,255,0.12)"/>';
         out += '<rect class="da-hit da-draw-bar" x="'+x.toFixed(1)+'" y="'+y+'" width="'+(bw*d.p/100).toFixed(1)+'" height="'+bh+'" rx="4" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="'+d.p+'% complete · W'+d.s+'–W'+(d.s+d.d)+' · '+d.note+'"/>';
       });
