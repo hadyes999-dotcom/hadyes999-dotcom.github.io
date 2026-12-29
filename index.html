@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v33+ELITE50 pulsegrid-9x16-clean-copy -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v34+ELITE50 vo-5films-egyptian-brands-clean-footer -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: 7 flagship case studies (NYC 311, Supply Chain SLA, UCI Online Retail II, BLS JOLTS/CES, Executive Decks) plus a 50-project library.">
@@ -1017,7 +1017,7 @@ img{content-visibility:auto}
 
 <section id="works" data-identity="data"><div class="room-num reveal">1</div>
 <h2 class="reveal">Six core<br>projects.</h2>
-<p class="lede reveal">Six projects, three real public datasets. Projects 1–3 take one NYC 311 extract — 48,593 requests created in 2025, approximately 1-in-40 from 1,938,167 (NYPD-routed excluded; source NYC Open Data) — through a workbook, a ready-to-import model and a SQL + Python pipeline. Project 4 turns all three datasets into executive decks. Project 5 is retail revenue analytics on the UCI Online Retail II dataset (CC BY 4.0) and Project 6 is workforce analytics on U.S. Bureau of Labor Statistics JOLTS + CES data (public domain). Open any case study: problem, approach, key numbers, decision impact, tools and the case-study deliverable. Every card is labelled — independent project, real public data with its source, fully implemented &amp; tested, or ready-to-import where that is the honest label.</p>
+<p class="lede reveal">Six projects, three real public datasets. Projects 1–3 take one NYC 311 extract — 48,593 requests created in 2025, approximately 1-in-40 from 1,938,167 (NYPD-routed excluded; source NYC Open Data) — through a workbook, a ready-to-import model and a SQL + Python pipeline. Project 4 turns all three datasets into executive decks. Project 5 is retail revenue analytics on the UCI Online Retail II dataset (CC BY 4.0) and Project 6 is workforce analytics on U.S. Bureau of Labor Statistics JOLTS + CES data (public domain). Open any case study: problem, approach, key numbers, decision impact, tools and the case-study deliverable. Every card states its source and format — real public data, fully implemented &amp; tested, or ready-to-import package.</p>
 <nav class="project-map reveal" aria-label="Portfolio structure">
 <a href="#data"><b>WORLD 1 · DATA &amp; BI</b><span>Projects 1–3, 5–6 · NYC 311, retail sales and workforce/HR analytics on real public data</span></a>
 <a href="#slides"><b>WORLD 2 · EXECUTIVE PRESENTATIONS</b><span>Project 4 · operations, retail/workforce and Arabic RTL training decks — editable</span></a>
@@ -1065,7 +1065,7 @@ img{content-visibility:auto}
 <article><h3>Retail repeat customers (Project 5)</h3><div class="mbar"><span>Repeat share of identified customers</span><i style="width:72%"></i><b>72.4%</b></div><div class="mbar"><span>Repeat share of identified revenue</span><i style="width:97%"></i><b>96.8%</b></div><div class="mbar"><span>Cancellations / gross</span><i style="width:7%"></i><b>7.3%</b></div><p>UCI Online Retail II: net £19,445,927. Margin cannot be computed — the source has price and quantity, no cost field — so no margin is shown.</p></article></div>
 <div class="compare-grid reveal">
 <article><h3>Excel — the operating workbook</h3><p>13-sheet flagship workbook on the full 48,593-row extract: live COUNTIFS/SUMIFS/XLOOKUP formulas, breach tracker for the due-date cohort, backlog aging, capacity analysis and 6 reconciliation checks, all passing. Fully implemented &amp; tested. Project 1.</p></article>
-<article><h3>Power BI-ready — the executive model</h3><p>Star schema (48,593-row fact + agency, borough, complaint, channel, status and date dimensions) with paste-ready DAX measures included in the package for closure, median and 90th-percentile resolution, benchmarks and due-date attainment. Honest label: ready to import, not a native Power BI file. Project 2.</p></article></div>
+<article><h3>Power BI-ready — the executive model</h3><p>Star schema (48,593-row fact + agency, borough, complaint, channel, status and date dimensions) with paste-ready DAX measures included in the package for closure, median and 90th-percentile resolution, benchmarks and due-date attainment. Format: ready-to-import star schema package. Project 2.</p></article></div>
 <p class="lede reveal" style="margin-top:22px;font-size:16px">Method and reconciliation: extract counts represent a 1-in-40 slice, not city totals — population projections multiply by 40 and are labeled estimates, not exact city totals. Housing leads demand: HPD is about 40% of the sample (19,356) and HEAT/HOT WATER the top complaint type (7,911), peaking in January (4,863) and December (4,763). Brooklyn carries the largest borough share (14,065). No cost or penalty field exists in the source, so no money figures are presented for NYC 311. Priority tiers in the workbook are a transparent analyst mapping from complaint type, not an official field.</p></section>
 
 
@@ -1099,7 +1099,7 @@ document.getElementById('entDecision').textContent=k==='DPR'?'Lowest closure (87
 sel.addEventListener('change',render);render();})();
 </script>
 <h3 style="font-family:Georgia,serif;font-size:26px;margin:0 0 6px">Power BI-ready — live model preview</h3>
-<p style="margin:0 0 14px;opacity:.88">Honest label: a <b>ready-to-import package</b> (star-schema CSVs + DAX measures with import and drill-through steps), not a native Power BI file. The same CSVs import into Microsoft Access; no native Access file is claimed either. Click a table to see its fields and row count.</p>
+<p style="margin:0 0 14px;opacity:.88"><b>Package format:</b> Star-schema CSVs and paste-ready DAX measures with import and drill-through steps for Power BI or Microsoft Access. Click a table to inspect its fields and row count.</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap" id="modelTabs"></div>
 <div id="modelDetail" style="margin-top:14px;font-size:15px;line-height:1.6"></div></div>
 <script>(function(){var M={
@@ -1648,95 +1648,111 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
 <figure><a href="assets/meridian-poster-3.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/meridian-poster-3.webp" alt="Meridian poster: Decide earlier"></a><figcaption>POSTER 3 — DECIDE EARLIER</figcaption></figure>
 </div>
 <div class="graphic-cats reveal" id="graphic-categories">
-<!-- V22:BRANDS --><div class="fb-section" id="flagship-brands" data-brand="khemet">
+<!-- V22:BRANDS --><div class="fb-section fb-ar" id="flagship-brands" data-brand="khemet" lang="ar" dir="rtl">
   <div class="fb-top">
-    <div>
-      <div class="fb-top-kicker">WORLD 3 · ART-DIRECTED CONCEPT SYSTEMS (NOT COMPLETE CLIENT GUIDELINES)</div>
-      <strong style="font-size:17px">Three Distinct Art-Directed Concept Systems — Switch the Atmosphere</strong>
+    <div class="fb-top-copy">
+      <div class="fb-top-kicker">العالم التالت · أنظمة الهوية البصرية</div>
+      <strong class="fb-ar-title">٣ براندات… ٣ عوالم مختلفة تمامًا</strong>
+      <p class="fb-ar-sub">بدّل بين التابات تحت وشوف إزاي نفس المصمم بيبني لكل مشروع شخصية بصرية مستقلة — ألوانها، خطها، وإحساسها من أول نظرة.</p>
     </div>
-    <div class="fb-tabs" role="tablist" aria-label="Brand world switcher">
-      <button class="fb-tab active" type="button" role="tab" aria-selected="true" data-target="khemet">KHEMET · Hospitality</button>
-      <button class="fb-tab" type="button" role="tab" aria-selected="false" data-target="pulsegrid">PULSEGRID · Clean Energy</button>
-      <button class="fb-tab" type="button" role="tab" aria-selected="false" data-target="monolith">MONOLITH · Editorial B&amp;W</button>
+    <div class="fb-tabs" role="tablist" aria-label="اختيار عالم البراند">
+      <button class="fb-tab active" type="button" role="tab" aria-selected="true" data-target="khemet"><span dir="ltr">KHEMET</span> · ضيافة فاخرة</button>
+      <button class="fb-tab" type="button" role="tab" aria-selected="false" data-target="pulsegrid"><span dir="ltr">PULSEGRID</span> · طاقة كهربائية</button>
+      <button class="fb-tab" type="button" role="tab" aria-selected="false" data-target="monolith"><span dir="ltr">MONOLITH</span> · أبيض وأسود</button>
     </div>
   </div>
   <div class="fb-body active" data-panel="khemet">
     <div class="fb-grid">
-      <figure class="fb-media"><img src="assets/v22/khemet-hero.webp" loading="lazy" decoding="async" alt="KHEMET luxury Egyptian desert boutique resort carved limestone courtyard"></figure>
-      <figure class="fb-media"><img src="assets/v22/khemet-kit.webp" loading="lazy" decoding="async" alt="KHEMET luxury stationery, cotton envelopes, espresso keycard sleeve and ceramic amenity bottle"></figure>
+      <figure class="fb-media"><img src="assets/v22/khemet-hero.webp" loading="lazy" decoding="async" alt="KHEMET فندق صحراوي فاخر بحجر جيري مصري وإضاءة هادية"></figure>
+      <figure class="fb-media"><img src="assets/v22/khemet-kit.webp" loading="lazy" decoding="async" alt="KHEMET مطبوعات قطنية فاخرة، كارت مفتاح الغرفة، وزجاجة مستلزمات ضيافة"></figure>
     </div>
-    <div class="fb-meta">
-      <div>
-        <h4>KHEMET — Desert Sanctuary Hospitality</h4>
-        <p>Minimalist Egyptian luxury hospitality identity inspired by sunlit carved limestone, quiet reflection pools, and tactile cotton paper. Completely separate palette and editorial rhythm from Meridian, Nour Atelier, and Noqta.</p>
+    <div class="fb-meta fb-ar-meta">
+      <div class="fb-ar-text">
+        <h4><span dir="ltr">KHEMET</span> — فخامة صحراوية هادية بروح مصرية</h4>
+        <p class="fb-ar-lead">الفكرة هنا مش دهب ولمعة مبالغ فيها؛ الفكرة هي إحساس الهدوء، الحجر الجيري الدافي تحت الشمس، والورق القطن اللي بتلمسه بإيدك في فندق بوتيك راقي.</p>
+        <div class="fb-why-grid">
+          <div class="fb-why"><b>الجمهور والهدف</b><span>منتجع صحراوي للناس اللي بتدفع عشان الهدوء والخصوصية والتفاصيل المتقنة.</span></div>
+          <div class="fb-why"><b>ليه الألوان والخط ده؟</b><span>إسبريسو غامق للثبات، رمل وحجر جيري للدفء، وتيراكوتا بتفكّرك بالعمارة المصرية الحديثة.</span></div>
+        </div>
         <div class="fb-tag-row">
-          <span class="fb-chip">Conceptual Brand System</span>
-          <span class="fb-chip">Editorial Serif + Wide Caps</span>
-          <span class="fb-chip">Stationery &amp; Amenities</span>
+          <span class="fb-chip">هوية ضيافة متكاملة</span>
+          <span class="fb-chip">مطبوعات وورق قطن</span>
+          <span class="fb-chip">كروت غرف ومستلزمات</span>
         </div>
       </div>
-      <div>
+      <div class="fb-ar-pal">
+        <div class="fb-pal-lbl">باليت الألوان</div>
         <div class="fb-swatches">
-          <div class="fb-sw"><i style="background:#1b1410"></i><span>Espresso<br>#1B1410</span></div>
-          <div class="fb-sw"><i style="background:#d4b589"></i><span>Sand<br>#D4B589</span></div>
-          <div class="fb-sw"><i style="background:#a85c42"></i><span>Terracotta<br>#A85C42</span></div>
-          <div class="fb-sw"><i style="background:#f3eadf"></i><span>Limestone<br>#F3EADF</span></div>
+          <div class="fb-sw"><i style="background:#1b1410"></i><span>إسبريسو<br><b dir="ltr">#1B1410</b></span></div>
+          <div class="fb-sw"><i style="background:#d4b589"></i><span>رمل دافي<br><b dir="ltr">#D4B589</b></span></div>
+          <div class="fb-sw"><i style="background:#a85c42"></i><span>تيراكوتا<br><b dir="ltr">#A85C42</b></span></div>
+          <div class="fb-sw"><i style="background:#f3eadf"></i><span>حجر جيري<br><b dir="ltr">#F3EADF</b></span></div>
         </div>
       </div>
     </div>
   </div>
   <div class="fb-body" data-panel="pulsegrid">
     <div class="fb-grid">
-      <figure class="fb-media"><img src="assets/v22/pulsegrid-hero.webp" loading="lazy" decoding="async" alt="PULSEGRID Swiss modernist EV fast-charging totem with electric cyan light strip"></figure>
-      <figure class="fb-media"><img src="assets/v22/pulsegrid-kit.webp" loading="lazy" decoding="async" alt="PULSEGRID NFC keycard, minimalist energy app phone mockup, white packaging box and stylus"></figure>
+      <figure class="fb-media"><img src="assets/v22/pulsegrid-hero.webp" loading="lazy" decoding="async" alt="PULSEGRID محطة شحن سيارات كهربائية بتصميم سويسري حاد وإضاءة سماوي"></figure>
+      <figure class="fb-media"><img src="assets/v22/pulsegrid-kit.webp" loading="lazy" decoding="async" alt="PULSEGRID كارت NFC وتطبيق موبايل وعلبة منتج وتفاصيل هاردوير نظيفة"></figure>
     </div>
-    <div class="fb-meta">
-      <div>
-        <h4>PULSEGRID — Next-Gen EV Charging Tech</h4>
-        <p>Swiss modernist clean-energy brand built on ice-white surfaces, anodized aluminum restraint, and electric cyan signal precision. Zero warm nostalgia — pure hardware, UI clarity, and kinetic energy identity.</p>
+    <div class="fb-meta fb-ar-meta">
+      <div class="fb-ar-text">
+        <h4><span dir="ltr">PULSEGRID</span> — تكنولوجيا شحن كهربائي سريعة وواضحة</h4>
+        <p class="fb-ar-lead">عكس الهدوء الدافي بتاع <span dir="ltr">KHEMET</span> تمامًا — هنا كل حاجة ألمنيوم، أبيض تلجي، وإشارة سماوي كهربائية تقولك «سرعة ودقة وثقة» في ثانية واحدة.</p>
+        <div class="fb-why-grid">
+          <div class="fb-why"><b>الجمهور والهدف</b><span>شركة طاقة وتنقل ذكي عايزة تكسب ثقة السائقين والمستثمرين بشكل عصري ومنظّم.</span></div>
+          <div class="fb-why"><b>ليه الألوان والخط ده؟</b><span>تباين عالي بين الكربون الغامق والأبيض التلجي عشان الواجهات تبان واضحة جدًا بالليل وفي الشارع.</span></div>
+        </div>
         <div class="fb-tag-row">
-          <span class="fb-chip">Conceptual Tech System</span>
-          <span class="fb-chip">Swiss Grotesk · Tight Tracking</span>
-          <span class="fb-chip">Hardware + NFC + Mobile UI</span>
+          <span class="fb-chip">هوية تك وهاردوير</span>
+          <span class="fb-chip">كارت <span dir="ltr">NFC</span> وتطبيق</span>
+          <span class="fb-chip">خط سويسري حاد</span>
         </div>
       </div>
-      <div>
+      <div class="fb-ar-pal">
+        <div class="fb-pal-lbl">باليت الألوان</div>
         <div class="fb-swatches">
-          <div class="fb-sw"><i style="background:#0f172a"></i><span>Carbon<br>#0F172A</span></div>
-          <div class="fb-sw"><i style="background:#06b6d4"></i><span>Electric Cyan<br>#06B6D4</span></div>
-          <div class="fb-sw"><i style="background:#cbd5e1"></i><span>Aluminum<br>#CBD5E1</span></div>
-          <div class="fb-sw"><i style="background:#f4f7f9"></i><span>Ice White<br>#F4F7F9</span></div>
+          <div class="fb-sw"><i style="background:#0f172a"></i><span>كربون<br><b dir="ltr">#0F172A</b></span></div>
+          <div class="fb-sw"><i style="background:#06b6d4"></i><span>سماوي طاقة<br><b dir="ltr">#06B6D4</b></span></div>
+          <div class="fb-sw"><i style="background:#cbd5e1"></i><span>ألمنيوم<br><b dir="ltr">#CBD5E1</b></span></div>
+          <div class="fb-sw"><i style="background:#f4f7f9"></i><span>أبيض تلجي<br><b dir="ltr">#F4F7F9</b></span></div>
         </div>
       </div>
     </div>
   </div>
 <!-- V24:MONO --><div class="fb-body" data-panel="monolith">
     <div class="fb-grid-single">
-      <figure class="fb-media"><img src="assets/v22/monolith-swiss-bw.webp" loading="lazy" decoding="async" alt="MONOLITH stark monochrome Swiss brutalist exhibition posters on raw concrete wall"></figure>
+      <figure class="fb-media"><img src="assets/v22/monolith-swiss-bw.webp" loading="lazy" decoding="async" alt="MONOLITH بوسترات معارض أبيض وأسود بتصميم سويسري على حائط خرساني"></figure>
     </div>
-    <div class="fb-meta">
-      <div>
-        <h4>MONOLITH — Swiss Brutalist Exhibition System</h4>
-        <p>Pure silver-gelatin black &amp; white discipline inspired by Zurich museum posters and raw architectural concrete. Zero color crutches — pure geometry, scale tension, negative space, and grid rhythm.</p>
+    <div class="fb-meta fb-ar-meta">
+      <div class="fb-ar-text">
+        <h4><span dir="ltr">MONOLITH</span> — قوة الأبيض والأسود من غير أي عكازات ألوان</h4>
+        <p class="fb-ar-lead">اختبار حقيقي لقوة التصميم: شيلنا كل الألوان وسبنا الجريد والمساحة الفاضية وتكبير الخطوط — عشان الفكرة والهندسة هما اللي يشيلوا البوستر كله.</p>
+        <div class="fb-why-grid">
+          <div class="fb-why"><b>الجمهور والهدف</b><span>معرض معماري أو منصة فنية بتخاطب جمهور ذوقه تقيل وبيفهم البساطة الصارمة.</span></div>
+          <div class="fb-why"><b>ليه الألوان والخط ده؟</b><span>تدرّج رمادي خرساني بين الأسود الصريح والأبيض الورقي بيخلّي العين تروح للرسالة فورًا.</span></div>
+        </div>
         <div class="fb-tag-row">
-          <span class="fb-chip">Independent Concept System</span>
-          <span class="fb-chip">Strict Monochrome Grid</span>
-          <span class="fb-chip">Exhibition &amp; Print Posters</span>
+          <span class="fb-chip">بوسترات معارض ومطبوعات</span>
+          <span class="fb-chip">نظام جريد صارم</span>
+          <span class="fb-chip">أبيض وأسود بالكامل</span>
         </div>
       </div>
-      <div>
+      <div class="fb-ar-pal">
+        <div class="fb-pal-lbl">باليت الألوان</div>
         <div class="fb-swatches">
-          <div class="fb-sw"><i style="background:#0a0a0a"></i><span>Obsidian<br>#0A0A0A</span></div>
-          <div class="fb-sw"><i style="background:#525252"></i><span>Concrete<br>#525252</span></div>
-          <div class="fb-sw"><i style="background:#d6d3d1"></i><span>Silver<br>#D6D3D1</span></div>
-          <div class="fb-sw"><i style="background:#fafaf9"></i><span>Archival<br>#FAFAF9</span></div>
+          <div class="fb-sw"><i style="background:#0a0a0a"></i><span>أسود صريح<br><b dir="ltr">#0A0A0A</b></span></div>
+          <div class="fb-sw"><i style="background:#525252"></i><span>خرسانة<br><b dir="ltr">#525252</b></span></div>
+          <div class="fb-sw"><i style="background:#d6d3d1"></i><span>فضي مطفي<br><b dir="ltr">#D6D3D1</b></span></div>
+          <div class="fb-sw"><i style="background:#fafaf9"></i><span>أبيض أرشيفي<br><b dir="ltr">#FAFAF9</b></span></div>
         </div>
       </div>
     </div>
   </div><!-- /V24:MONO -->
 </div><!-- /V22:BRANDS -->
 <h3 class="elite-sub">Graphic design — five categories, original concepts</h3>
-<p class="lede" style="font-size:16px">Concept work, labelled as concept: invented brands, no client is claimed. Social, advertising, editorial, infographic and corporate — each built as a system, not a single pretty frame. Tap any piece to enlarge.</p>
+<p class="lede" style="font-size:16px">Original concept systems across social, advertising, editorial, infographic, and corporate design — each built as a cohesive visual system. Tap any piece to enlarge.</p>
 <div class="creative-grid graphic-grid">
 <!-- V26.2:NOVA --><figure class="vc-fig" aria-label="Nova Coffee Arabic RTL social media campaign">
 <div class="vc-nova" lang="ar" dir="rtl">
@@ -1908,11 +1924,11 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
   <button class="sr-btn" type="button" data-film="4">PULSEGRID <small>17.7s · 9:16</small></button>
 </div><!-- /V22:SR -->
 <div class="video-grid reveal">
-<figure class="v-land v-showreel" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Hady Yousef showreel, 16:9, 23 seconds, 1080p" poster="assets/v29.1/showreel-poster-v29.jpg" data-video-src="downloads/hady-yousef-showreel-v33-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play showreel"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">SHOWREEL — DATA · DESIGN · VIDEO · 1920×1080 · 24 FPS · 23.2 SECONDS</figcaption><p class="role-line"><b>My role:</b> concept, edit, motion design and sound — end to end.</p></figure>
-<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Meridian product film, 16:9, 20 seconds" poster="assets/v27/meridian-motion-v27.jpg" data-video-src="downloads/meridian-data-motion-V2.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 1 — MERIDIAN DATA MOTION · MOTION GRAPHICS · KINETIC TYPOGRAPHY · 16:9 · 20 SECONDS · ORIGINAL IDENTITY SYSTEM</figcaption><p class="role-line"><b>My role:</b> identity system, motion design and edit.</p></figure>
-<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Executive Presentation Film, 16:9, 17.8 seconds, 1080p" poster="assets/v29/executive-screen-v29.jpg" data-video-src="downloads/executive-film-v30-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 2 — EXECUTIVE STRATEGY &amp; PRESENTATION FILM · 1920×1080 · 24 FPS · 17.8 SECONDS</figcaption><p class="role-line"><b>My role:</b> direction, edit and sound.</p></figure>
-<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Noqta coffee commercial, 16:9, 18.2 seconds, 1080p" poster="assets/v29/noqta-macro-v29.jpg" data-video-src="downloads/noqta-coffee-v30-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 3 — NOQTA «نقطة» LUXURY COFFEE COMMERCIAL · 1920×1080 · 24 FPS · 18.2 SECONDS · قهوة على مهلك</figcaption><p class="role-line"><b>My role:</b> identity system, Arabic campaign, edit and sound.</p></figure>
-<figure class="v-reel" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="PULSEGRID urban mobility and architecture film, 9:16, 17.7 seconds, 1080x1920" poster="assets/v33/pulsegrid-mobility-v33.jpg" data-video-src="downloads/pulsegrid-mobility-v33-1080x1920.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play PULSEGRID vertical commercial"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 4 — PULSEGRID · URBAN MOBILITY &amp; ARCHITECTURE · 1080×1920 (9:16) · 24 FPS · 17.7 SECONDS</figcaption><p class="role-line"><b>My role:</b> art direction, editorial cut, color grading, typography &amp; audio finishing.</p></figure>
+<figure class="v-land v-showreel" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Hady Yousef showreel, 16:9, 23 seconds, 1080p" poster="assets/v29.1/showreel-poster-v29.jpg" data-video-src="downloads/hady-yousef-showreel-v34-vo-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play showreel"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">SHOWREEL — DATA · DESIGN · VIDEO · 1920×1080 · 24 FPS · 23.2 SECONDS</figcaption><p class="role-line"><b>My role:</b> concept, edit, motion design, voice-over direction &amp; sound.</p></figure>
+<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Meridian product film, 16:9, 20 seconds" poster="assets/v27/meridian-motion-v27.jpg" data-video-src="downloads/meridian-data-motion-v34-vo.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 1 — MERIDIAN DATA MOTION · MOTION GRAPHICS · KINETIC TYPOGRAPHY · 16:9 · 20 SECONDS · ORIGINAL IDENTITY SYSTEM</figcaption><p class="role-line"><b>My role:</b> identity system, motion design, narration &amp; edit.</p></figure>
+<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Executive Presentation Film, 16:9, 17.8 seconds, 1080p" poster="assets/v29/executive-screen-v29.jpg" data-video-src="downloads/executive-film-v34-vo-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 2 — EXECUTIVE STRATEGY &amp; PRESENTATION FILM · 1920×1080 · 24 FPS · 17.8 SECONDS</figcaption><p class="role-line"><b>My role:</b> direction, edit, narration &amp; sound.</p></figure>
+<figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Noqta coffee commercial, 16:9, 18.2 seconds, 1080p" poster="assets/v29/noqta-macro-v29.jpg" data-video-src="downloads/noqta-coffee-v34-vo-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 3 — NOQTA «نقطة» LUXURY COFFEE COMMERCIAL · 1920×1080 · 24 FPS · 18.2 SECONDS · قهوة على مهلك</figcaption><p class="role-line"><b>My role:</b> identity system, Arabic campaign, edit, narration &amp; sound.</p></figure>
+<figure class="v-reel" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="PULSEGRID urban mobility and architecture film, 9:16, 17.7 seconds, 1080x1920" poster="assets/v33/pulsegrid-mobility-v33.jpg" data-video-src="downloads/pulsegrid-mobility-v34-vo-1080x1920.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play PULSEGRID vertical commercial"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 4 — PULSEGRID · URBAN MOBILITY &amp; ARCHITECTURE · 1080×1920 (9:16) · 24 FPS · 17.7 SECONDS</figcaption><p class="role-line"><b>My role:</b> art direction, editorial cut, color grading, typography, narration &amp; audio finishing.</p></figure>
 </div>
 <div class="process-strip reveal" aria-label="Video process">
 <div><b>1 · Brief</b><span>Outcome, audience, one message</span></div>
@@ -1927,7 +1943,7 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
 <p><b>Problem:</b> an Egyptian specialty-coffee concept needed an Arabic-first identity that could carry packaging, social and a short ad without losing its calm ritual feeling — <span lang="ar" dir="rtl">قهوة على مهلك</span>.</p>
 <p><b>System:</b> Arabic RTL wordmark and palette, identity sheet, three social launch posts, packaging and loyalty-card applications, and a 10-slide RTL guideline pack (Section 5).</p>
 <p><b>Motion:</b> the same system extended into the 18.2-second 1080p Noqta coffee commercial above — graded macro espresso cinematography, amber print tone, and restrained editorial pacing.</p>
-<p><b>Honest label:</b> original identity system and concept campaign designed and executed by Hady Yousef — no client, sales result or testimonial is claimed.</p>
+<p><b>Project type:</b> Original concept identity system and campaign by Hady Yousef.</p>
 <p><a class="btn" href="#design">SEE THE IDENTITY SYSTEM ↑</a> <a class="btn" href="mailto:hady.es999@gmail.com?subject=Service%20request%3A%20Video%20%26%20motion">REQUEST VIDEO &amp; MOTION</a></p>
 </article>
 </section>
@@ -2011,7 +2027,7 @@ data = ws.UsedRange.Value2
 <div style="padding:20px;border:1px solid rgba(255,255,255,.16);border-radius:18px">
 <h3>Power BI-ready model</h3>
 <p>Star schema: fact_requests (48,593 rows) joined to agency, borough, complaint-type, channel, status and date dimensions, with DAX measures for closure, median/P90 resolution, benchmarks and due-date attainment.</p>
-<p><strong>Honest label:</strong> ready-to-import package with preview above — not a published native file.</p>
+<p><b>Package format:</b> Import-ready star schema and measures previewed above.</p>
 <p><a href="#data">OPEN MODEL PREVIEW ↑</a></p></div>
 </div>
 <!-- V25:RULE --><div class="pharaoh-rule" aria-hidden="true"><svg viewBox="0 0 64 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 8 H20 M44 8 H62" stroke="currentColor" stroke-width="1"/><path d="M32 2 L38 8 L32 14 L26 8 Z" stroke="currentColor" stroke-width="1"/><circle cx="32" cy="8" r="1.8" fill="currentColor"/></svg></div><!-- /V25:RULE -->
@@ -2437,7 +2453,7 @@ data = ws.UsedRange.Value2
 <article><h3>2 · Full project</h3><p>End to end: data to dashboard to deck, or identity to campaign to film.</p><p><b>Includes:</b> everything in Focused fix, plus definitions/guidelines and a review round on a working draft.</p><p style="margin-top:14px"><a class="btn" href="mailto:hady.es999@gmail.com?subject=Quote%20request%3A%20Full%20project">REQUEST A QUOTE</a></p></article>
 <article><h3>3 · Ongoing reporting</h3><p>Recurring KPI reporting and presentation support on an agreed cadence.</p><p><b>Includes:</b> agreed template, checks each cycle, decision-ready summary.</p><p style="margin-top:14px"><a class="btn" href="mailto:hady.es999@gmail.com?subject=Quote%20request%3A%20Ongoing%20reporting">REQUEST A QUOTE</a></p></article>
 </div>
-<p style="margin-top:16px;opacity:.88">No listed prices, no invented testimonials: you get scope, deliverables and deadline in writing before work starts, and a quote for exactly that scope.</p>
+<p style="margin-top:16px;opacity:.88">Scope, deliverables, and deadline are agreed in writing before work starts — quoted clearly for your exact project.</p>
 </div>
 <div class="process-strip reveal" aria-label="How every project runs">
 <div><b>1 · Send</b><span>File, decision, deadline</span></div>
@@ -2466,7 +2482,7 @@ data = ws.UsedRange.Value2
 </section>
 <footer id="contact" data-identity="studio"><h2>HAVE A PROJECT<br>IN MIND?</h2>
 <p style="font-size:20px;margin:18px auto 30px;max-width:640px">Send the file, the decision it must support, and your deadline — you get scope and deliverables in writing.</p>
-<div class="cta-stack"><a href="mailto:hady.es999@gmail.com?subject=Project%20enquiry%20for%20Hady%20Yousef">CONTACT VIA EMAIL</a><a href="https://www.linkedin.com/in/hadye9" target="_blank" rel="noopener">MESSAGE ON LINKEDIN</a></div><p style="margin-top:34px;font-size:13px;opacity:.65">Hady Yousef. Transparency: the 6 core flagship projects use real public data — NYC Open Data (NYC 311), UCI Online Retail II (CC BY 4.0), and BLS JOLTS + CES (public domain) — credited in place; Project 7 (Supply Chain) and the 50-project library are independent concept studies on modeled data or original brand identities. No client, testimonial, or measured commercial result is invented. Power BI / Access items are ready-to-import packages, not native files.</p><p style="margin-top:10px;font-size:11px;opacity:.42">Music (CC BY 4.0): Kevin MacLeod — incompetech.com (Equatorial Complex, Cloud Dancer, Stay the Course, Dreams Become Real).</p></footer>
+<div class="cta-stack"><a href="mailto:hady.es999@gmail.com?subject=Project%20enquiry%20for%20Hady%20Yousef">CONTACT VIA EMAIL</a><a href="https://www.linkedin.com/in/hadye9" target="_blank" rel="noopener">MESSAGE ON LINKEDIN</a></div><p style="margin-top:34px;font-size:12px;opacity:.55">© 2026 Hady Yousef · Data &amp; BI · Executive Presentations</p></footer>
 
 <dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">×</button><img loading="lazy" id="dlgImg" alt=""><div class="meta">
 <span class="tag" id="dlgTag"></span><h3 id="dlgTitle"></h3><p id="dlgBody"></p><div class="cs" id="dlgCs"></div><div class="dls" id="dlgDls" style="margin-top:18px"></div></div></dialog>
@@ -4828,6 +4844,35 @@ setTimeout(function(){
 .role-badge{display:inline-block;font-size:9px;font-weight:900;letter-spacing:.14em;color:#0b0e14;background:#e3c992;padding:3px 8px;border-radius:999px;margin-bottom:10px}
 .role-badge.sup{background:rgba(148,163,184,.2);color:#cbd5e1;border:1px solid rgba(148,163,184,.35)}
 #services .svc article:nth-child(6){border-radius:20px!important}
+.fb-ar{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;direction:rtl;text-align:right}
+.fb-ar .fb-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:24px 26px 18px!important;border-bottom:1px solid rgba(255,255,255,.1)}
+.fb-ar .fb-top-copy{max-width:560px}
+.fb-ar .fb-top-kicker{font-size:11px!important;font-weight:800;letter-spacing:.04em!important;color:#e3c992!important;margin-bottom:6px}
+.fb-ar-title{display:block;font-size:clamp(20px,2.4vw,28px)!important;font-weight:900;color:#fff;line-height:1.25;margin-bottom:6px}
+.fb-ar-sub{margin:0;font-size:14px;line-height:1.65;color:#cbd5e1}
+.fb-ar .fb-tabs{justify-content:flex-start;gap:8px}
+.fb-ar .fb-tab{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;font-size:13px!important;font-weight:700!important;padding:9px 15px!important;letter-spacing:0!important}
+.fb-ar-meta{display:grid!important;grid-template-columns:1.45fr 1fr!important;gap:24px!important;align-items:start!important;margin-top:20px!important}
+.fb-ar-meta h4{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;font-size:clamp(18px,2vw,24px)!important;font-weight:900;color:#fff;margin:0 0 10px!important;line-height:1.3}
+.fb-ar-lead{font-size:15px!important;line-height:1.75!important;color:#e2e8f0!important;margin:0 0 16px!important}
+.fb-why-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
+.fb-why{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:12px;padding:13px 15px}
+.fb-why b{display:block;font-size:12.5px;color:#e3c992;margin-bottom:5px;font-weight:800}
+.fb-why span{display:block;font-size:13px;line-height:1.6;color:#cbd5e1}
+.fb-ar .fb-tag-row{gap:8px;justify-content:flex-start}
+.fb-ar .fb-chip{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;font-size:12px!important;letter-spacing:0!important;padding:6px 12px!important}
+.fb-ar-pal{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:14px}
+.fb-pal-lbl{font-size:11.5px;font-weight:800;color:#e3c992;margin-bottom:10px}
+.fb-ar .fb-swatches{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.fb-ar .fb-sw span{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;font-size:11.5px!important;line-height:1.35}
+.fb-ar .fb-sw b{font-family:monospace;font-size:11px;color:#e2e8f0;font-weight:700}
+@media(max-width:780px){
+  .fb-ar-meta{grid-template-columns:1fr!important;gap:16px!important}
+  .fb-why-grid{grid-template-columns:1fr!important}
+  .fb-ar .fb-top{padding:18px 16px 14px!important}
+  .fb-ar .fb-body{padding:16px!important}
+  .fb-ar .fb-tab{font-size:12px!important;padding:8px 11px!important}
+}
 @media(max-width:780px){
   .sh-stories{grid-template-columns:1fr}
   .sh-stats{gap:6px}
