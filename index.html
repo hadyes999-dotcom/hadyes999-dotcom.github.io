@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v30.1+ELITE50 real-1080p-cinema-films-hide-play-fixed -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v31+ELITE50 arabic-copy-sales-hr-roles-clean -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: 7 flagship case studies (NYC 311, Supply Chain SLA, UCI Online Retail II, BLS JOLTS/CES, Executive Decks) plus a 50-project library.">
@@ -1030,7 +1030,7 @@ img{content-visibility:auto}
 <p class="kicker reveal">ABOUT · EXECUTIVE PRECISION</p><h2 class="reveal">Operations experience,<br>presented with intent.</h2><p class="lede reveal">Since 2022, Hady Yousef has turned service operations into SLA reports, KPI dashboards and executive presentations — tracking 1,000+ service requests, building workforce schedules for teams of 100–150, and training people to use the numbers.</p><div class="about-proof reveal"><div><b>2022</b><span>Professional experience since</span></div><div><b>1,000+</b><span>Service requests tracked</span></div><div><b>100–150</b><span>People in workforce schedules</span></div><div><b>Trainer</b><span>Reporting adoption &amp; handovers</span></div></div></section>
 <section class="teal" id="data" data-identity="data"><div class="room-num reveal">2</div><p class="world-chip reveal">WORLD 1 · DATA &amp; BI — PRIMARY</p>
 <h2 class="reveal">Data &amp; Business<br>Intelligence</h2>
-<p class="lede reveal">Dashboards that start from the decision. Live lab on the flagship dataset: <b>48,593 NYC 311 requests created in 2025</b> — an approximately 1-in-40 systematic extract (unique-key modulo 40) from 1,938,167 requests (NYPD-routed excluded), extracted 27 Dec 2026 from NYC Open Data (<i>311 Service Requests from 2020 to Present</i>, dataset erm2-nwe9; public data under NYC Open Data Law, source credited here and in the workbook). Independent project on real public data. Filter by agency or borough — every KPI recalculates from the reconciled aggregates in the underlying workbook.</p>
+<p class="lede reveal">Interactive drill-down on the verified 2025 NYC 311 extract summarized above (full scope &amp; methodology in <code>#nyc311-executive</code>). Pick an agency or borough — every metric recalculates from the reconciled workbook.</p>
 <div class="lab reveal"><label>View <select id="labType"><option value="agency">Agency</option><option value="borough">Borough</option></select></label>
 <label>Scope <select id="labValue"><option>All</option></select></label>
 <div class="kpis"><div class="kpi"><b id="kReq">48,593</b><span>RECORDS ANALYZED</span></div><div class="kpi"><b id="kSla">97.2%</b><span>CLOSURE RATE</span></div><div class="kpi"><b id="kMedian">60.8h</b><span>MEDIAN RESOLUTION</span></div><div class="kpi"><b id="kBack">1,353</b><span>STILL OPEN</span></div></div>
@@ -1041,6 +1041,24 @@ img{content-visibility:auto}
 <figure><img loading="lazy" decoding="async" src="assets/nyc311-dashboard-v3.jpg" alt="NYC 311 flagship workbook executive dashboard"><figcaption>1 · NYC 311 EXCEL DASHBOARD — REAL PUBLIC DATA</figcaption></figure>
 <figure><img loading="lazy" decoding="async" src="assets/retail-dashboard-v3.jpg" alt="Retail revenue analytics dashboard, UCI Online Retail II"><figcaption>5 · SALES DASHBOARD — RETAIL REVENUE · UCI ONLINE RETAIL II (CC BY 4.0)</figcaption></figure>
 <figure><img loading="lazy" decoding="async" src="assets/workforce-dashboard-v3.jpg" alt="Workforce analytics dashboard, BLS JOLTS and CES"><figcaption>6 · HR / WORKFORCE DASHBOARD — BLS JOLTS + CES (PUBLIC DOMAIN)</figcaption></figure></div>
+<div class="sh-stories reveal" aria-label="Standalone Sales and HR decision stories">
+  <article class="sh-card">
+    <span class="sh-kicker">SALES DECISION STORY · PROJECT 5 · UCI ONLINE RETAIL II</span>
+    <h4>Where real revenue leaks — and who drives 96.8% of it.</h4>
+    <p><b>Question:</b> Gross sales looked healthy, but how much evaporates in cancellations, and how concentrated is repeat demand?</p>
+    <p><b>Method:</b> Separated 1,067,371 transaction lines (Dec 2009–Dec 2011) into sales, cancellations, and adjustments — reconciled directly to the raw total. No cost field exists, so gross margin is intentionally omitted.</p>
+    <div class="sh-stats"><div><b>£19.45M</b><span>Net revenue</span></div><div><b>7.3%</b><span>Cancellations / gross</span></div><div><b>96.8%</b><span>Repeat revenue share</span></div></div>
+    <p class="sh-dec"><b>Decision:</b> Prioritize retention and SLA protection for repeat wholesale accounts (72.4% of identified customers), and audit cancellation root causes as a recoverable revenue leak — not reporting noise.</p>
+  </article>
+  <article class="sh-card hr">
+    <span class="sh-kicker">HR / WORKFORCE DECISION STORY · PROJECT 6 · BLS JOLTS + CES</span>
+    <h4>Separating voluntary quits from layoffs before setting hiring targets.</h4>
+    <p><b>Question:</b> A single headline turnover rate hides what actually drives attrition — are people leaving voluntarily or being laid off?</p>
+    <p><b>Method:</b> Modeled 70 months (Jan 2021–Oct 2026, seasonally adjusted) comparing hires, separations, quits, layoffs, and openings as a national benchmark (not a single employer).</p>
+    <div class="sh-stats"><div><b>5,202k</b><span>Oct 2026 separations</span></div><div><b>3.3%</b><span>Separations rate</span></div><div><b>63.4%</b><span>Voluntary quits share</span></div></div>
+    <p class="sh-dec"><b>Decision:</b> Benchmark retention and staffing plans against flow composition (quits vs. openings at 7,739k vs. 12,301k peak in Mar 2022) instead of reacting to one blended turnover number.</p>
+  </article>
+</div>
 <div class="chart-variety reveal">
 <article><h3>Closure outcome</h3><div class="donut"><b>97.2%</b></div><p>47,240 closed · 1,353 still open at extraction.</p></article>
 <article><h3>Resolution benchmarks (analyst-defined)</h3><div class="mbar"><span>Within 24h</span><i style="width:29%"></i><b>28.7%</b></div><div class="mbar"><span>Within 7 days</span><i style="width:70%"></i><b>69.5%</b></div><div class="mbar"><span>Within 30 days</span><i style="width:86%"></i><b>85.8%</b></div><p>Share of closed requests. Benchmarks for comparison — the source publishes due dates for one complaint type only.</p></article>
@@ -1508,7 +1526,7 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
 <p class="lede">Meridian is an original identity system designed and executed by Hady Yousef, built end to end: mark, colour system, typography, product UI, outdoor and social — one visual language, zero templates. A complete 10-slide editable guideline pack is showcased inside the case study.</p>
 <a class="coral-cta" href="#design-work">Explore the identity <span aria-hidden="true">↗</span></a>
 </div>
-<aside class="coral-metric" aria-label="Design proof"><small>Original identity systems</small><b>3</b><em>10-slide guideline pack each · Arabic RTL system included</em><div class="coral-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></aside>
+<aside class="coral-metric" aria-label="Design proof"><small>Original identity systems </small><b class="cm-val">3</b><span class="cm-sep"> · </span><em>10-slide guideline pack each · Arabic RTL system included</em><div class="coral-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></aside>
 <div class="coral-proof" aria-label="Design deliverables"><span>Identity system</span><span>Product UI</span><span>Outdoor</span><span>Social</span></div>
 </div>
 
@@ -1600,12 +1618,12 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
   <div class="vc-nqc-hdr"><b>بطاقة الولاء والمنيو</b><small>LOYALTY CARD · MENU APP</small></div>
   <div class="vc-nqc-body">
     <div class="vc-nqc-card">
-      <div class="vc-nqc-logo"><b>ن</b><small>نقطة</small></div>
+      <div class="vc-nqc-logo"><span class="vc-nqc-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none"><path d="M5 10 A7 7 0 0 0 19 10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="7" r="2.2" fill="#fff"/></svg></span><small>نقطة</small></div>
       <div class="vc-nqc-info">
         <strong>بطاقة نقطة</strong>
-        <span>اجمع ٥ أختام… والسادسة هدية</span>
-        <div class="vc-nqc-stamps">
-          <i class="on">ن</i><i class="on">ن</i><i class="on">ن</i><i class="on">ن</i><i>٥</i><i>٦</i>
+        <span>٤ أختام مكتملة من ٦ — والسادسة هدية</span>
+        <div class="vc-nqc-stamps" role="img" aria-label="4 completed stamps out of 6">
+          <i class="on" aria-hidden="true">✓</i><i class="on" aria-hidden="true">✓</i><i class="on" aria-hidden="true">✓</i><i class="on" aria-hidden="true">✓</i><i aria-hidden="true">٥</i><i aria-hidden="true">٦</i>
         </div>
         <div class="vc-nqc-tier">عضوية نقطة · المستوى الذهبي</div>
       </div>
@@ -1896,7 +1914,7 @@ document.getElementById('deckNext').addEventListener('click',function(){i=i<coun
 <figure class="v-land" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Noqta coffee commercial, 16:9, 18.2 seconds, 1080p" poster="assets/v29/noqta-macro-v29.jpg" data-video-src="downloads/noqta-coffee-v30-1080p.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play film"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 3 — NOQTA «نقطة» LUXURY COFFEE COMMERCIAL · 1920×1080 · 24 FPS · 18.2 SECONDS · قهوة على مهلك</figcaption><p class="role-line"><b>My role:</b> identity system, Arabic campaign, edit and sound.</p></figure>
 <figure class="v-reel" style="margin:0"><div class="video-shell"><video controls controlsList="nodownload" playsinline preload="none" aria-label="Aurelia luxury fashion and beauty film, 9:16, 17 seconds, 1080x1920" poster="assets/v30/aurelia-fashion-v30.jpg" data-video-src="downloads/aurelia-fashion-v30-1080x1920.mp4"></video><button class="video-play v27-play" type="button" data-play-video aria-label="Play Noqta vertical ad"><span class="v27-tri" aria-hidden="true"></span><span class="v27-plabel">PLAY</span></button></div><div class="video-status" aria-live="polite"></div><figcaption style="margin-top:12px;font-weight:800;letter-spacing:.08em;font-size:13px">FILM 4 — AURELIA · LUXURY FASHION &amp; BEAUTY CAMPAIGN · 1080×1920 (9:16) · 24 FPS · 17.0 SECONDS</figcaption><p class="role-line"><b>My role:</b> art direction, editorial cut, color grading, typography &amp; audio mix (concept edit).</p></figure>
 </div>
-<p class="reveal" style="margin-top:16px;font-size:12px;line-height:1.55;opacity:.72"><b>Footage &amp; music credits (v30 1080p edits):</b> Edited, color-graded, titled, and mastered to -14 LUFS with ffmpeg by Hady Yousef using royalty-free cinema clips (<a href="https://mixkit.co/license/" target="_blank" rel="noopener" style="color:#e3c992">Mixkit Free Video License</a>) and music by Kevin MacLeod (<a href="https://incompetech.com/" target="_blank" rel="noopener" style="color:#e3c992">incompetech.com</a>, CC BY 4.0): <i>Equatorial Complex</i>, <i>Cloud Dancer</i>, <i>Stay the Course</i>, <i>Dreams Become Real</i>. Music-led cinema edits — voice-over tracks are scripted and ready to record separately.</p>
+<p class="reveal" style="margin-top:16px;font-size:12px;line-height:1.55;opacity:.72"><b>Footage &amp; music credits (v30 1080p edits):</b> Edited, color-graded, titled, and mastered to -14 LUFS with ffmpeg by Hady Yousef using royalty-free cinema clips (<a href="https://mixkit.co/license/" target="_blank" rel="noopener" style="color:#e3c992">Mixkit Free Video License</a>) and music by Kevin MacLeod (<a href="https://incompetech.com/" target="_blank" rel="noopener" style="color:#e3c992">incompetech.com</a>, CC BY 4.0): <i>Equatorial Complex</i>, <i>Cloud Dancer</i>, <i>Stay the Course</i>, <i>Dreams Become Real</i>. Audio: music-led sound design mastered to -14 LUFS (no voice-over).</p>
 <div class="process-strip reveal" aria-label="Video process">
 <div><b>1 · Brief</b><span>Outcome, audience, one message</span></div>
 <div><b>2 · Storyboard</b><span>Shots and type planned before motion</span></div>
@@ -1936,11 +1954,12 @@ document.querySelectorAll('[data-play-video]').forEach(function(btn){
 });
 })();</script>
 <section id="skills" data-identity="studio"><div class="room-num reveal">7</div>
-<h2 class="reveal">Core skills.<br>Mapped to proof.</h2><p class="lede reveal">Data &amp; BI and executive presentations lead, code proves the analysis, and Worlds 3–4 prove brand, graphic design and motion. Every skill below maps to work you can open.</p>
-<div class="skills reveal">
-<div class="skill"><h3>DATA &amp; BI</h3><ul><li>Data Analysis</li><li>Microsoft Excel</li><li>Microsoft Power BI (ready-to-import models)</li><li>Data Visualization</li><li>KPI Reporting</li><li>Dashboards</li><li>Reporting</li></ul></div>
-<div class="skill"><h3>CODE &amp; DATABASES</h3><ul><li>SQL — working knowledge, see Project 3</li><li>Python — working knowledge, see Project 3</li><li>Microsoft Access (ready-to-import schema)</li><li>VBA</li></ul></div>
-<div class="skill"><h3>PRESENTATION</h3><ul><li>Presentation Design</li><li>Microsoft PowerPoint</li></ul></div><div class="skill"><h3>CREATIVE STUDIO</h3><ul><li>Graphic Design</li><li>Brand Identity</li><li>Video Editing</li><li>Motion Graphics</li></ul></div>
+<h2 class="reveal">Core skills.<br>By target role.</h2><p class="lede reveal">Flagship focus: <b>Data &amp; BI Analyst</b> and <b>Executive Reporting</b>. Design and motion are supporting packaging skills — never competing identities.</p>
+<div class="skills role-skills reveal">
+<div class="skill role-pri"><span class="role-badge">PRIMARY ROLE 01</span><h3>Data &amp; BI Analyst</h3><ul><li>KPI Reporting &amp; SLA Tracking</li><li>SQLite / SQL (non-negative &amp; DQ audits)</li><li>Python (reproducible pipelines)</li><li>Power BI-ready Star Schema &amp; DAX</li><li>Data Visualization &amp; Storytelling</li></ul></div>
+<div class="skill role-pri"><span class="role-badge">PRIMARY ROLE 02</span><h3>Excel &amp; Automation</h3><ul><li>Multi-sheet Operating Workbooks</li><li>XLOOKUP / SUMIFS / COUNTIFS</li><li>VBA (header-based, error-handled)</li><li>Reconciliation &amp; Backlog Aging</li><li>Access-ready relational CSV schema</li></ul></div>
+<div class="skill role-pri"><span class="role-badge">PRIMARY ROLE 03</span><h3>Executive Presentations</h3><ul><li>Action-title Narrative Decks</li><li>Boardroom &amp; Investor One-Pagers</li><li>Arabic RTL &amp; Bilingual Formatting</li><li>Evidence-first Chart Design</li><li>Decision Close with Owners</li></ul></div>
+<div class="skill role-sup"><span class="role-badge sup">SUPPORTING CRAFT</span><h3>Brand &amp; Motion Support</h3><ul><li>Visual Identity Systems &amp; Guidelines</li><li>Social, Print &amp; Editorial Layout</li><li>1080p Commercial Video Editing</li><li>Color Grading &amp; -14 LUFS Mixing</li><li>Poster &amp; Campaign Direction</li></ul></div>
 </div>
 <p class="lede reveal" style="margin-top:36px">Proof map: Data Analysis, Excel, KPI Reporting, Dashboards, Reporting → Project 1 (NYC 311 workbook) · Power BI-ready modelling, Data Visualization → Project 2 · SQL, Python → Project 3 · Presentation Design, PowerPoint → Project 4 · Retail analytics → Project 5 · Workforce analytics → Project 6 · Graphic Design, Brand Identity → Section 5 Meridian + Nour Atelier + Noqta original identity systems + five graphic-design categories · Video Editing, Motion Graphics → Section 6 showreel and films.</p>
 <div class="proof-cards reveal">
@@ -4783,4 +4802,40 @@ setTimeout(function(){
   });
 },3500);
 </script>
+<style id="elite-v31-qc">
+/* ELITE-v31: Clean text spacing, Noqta emblem, P50 hidden guard, Sales/HR stories, role skills, Arabic RTL mobile */
+.coral-metric .cm-sep{display:inline-block;width:0;height:0;overflow:hidden;opacity:0}
+.coral-metric .cm-val{margin:8px 0 4px!important}
+.vc-nqc-mark{width:24px;height:24px;border-radius:50%;background:#b3593a;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.p50-empty[hidden]{display:none!important}
+#p50Dlg .close{position:sticky!important;top:8px!important;float:right!important;z-index:30!important}
+.sh-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:28px 0 10px}
+.sh-card{background:linear-gradient(160deg,rgba(12,24,38,.94),rgba(9,14,22,.96));border:1px solid rgba(45,212,191,.34);border-radius:16px;padding:22px 24px;color:#f4efe6}
+.sh-card.hr{border-color:rgba(201,168,106,.38)}
+.sh-kicker{display:block;font-size:10px;font-weight:800;letter-spacing:.14em;color:#5eead4;margin-bottom:8px}
+.sh-card.hr .sh-kicker{color:#e3c992}
+.sh-card h4{font-family:Georgia,serif;font-size:clamp(18px,2vw,23px);line-height:1.22;margin:0 0 10px;color:#fff}
+.sh-card p{font-size:13.5px;line-height:1.58;color:#cbd5e1;margin:0 0 9px}
+.sh-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.sh-stats div{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:10px 8px;text-align:center}
+.sh-stats b{display:block;font-family:Georgia,serif;font-size:clamp(16px,1.8vw,21px);color:#fff;font-variant-numeric:tabular-nums}
+.sh-stats span{display:block;font-size:10px;color:#94a3b8;margin-top:3px;line-height:1.25}
+.sh-dec{border-top:1px solid rgba(255,255,255,.1);padding-top:10px;margin:0!important;color:#e8eef4!important}
+.role-skills .skill{position:relative}
+.role-pri{border-color:rgba(227,201,146,.42)!important}
+.role-sup{opacity:.88;border-style:dashed!important}
+.role-badge{display:inline-block;font-size:9px;font-weight:900;letter-spacing:.14em;color:#0b0e14;background:#e3c992;padding:3px 8px;border-radius:999px;margin-bottom:10px}
+.role-badge.sup{background:rgba(148,163,184,.2);color:#cbd5e1;border:1px solid rgba(148,163,184,.35)}
+@media(max-width:780px){
+  .sh-stories{grid-template-columns:1fr}
+  .sh-stats{gap:6px}
+}
+@media(max-width:440px){
+  .vc-nqc,.vc-city,.vc-nova,.vc-lumen,.vc-cj,.rtl-s5,.rtl-s6{padding:10px!important;max-width:100%!important;overflow:hidden!important}
+  .vc-nqc-body{grid-template-columns:1fr!important}
+  .vc-city-cols{grid-template-columns:1fr!important;gap:6px!important}
+  .rtl-s5-row{grid-template-columns:78px 1fr 48px!important;gap:6px!important}
+  .rtl-s6-title,.rtl-s5-titles strong{font-size:14px!important}
+}
+</style>
 </body></html>
