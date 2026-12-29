@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v35.1+ELITE50 svg-ltr-logos-mobile-collage-fix -->
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!-- build: 2026-12-29-ELITE-v36+ELITE50 cinematic-data-analytics-10systems -->
 <title>Hady Yousef — Data &amp; BI · Executive Presentations</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Data & BI and executive presentations by Hady Yousef: 7 flagship case studies (NYC 311, Supply Chain SLA, UCI Online Retail II, BLS JOLTS/CES, Executive Decks) plus a 50-project library.">
@@ -1031,6 +1031,45 @@ img{content-visibility:auto}
 <section class="teal" id="data" data-identity="data"><div class="room-num reveal">2</div><p class="world-chip reveal">WORLD 1 · DATA &amp; BI — PRIMARY</p>
 <h2 class="reveal">Data &amp; Business<br>Intelligence</h2>
 <p class="lede reveal">Interactive drill-down on the verified 2025 NYC 311 extract summarized above (full scope &amp; methodology in <code>#nyc311-executive</code>). Pick an agency or borough — every metric recalculates from the reconciled workbook.</p>
+
+<!-- ELITE-v36:CINEMATIC-DATA-STUDIO -->
+<div class="da-studio" id="daStudio" aria-label="Cinematic Data Analytics Portfolio Suite">
+  <div class="da-ambient" aria-hidden="true"></div>
+  <div class="da-grid-bg" aria-hidden="true"></div>
+
+  <div class="da-head">
+    <div class="da-head-copy">
+      <span class="da-kicker"><i></i> ENTERPRISE ANALYTICS SUITE · 10 DISTINCT SYSTEMS</span>
+      <h3 class="da-title">Ten business problems.<br><span>Ten distinct visual systems.</span></h3>
+      <p class="da-sub">Every dashboard uses its own palette, atmosphere, chart architecture, and analytical narrative — mixing verified real public datasets with clearly labeled modeled scenarios. Hover any chart for live figures, or open any system for the full 10-part case study.</p>
+    </div>
+    <div class="da-stats">
+      <div class="da-stat"><b data-da-count="10">10</b><span>Unique Systems</span></div>
+      <div class="da-stat"><b data-da-count="5">5</b><span>Real Public Modules</span></div>
+      <div class="da-stat"><b data-da-count="10">10</b><span>Chart Types</span></div>
+    </div>
+  </div>
+
+  <div class="da-filters" role="group" aria-label="Filter analytics systems">
+    <button type="button" class="da-pill active" data-da-filter="all">All 10 Systems</button>
+    <button type="button" class="da-pill" data-da-filter="real">Real Public Data (5)</button>
+    <button type="button" class="da-pill" data-da-filter="modeled">Modeled Scenarios (5)</button>
+    <button type="button" class="da-pill" data-da-filter="exec">Executive &amp; Finance</button>
+    <button type="button" class="da-pill" data-da-filter="ops">Ops &amp; Growth</button>
+  </div>
+
+  <div class="da-bento" id="daGrid"></div>
+
+  <p class="da-footnote">Data basis: <b>REAL PUBLIC DATA</b> modules trace directly to NYC Open Data (NYC 311, n=48,593), UCI Online Retail II (CC BY 4.0, 1,067,371 lines), and U.S. BLS JOLTS + CES (70 months). <b>MODELED SCENARIO</b> modules use logically consistent illustrative figures to demonstrate domain architecture — zero client results are fabricated.</p>
+</div>
+
+<dialog class="da-dlg" id="daDlg" aria-labelledby="daDlgTitle">
+  <button type="button" class="da-close" id="daClose" aria-label="Close case study">×</button>
+  <div class="da-dlg-inner" id="daDlgInner"></div>
+</dialog>
+<div class="da-tip" id="daTip" role="tooltip" hidden></div>
+<!-- /ELITE-v36:CINEMATIC-DATA-STUDIO -->
+
 <div class="lab reveal"><label>View <select id="labType"><option value="agency">Agency</option><option value="borough">Borough</option></select></label>
 <label>Scope <select id="labValue"><option>All</option></select></label>
 <div class="kpis"><div class="kpi"><b id="kReq">48,593</b><span>RECORDS ANALYZED</span></div><div class="kpi"><b id="kSla">97.2%</b><span>CLOSURE RATE</span></div><div class="kpi"><b id="kMedian">60.8h</b><span>MEDIAN RESOLUTION</span></div><div class="kpi"><b id="kBack">1,353</b><span>STILL OPEN</span></div></div>
@@ -5550,6 +5589,771 @@ setTimeout(function(){
       });
     });
   });
+})();
+</script>
+
+
+<style id="elite-v36-data-css">
+/* ELITE-v36: Cinematic Data Analytics Studio (scoped cleanly to .da-studio / #daDlg / #daTip) */
+.da-studio{
+  position:relative;overflow:hidden;margin:26px 0 38px;padding:38px 30px 30px;
+  border-radius:26px;border:1px solid rgba(227,201,146,.22);
+  background:linear-gradient(155deg,#070b14 0%,#0b1322 52%,#090e18 100%);
+  box-shadow:0 36px 90px rgba(0,0,0,.48);
+  color:#f4efe6;--mx:50%;--my:20%;
+}
+.da-ambient{
+  position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(620px circle at var(--mx) var(--my),rgba(45,212,191,.13),transparent 58%),
+             radial-gradient(540px circle at 88% 12%,rgba(227,201,146,.11),transparent 60%),
+             radial-gradient(480px circle at 10% 88%,rgba(59,130,246,.09),transparent 62%);
+  transition:background .15s linear;
+}
+.da-grid-bg{
+  position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.32;
+  background-image:linear-gradient(rgba(148,163,184,.08) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(148,163,184,.08) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:radial-gradient(ellipse 85% 75% at 50% 45%,#000 35%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 85% 75% at 50% 45%,#000 35%,transparent 100%);
+}
+.da-head,.da-filters,.da-bento,.da-footnote{position:relative;z-index:2}
+
+/* Header */
+.da-head{display:grid;grid-template-columns:1.35fr .65fr;gap:26px;align-items:end;margin-bottom:24px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.1)}
+.da-kicker{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:900;letter-spacing:.18em;color:#e3c992;margin-bottom:10px}
+.da-kicker i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 12px rgba(45,212,191,.75)}
+.da-title{font-family:Georgia,serif!important;font-size:clamp(28px,3.6vw,44px)!important;line-height:1.08!important;margin:0 0 12px!important;color:#fff!important;letter-spacing:-.02em}
+.da-title span{background:linear-gradient(90deg,#e3c992,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.da-sub{font-size:14.5px!important;line-height:1.68!important;color:#cbd5e1!important;margin:0!important;max-width:650px}
+.da-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.da-stat{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 10px;text-align:center;backdrop-filter:blur(8px)}
+.da-stat b{display:block;font-family:Georgia,serif;font-size:clamp(24px,2.5vw,32px);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.da-stat span{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;margin-top:6px;line-height:1.25}
+
+/* Filters */
+.da-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.da-pill{
+  padding:8px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.04);color:#e2e8f0;font-size:12px;font-weight:700;
+  cursor:pointer;transition:transform .2s ease,background .2s ease,border-color .2s ease,color .2s ease;
+}
+.da-pill:hover{border-color:#e3c992;transform:translateY(-1px)}
+.da-pill.active{background:#e3c992;color:#0b0e14;border-color:#e3c992}
+
+/* Bento Grid — Distinct Visual Hierarchy */
+.da-bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.da-card{
+  position:relative;overflow:hidden;border-radius:20px;padding:22px;
+  display:flex;flex-direction:column;gap:14px;
+  grid-column:span 3;
+  background:var(--c-bg);color:var(--c-ink);
+  border:1px solid var(--c-line);
+  box-shadow:0 18px 46px rgba(0,0,0,.32);
+  opacity:0;transform:translateY(22px);
+  transition:opacity .55s ease,transform .55s cubic-bezier(.22,1,.36,1),border-color .28s ease,box-shadow .28s ease;
+  --cx:50%;--cy:50%;
+}
+.da-card.in{opacity:1;transform:none}
+.da-card.is-hidden{display:none!important}
+.da-card.span-4{grid-column:span 4}
+.da-card.span-2{grid-column:span 2}
+.da-card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;transition:opacity .28s ease;
+  background:radial-gradient(360px circle at var(--cx) var(--cy),var(--c-glow),transparent 62%);
+}
+.da-card:hover::before{opacity:1}
+.da-card:hover{border-color:var(--c-acc);box-shadow:0 24px 60px rgba(0,0,0,.42)}
+.da-card>*{position:relative;z-index:1}
+
+/* Light card tweaks */
+.da-card.is-light{box-shadow:0 14px 36px rgba(2,6,23,.24)}
+.da-card.is-light:hover{box-shadow:0 22px 52px rgba(2,6,23,.32)}
+
+/* Top Row */
+.da-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.da-num{font-family:Georgia,serif;font-size:13px;font-weight:700;color:var(--c-acc);letter-spacing:.08em}
+.da-basis{
+  font-size:9.5px;font-weight:900;letter-spacing:.12em;padding:4px 9px;border-radius:999px;
+  border:1px solid var(--c-line);color:var(--c-acc);background:var(--c-chip);white-space:nowrap;
+}
+.da-title-wrap h4{font-family:Georgia,serif!important;font-size:clamp(19px,1.9vw,24px)!important;line-height:1.18!important;margin:0 0 5px!important;color:var(--c-ink)!important}
+.da-title-wrap p{font-size:13px!important;line-height:1.5!important;color:var(--c-mut)!important;margin:0!important}
+
+/* KPI Strip inside card */
+.da-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.da-kpi{background:var(--c-surf);border:1px solid var(--c-line);border-radius:11px;padding:9px 10px}
+.da-kpi b{display:block;font-family:Georgia,serif;font-size:clamp(15px,1.45vw,19px);line-height:1.15;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.da-kpi span{display:block;font-size:9.5px;color:var(--c-mut);margin-top:3px;line-height:1.25}
+
+/* Chart Stage */
+.da-chart{
+  background:var(--c-surf);border:1px solid var(--c-line);border-radius:14px;
+  padding:12px 12px 8px;min-height:164px;display:flex;flex-direction:column;justify-content:center;
+}
+.da-chart-lbl{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c-mut);margin-bottom:6px}
+.da-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.da-hit{cursor:pointer;transition:opacity .18s ease,filter .18s ease}
+.da-hit:hover{opacity:.88;filter:brightness(1.12)}
+
+/* Animated Draw */
+.da-draw-line{stroke-dasharray:1000;stroke-dashoffset:1000;transition:stroke-dashoffset 1.15s cubic-bezier(.22,1,.36,1)}
+.da-card.in .da-draw-line{stroke-dashoffset:0}
+.da-draw-bar{transform-origin:left center;transform:scaleX(0);transition:transform .85s cubic-bezier(.22,1,.36,1)}
+.da-card.in .da-draw-bar{transform:scaleX(1)}
+.da-draw-vbar{transform-origin:center bottom;transform:scaleY(0);transition:transform .85s cubic-bezier(.22,1,.36,1)}
+.da-card.in .da-draw-vbar{transform:scaleY(1)}
+.da-draw-arc{transition:stroke-dashoffset 1.25s cubic-bezier(.22,1,.36,1)}
+
+/* Card Footer */
+.da-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:4px;flex-wrap:wrap}
+.da-tools{font-size:10.5px;color:var(--c-mut);font-weight:700;letter-spacing:.03em}
+.da-open{
+  padding:8px 14px;border-radius:999px;border:1px solid var(--c-acc);
+  background:transparent;color:var(--c-acc);font-size:11.5px;font-weight:800;
+  cursor:pointer;transition:background .2s ease,color .2s ease,transform .2s ease;white-space:nowrap;
+}
+.da-open:hover{background:var(--c-acc);color:var(--c-btn-ink,#0b0e14);transform:translateY(-1px)}
+
+/* Footnote */
+.da-footnote{margin:20px 0 0;font-size:12px;line-height:1.6;color:#94a3b8;border-top:1px solid rgba(255,255,255,.09);padding-top:14px}
+.da-footnote b{color:#e3c992}
+
+/* Dynamic Hover Tooltip */
+.da-tip{
+  position:fixed;z-index:99999;pointer-events:none;max-width:250px;
+  padding:8px 11px;border-radius:10px;background:rgba(7,11,20,.96);
+  border:1px solid rgba(227,201,146,.5);color:#f8fafc;
+  font-size:12px;line-height:1.45;box-shadow:0 14px 36px rgba(0,0,0,.5);
+  backdrop-filter:blur(8px);
+}
+.da-tip[hidden]{display:none!important}
+.da-tip b{color:#e3c992;display:block;font-size:11px;letter-spacing:.05em;margin-bottom:2px}
+
+/* 10-Part Case Study Dialog */
+.da-dlg{
+  width:min(980px,94vw);max-height:90vh;padding:0;border-radius:22px;
+  border:1px solid rgba(227,201,146,.32);background:#0b111e;color:#f1f5f9;
+  box-shadow:0 40px 110px rgba(0,0,0,.72);overflow:auto;
+}
+.da-dlg::backdrop{background:rgba(3,6,12,.82);backdrop-filter:blur(6px)}
+.da-dlg[open]{animation:daPop .24s ease}
+@keyframes daPop{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+.da-close{
+  position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:30;
+  width:42px;height:42px;border-radius:50%;border:1px solid rgba(227,201,146,.5);
+  background:rgba(7,11,20,.92);color:#fff;font-size:24px;line-height:1;cursor:pointer;
+}
+.da-close:hover{background:#e3c992;color:#0b0e14}
+.da-dlg-inner{padding:26px 28px 30px;clear:both}
+.da-dlg-head{border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:16px;margin-bottom:18px}
+.da-dlg-head .da-basis{display:inline-block;margin-bottom:8px;border-color:rgba(227,201,146,.45);color:#e3c992;background:rgba(227,201,146,.1)}
+.da-dlg-head h3{font-family:Georgia,serif;font-size:clamp(24px,3vw,34px);margin:0 0 8px;color:#fff}
+.da-dlg-head p{font-size:14.5px;line-height:1.6;color:#cbd5e1;margin:0}
+.da-dlg-chart{background:var(--c-bg,#0f172a);border:1px solid var(--c-line,rgba(255,255,255,.14));border-radius:16px;padding:18px;margin-bottom:18px}
+.da-dlg-chart svg{display:block;width:100%;max-height:280px;height:auto;overflow:visible}
+.da-dlg-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.da-dlg-kpis div{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px;text-align:center}
+.da-dlg-kpis b{display:block;font-family:Georgia,serif;font-size:22px;color:#fff;font-variant-numeric:tabular-nums}
+.da-dlg-kpis span{display:block;font-size:11px;color:#94a3b8;margin-top:3px}
+.da-story-10{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.da-blk{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 16px}
+.da-blk b{display:block;font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#e3c992;margin-bottom:6px}
+.da-blk p{font-size:13.5px;line-height:1.58;color:#dbe4ee;margin:0}
+
+/* Subtle ambient glow upgrade on #supply-chain-lab */
+.sc-world{position:relative}
+.sc-world .sc-panel,.sc-world .sc-kpi{transition:border-color .25s ease,transform .25s ease}
+.sc-world .sc-panel:hover,.sc-world .sc-kpi:hover{border-color:rgba(45,212,191,.55);transform:translateY(-2px)}
+
+/* Responsive */
+@media(max-width:1080px){
+  .da-head{grid-template-columns:1fr}
+  .da-card.span-4,.da-card.span-2,.da-card{grid-column:span 3}
+}
+@media(max-width:780px){
+  .da-studio{padding:24px 14px 20px;border-radius:18px}
+  .da-bento{grid-template-columns:1fr}
+  .da-card,.da-card.span-4,.da-card.span-2{grid-column:span 1;padding:16px}
+  .da-kpis,.da-dlg-kpis,.da-story-10{grid-template-columns:1fr}
+  .da-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .da-stat{padding:10px 6px}
+  .da-dlg-inner{padding:16px 14px 22px}
+}
+@media(prefers-reduced-motion:reduce){
+  .da-card,.da-draw-line,.da-draw-bar,.da-draw-vbar,.da-draw-arc,.da-ambient{transition:none!important;animation:none!important}
+  .da-card{opacity:1!important;transform:none!important}
+  .da-draw-line{stroke-dashoffset:0!important}
+  .da-draw-bar,.da-draw-vbar{transform:none!important}
+}
+</style>
+
+
+<script id="elite-v36-data-js">
+(function(){
+  var studio = document.getElementById('daStudio');
+  var grid = document.getElementById('daGrid');
+  var dlg = document.getElementById('daDlg');
+  var dlgInner = document.getElementById('daDlgInner');
+  var tip = document.getElementById('daTip');
+  if(!studio || !grid) return;
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 10 Distinct Business Analytics Systems — Unique Themes, Real + Modeled Clearly Labeled */
+  var SYSTEMS = [
+    {
+      id:'exec', num:'01', span:'span-4', cat:'real exec', light:false,
+      basis:'REAL PUBLIC DATA · NYC 311',
+      title:'Executive BI Command',
+      sub:'Citywide 2025 service operations curve — total volume vs. seasonal heating surges.',
+      tools:'Excel · SQL · Star Schema',
+      theme:{bg:'#0a0f1a',surf:'rgba(255,255,255,.045)',ink:'#f8fafc',mut:'#94a3b8',acc:'#e3c992',btnInk:'#0b0e14',line:'rgba(227,201,146,.24)',chip:'rgba(227,201,146,.1)',glow:'rgba(227,201,146,.14)'},
+      kpis:[['48,593','2025 Requests'],['97.2%','Closure Rate'],['60.8h','Median Speed']],
+      chartLabel:'Monthly Demand vs. Heat/Hot Water',
+      chartType:'area',
+      data:[
+        {m:'Jan',v:4863,h:1686},{m:'Feb',v:3778,h:1016},{m:'Mar',v:3773,h:640},{m:'Apr',v:3659,h:430},
+        {m:'May',v:3598,h:193},{m:'Jun',v:3939,h:101},{m:'Jul',v:4194,h:73},{m:'Aug',v:3767,h:75},
+        {m:'Sep',v:3634,h:89},{m:'Oct',v:4481,h:803},{m:'Nov',v:4144,h:1199},{m:'Dec',v:4763,h:1606}
+      ],
+      story:[
+        ['01 · Business Context','Municipal service leadership overseeing 1-in-40 sampled NYC 311 demand across housing, sanitation, streets, parks, and water.'],
+        ['02 · Problem Definition','Flat annual averages mask winter heating shocks that overwhelm housing capacity between October and January.'],
+        ['03 · Analytical Objectives','Quantify monthly volatility, isolate primary seasonal drivers, and separate closure rate from true resolution speed.'],
+        ['04 · Data Preparation','Filtered 2025 extract (48,593 rows, NYPD-routed excluded), flagged 15 negative durations for data-quality reporting, standardized agencies & boroughs.'],
+        ['05 · Analytical Methodology','Non-negative SQL aggregation for mean/median, seasonal cohort indexing, and mix-adjusted comparison notes across agencies.'],
+        ['06 · Dashboard Architecture','Executive hero KPI ribbon, dual-series monthly demand curve, agency closure vs. median matrix, and borough distribution.'],
+        ['07 · Key Performance Indicators','48,593 records · 97.2% closed (47,240) · 60.8h non-negative median · 1,353 stale open backlog · 58.4% official due-date cohort.'],
+        ['08 · Business Insights','HPD absorbs ~40% of sampled demand (19,356). Heat/Hot Water peaks at 1,686 in Jan and 1,606 in Dec — driving winter backlog risk.'],
+        ['09 · Interpretation','Staffing housing queues to a flat yearly average guarantees winter breach spikes; surge scheduling belongs in Q4–Q1.'],
+        ['10 · Final Deliverables','13-sheet Excel workbook, SQLite/Python reproducible pipeline, and import-ready star-schema package.']
+      ]
+    },
+    {
+      id:'finance', num:'02', span:'span-2', cat:'modeled exec', light:true,
+      basis:'MODELED SCENARIO · P&L',
+      title:'Financial Performance & P&L',
+      sub:'Revenue-to-EBITDA waterfall isolating pricing gains vs. cost drag.',
+      tools:'Excel · Waterfall · Variance',
+      theme:{bg:'#faf8f4',surf:'#ffffff',ink:'#0f172a',mut:'#475569',acc:'#1d4ed8',btnInk:'#ffffff',line:'rgba(29,78,216,.2)',chip:'rgba(29,78,216,.08)',glow:'rgba(29,78,216,.08)'},
+      kpis:[['$12.4M','Gross Revenue'],['$9.8M','Net Revenue'],['21.4%','EBITDA Margin']],
+      chartLabel:'EBITDA Bridge ($M)',
+      chartType:'waterfall',
+      data:[
+        {l:'Gross',v:12.4,t:'base'},{l:'Returns',v:-1.4,t:'neg'},{l:'Discounts',v:-1.2,t:'neg'},
+        {l:'COGS',v:-4.9,t:'neg'},{l:'OpEx',v:-2.3,t:'neg'},{l:'EBITDA',v:2.6,t:'tot'}
+      ],
+      story:[
+        ['01 · Business Context','Modeled mid-market operating P&L built to show finance directors where gross revenue leaks before bottom-line EBITDA.'],
+        ['02 · Problem Definition','Standard income statement tables hide the relative magnitude of returns, discounting, COGS, and overhead in one dense column.'],
+        ['03 · Analytical Objectives','Present a board-ready profit bridge making every dollar lost or preserved immediately visible at a glance.'],
+        ['04 · Data Preparation','Structured illustrative ledger mapping gross sales, contra-revenue items, direct COGS, and operating expenses into reconciled bridge steps.'],
+        ['05 · Analytical Methodology','Cumulative waterfall arithmetic reconciling starting Gross Revenue ($12.4M) cleanly to Net ($9.8M) and EBITDA ($2.6M).'],
+        ['06 · Dashboard Architecture','Clean ivory editorial surface with cobalt anchor bars, crimson leak indicators, and concise variance footnotes.'],
+        ['07 · Key Performance Indicators','Gross $12.4M · Net $9.8M · Returns −$1.4M · Discounts −$1.2M · EBITDA $2.6M (21.4% of gross).'],
+        ['08 · Business Insights','Commercial leakage (returns + discounts = $2.6M) equals the entire remaining EBITDA pool — making pricing discipline high-leverage.'],
+        ['09 · Interpretation','A 20% reduction in returns and promo leakage protects more profit than chasing aggressive top-line discounting.'],
+        ['10 · Final Deliverables','Interactive variance bridge template, monthly close checklist, and executive P&L summary layout.']
+      ]
+    },
+    {
+      id:'sales', num:'03', span:'span-3', cat:'real ops', light:false,
+      basis:'REAL PUBLIC DATA · UCI RETAIL II',
+      title:'Sales & Revenue Intelligence',
+      sub:'1,067,371 UK transaction lines separating gross, cancellations, and repeat buyers.',
+      tools:'Excel · Retail · Cohort',
+      theme:{bg:'#0b1524',surf:'rgba(255,255,255,.045)',ink:'#f1f5f9',mut:'#94a3b8',acc:'#10b981',btnInk:'#052e16',line:'rgba(16,185,129,.28)',chip:'rgba(16,185,129,.12)',glow:'rgba(16,185,129,.15)'},
+      kpis:[['£19.45M','Net Revenue'],['7.3%','Cancellations'],['96.8%','Repeat Share']],
+      chartLabel:'Revenue Reconciliation (£M)',
+      chartType:'reconcile',
+      data:[
+        {l:'Gross Sales',v:20.97,c:'#10b981',note:'100% gross billed value'},
+        {l:'Cancellations',v:1.53,c:'#fb7185',note:'−£1.53M (7.3% of gross)'},
+        {l:'Net Revenue',v:19.45,c:'#38bdf8',note:'Reconciled net £19,445,927'},
+        {l:'Repeat Rev.',v:18.82,c:'#f59e0b',note:'96.8% of identified customer rev.'}
+      ],
+      story:[
+        ['01 · Business Context','UK online giftware wholesaler with 2 full years of transaction history (Dec 2009–Dec 2011, 1,067,371 lines).'],
+        ['02 · Problem Definition','Raw invoice totals mix sales, cancellations, and adjustments — inflating apparent growth and concealing buyer concentration.'],
+        ['03 · Analytical Objectives','Reconcile true net revenue, isolate cancellation drag, and measure repeat-buyer dependency.'],
+        ['04 · Data Preparation','Separated invoice prefix cancellations and non-product adjustments; verified zero cost field exists (margin intentionally omitted).'],
+        ['05 · Analytical Methodology','Tiered sales/cancellations/adjustments reconciliation to raw totals, customer ID repeat-purchase segmentation.'],
+        ['06 · Dashboard Architecture','Dark slate-emerald interface contrasting green gross growth, rose cancellations, and amber repeat concentration.'],
+        ['07 · Key Performance Indicators','Gross £20,972,595 · Cancellations −£1,526,668 (7.3%) · Net £19,445,927 · Repeat 72.4% of buyers / 96.8% of revenue.'],
+        ['08 · Business Insights','Nearly all identified revenue rests on repeat wholesale accounts — retention loss hits exponentially harder than acquisition slowdowns.'],
+        ['09 · Interpretation','Protect repeat wholesale accounts with SLA guarantees first, and audit cancellation root causes as a recoverable revenue leak.'],
+        ['10 · Final Deliverables','Fully reconciled Excel revenue workbook, customer tier summary, and executive narrative deck.']
+      ]
+    },
+    {
+      id:'hr', num:'04', span:'span-3', cat:'real ops', light:true,
+      basis:'REAL PUBLIC DATA · BLS JOLTS',
+      title:'HR & Workforce Analytics',
+      sub:'70 months separating voluntary quits from layoffs & openings benchmark.',
+      tools:'Excel · BLS API · People BI',
+      theme:{bg:'#f3f8fb',surf:'#ffffff',ink:'#0f172a',mut:'#475569',acc:'#0d9488',btnInk:'#ffffff',line:'rgba(13,148,136,.24)',chip:'rgba(13,148,136,.09)',glow:'rgba(13,148,136,.08)'},
+      kpis:[['5,202k','Separations'],['63.4%','Quits Share'],['7,739k','Openings']],
+      chartLabel:'Labor Flow Snapshot (Oct 2026, Thousands)',
+      chartType:'flow',
+      data:[
+        {l:'Job Openings',v:7739,c:'#4338ca',note:'Down from 12,301k peak (Mar 2022)'},
+        {l:'Total Separations',v:5202,c:'#0d9488',note:'3.3% national separations rate'},
+        {l:'Voluntary Quits',v:3298,c:'#14b8a6',note:'63.4% of total separations'},
+        {l:'Layoffs & Other',v:1904,c:'#64748b',note:'36.6% residual separations'}
+      ],
+      story:[
+        ['01 · Business Context','National U.S. labor benchmark built from 70 seasonally adjusted months of BLS JOLTS + CES public data (Jan 2021–Oct 2026).'],
+        ['02 · Problem Definition','Reacting to one blended turnover number leads HR teams to apply the wrong fix — retention perks vs. workforce restructuring.'],
+        ['03 · Analytical Objectives','Decompose labor movement into voluntary quits, layoffs, and open demand to anchor realistic staffing plans.'],
+        ['04 · Data Preparation','Pulled official BLS JOLTS & CES series, aligned monthly dates, computed derived quits-share ratios clearly labeled as derived.'],
+        ['05 · Analytical Methodology','Time-series decomposition comparing peak tightness (12,301k openings in Mar 2022) against current normalized flows (7,739k).'],
+        ['06 · Dashboard Architecture','Bright arctic enterprise layout pairing teal voluntary-flow bars with indigo demand benchmarks for calm executive reading.'],
+        ['07 · Key Performance Indicators','Separations 5,202k (3.3%) · Quits 63.4% share · Openings 7,739k · Historical peak 12,301k (Mar 2022).'],
+        ['08 · Business Insights','Nearly two-thirds of exits remain voluntary — confirming compensation, career growth, and manager quality drive attrition more than layoffs.'],
+        ['09 · Interpretation','Benchmark internal turnover against flow composition before setting hiring velocity or retention budgets.'],
+        ['10 · Final Deliverables','BLS-linked Excel workforce monitor, annual summary sheet, and hiring benchmark briefing slides.']
+      ]
+    },
+    {
+      id:'ops', num:'05', span:'span-2', cat:'real ops', light:false,
+      basis:'REAL PUBLIC DATA · NYC 311',
+      title:'Operations & SLA Monitor',
+      sub:'Closure gauge paired with 24h / 7d / 30d analyst speed cohorts.',
+      tools:'SQL · SLA Tracking · KPI',
+      theme:{bg:'#12141a',surf:'rgba(255,255,255,.045)',ink:'#f8fafc',mut:'#a1a1aa',acc:'#f59e0b',btnInk:'#18181b',line:'rgba(245,158,11,.28)',chip:'rgba(245,158,11,.12)',glow:'rgba(245,158,11,.14)'},
+      kpis:[['28.7%','≤ 24 Hours'],['69.5%','≤ 7 Days'],['58.4%','Due-Date SLA']],
+      chartLabel:'Closure Rate & Speed Bands',
+      chartType:'gauge',
+      data:{pct:97.2,bands:[{l:'Within 24h',v:28.7},{l:'Within 7d',v:69.5},{l:'Within 30d',v:85.8},{l:'Due-Date Met*',v:58.4}]},
+      story:[
+        ['01 · Business Context','Operational SLA audit tracking response speed and stale open backlog across NYC 311 municipal service queues.'],
+        ['02 · Problem Definition','High closure percentages hide long-tail resolution times and rare official due-date tracking (only 0.8% of sampled rows).'],
+        ['03 · Analytical Objectives','Measure cumulative speed bands cleanly after excluding negative resolution-hour anomalies.'],
+        ['04 · Data Preparation','Isolated 15 negative DOT timestamps into DQ review; enforced resolution_hours >= 0 across SQLite KPI queries.'],
+        ['05 · Analytical Methodology','Cumulative bucket distributions (24h, 7d, 30d) plus isolated due-date attainment audit on DSNY Graffiti cohort (n=389 decided).'],
+        ['06 · Dashboard Architecture','Carbon-graphite control room featuring luminous amber radial arc gauge and compact horizontal SLA progress strips.'],
+        ['07 · Key Performance Indicators','97.2% closed · 28.7% ≤24h (13,548) · 69.5% ≤7d (32,828) · 85.8% ≤30d (40,541) · 58.4% official due-date met.'],
+        ['08 · Business Insights','1,353 open items are 12–24 months stale, concentrated in DPR (371), EDC, and DHS — proving backlog aging beats headline closure %.'],
+        ['09 · Interpretation','Publish explicit due dates across all complaint categories instead of measuring SLA compliance on just 0.8% of demand.'],
+        ['10 · Final Deliverables','Reconciled SQL test suite (ALL TESTS PASS), backlog aging matrix, and SLA governance brief.']
+      ]
+    },
+    {
+      id:'supply', num:'06', span:'span-4', cat:'modeled ops', light:false,
+      basis:'MODELED SCENARIO · 5,000 ORDERS',
+      title:'Inventory & Supply Chain',
+      sub:'Before/After carrier re-routing simulation fixing Cairo 2-day SLA bottlenecks.',
+      tools:'SQLite · Python · Simulation',
+      theme:{bg:'#0c1917',surf:'rgba(255,255,255,.045)',ink:'#ecfdf5',mut:'#94a3b8',acc:'#2dd4bf',btnInk:'#042f2e',line:'rgba(45,212,191,.28)',chip:'rgba(45,212,191,.1)',glow:'rgba(45,212,191,.16)'},
+      kpis:[['60.2%','Baseline OTD'],['67.5%','50/50 Split'],['-$55.4k','Late GMV Δ']],
+      chartLabel:'Cairo Re-Routing Simulation (OTD % & Late GMV)',
+      chartType:'sim',
+      data:[
+        {l:'Baseline (Current Mix)',otd:60.2,cairo:40.1,gmv:'$311,985 late GMV',cost:'+$0.00',c:'#64748b'},
+        {l:'Recommended · 50/50 Split',otd:67.5,cairo:55.9,gmv:'-$55,384 late GMV',cost:'+$858.70',c:'#2dd4bf'},
+        {l:'Full · 100% MetroDrop',otd:68.4,cairo:58.0,gmv:'-$62,521 late GMV',cost:'+$1,048.56',c:'#fb923c'}
+      ],
+      story:[
+        ['01 · Business Context','Modeled multi-region Egyptian e-commerce fulfillment network (5,000 orders across 4 regions & 4 carriers; USD-denominated assumptions).'],
+        ['02 · Problem Definition','Cairo & Giza records the fastest average transit (2.56d) yet worst 2-day SLA performance (40.1% OTD) and $213,275 in late-order GMV.'],
+        ['03 · Analytical Objectives','Identify the carrier bottleneck and prove quantitatively whether re-routing volume improves SLA without blowing freight cost.'],
+        ['04 · Data Preparation','Seeded SQLite dataset (seed 20261228) linking order value, promise SLA, carrier cost, transit days, and delay reason codes.'],
+        ['05 · Analytical Methodology','Counterfactual Before/After simulation moving 553 Cairo CargoCore orders (2.0% OTD) into MetroDrop (75.9%) and SwiftLine (59.1%).'],
+        ['06 · Dashboard Architecture','Pine-charcoal intelligence lab comparing network & Cairo OTD lifts beside incremental freight cost deltas.'],
+        ['07 · Key Performance Indicators','Baseline 60.2% OTD · 50/50 split 67.5% (+7.2 pp) · Cost +$858.70 · Late GMV −$55,384 · Capacity +48% lift each.'],
+        ['08 · Business Insights','The 50/50 split captures 89% of the maximum late-GMV reduction while keeping carrier volume growth realistic (+48% vs. 1.95×).'],
+        ['09 · Interpretation','Confirm live carrier SLA contracts and peak sorting capacity before executing the routing split.'],
+        ['10 · Final Deliverables','Interactive 5,000-row live filter dashboard (#supply-chain-lab below), scatter quadrant, and routing simulation table.']
+      ]
+    },
+    {
+      id:'cohort', num:'07', span:'span-3', cat:'modeled ops', light:false,
+      basis:'MODELED SCENARIO · RETENTION',
+      title:'Customer Behavior & Retention',
+      sub:'Weekly cohort retention heatmap exposing early week-2 drop-off cliffs.',
+      tools:'SQL · Cohort Matrix · BI',
+      theme:{bg:'#140d21',surf:'rgba(255,255,255,.04)',ink:'#f5f3ff',mut:'#a5b4fc',acc:'#a78bfa',btnInk:'#1e1b4b',line:'rgba(167,139,250,.28)',chip:'rgba(167,139,250,.12)',glow:'rgba(167,139,250,.15)'},
+      kpis:[['62%','Avg Week 2'],['34%','Avg Week 5'],['4.1×','Top Cohort']],
+      chartLabel:'Cohort Retention Heatmap (%)',
+      chartType:'heatmap',
+      data:{
+        cols:['W1','W2','W3','W4','W5'],
+        rows:[
+          {r:'Jan',v:[100,68,52,43,38]},
+          {r:'Feb',v:[100,64,48,39,34]},
+          {r:'Mar',v:[100,59,44,35,31]},
+          {r:'Apr',v:[100,62,49,40,36]},
+          {r:'May',v:[100,57,41,33,29]}
+        ]
+      },
+      story:[
+        ['01 · Business Context','Modeled subscription/repeat commerce behavioral analytics examining retention decay across five acquisition cohorts.'],
+        ['02 · Problem Definition','Monthly active user totals look steady while quiet Week 1 → Week 2 churn forces ever-higher paid acquisition spend.'],
+        ['03 · Analytical Objectives','Expose exact onboarding cliffs so product and CRM teams fix retention before scaling top-of-funnel ads.'],
+        ['04 · Data Preparation','Illustrative cohort table indexing every signup batch at 100% in Week 1 and tracking consecutive active return percentages.'],
+        ['05 · Analytical Methodology','Heat-intensity matrix encoding retention depth directly into color luminance for instant visual pattern scanning.'],
+        ['06 · Dashboard Architecture','Plum-obsidian studio canvas with luminous violet cells, interactive cell hover tooltips, and concise drop-off KPIs.'],
+        ['07 · Key Performance Indicators','Week 2 retention avg 62% · Week 5 avg 34% · Best cohort Jan (38% at W5) · Weakest May (29% at W5).'],
+        ['08 · Business Insights','Roughly 38% of users disappear in the first 7 days — three times more than churn across Weeks 3–5 combined.'],
+        ['09 · Interpretation','Onboarding activation cues in Days 1–7 deliver the largest retention compounding effect over quarterly LTV.'],
+        ['10 · Final Deliverables','Cohort SQL template, automated heatmap matrix, and lifecycle retention playbook.']
+      ]
+    },
+    {
+      id:'marketing', num:'08', span:'span-3', cat:'modeled exec', light:true,
+      basis:'MODELED SCENARIO · FUNNEL',
+      title:'Marketing Funnel & Attribution',
+      sub:'5-stage acquisition funnel quantifying stage-by-stage leakage and win rates.',
+      tools:'Funnel BI · Attribution · KPI',
+      theme:{bg:'#ffffff',surf:'#f8fafc',ink:'#0f172a',mut:'#475569',acc:'#4f46e5',btnInk:'#ffffff',line:'rgba(79,70,229,.22)',chip:'rgba(79,70,229,.08)',glow:'rgba(79,70,229,.07)'},
+      kpis:[['2.8%','Lead → Won'],['$142','Cost / SQL'],['24.5%','MQL → SQL']],
+      chartLabel:'5-Stage Conversion Funnel',
+      chartType:'funnel',
+      data:[
+        {l:'Impressions',v:480000,lbl:'480,000',pct:'100%',c:'#4f46e5'},
+        {l:'Site Visits',v:18400,lbl:'18,400',pct:'3.8% CTR',c:'#6366f1'},
+        {l:'Leads (MQL)',v:1420,lbl:'1,420',pct:'7.7% CVR',c:'#0891b2'},
+        {l:'Qualified (SQL)',v:348,lbl:'348',pct:'24.5% pass',c:'#0d9488'},
+        {l:'Closed Won',v:40,lbl:'40',pct:'11.5% win',c:'#15803d'}
+      ],
+      story:[
+        ['01 · Business Context','Modeled B2B growth pipeline tracking full-funnel progression from paid impressions to closed revenue opportunities.'],
+        ['02 · Problem Definition','Marketing celebrates rising MQL volume while sales reports stalled qualified pipeline and shrinking conversion rates.'],
+        ['03 · Analytical Objectives','Pinpoint the tightest pass-through bottleneck across visits, leads, SQL qualification, and closing.'],
+        ['04 · Data Preparation','Illustrative CRM + ad-spend stage rollup normalized with unified stage definitions and single-touch attribution rules.'],
+        ['05 · Analytical Methodology','Proportional horizontal funnel bars paired with stage-to-stage conversion percentages on hover.'],
+        ['06 · Dashboard Architecture','Clean white studio interface with royal-indigo top-funnel bars stepping down cleanly to forest-green won deals.'],
+        ['07 · Key Performance Indicators','480k impressions → 18.4k visits (3.8%) → 1,420 MQL → 348 SQL (24.5%) → 40 won (11.5% SQL close, 2.8% lead→won).'],
+        ['08 · Business Insights','Only 1 in 4 MQLs survives qualification — tightening ad targeting beats simply buying more top-of-funnel impressions.'],
+        ['09 · Interpretation','Align campaign bidding around SQL cost ($142 modeled) rather than raw cost-per-lead to protect sales capacity.'],
+        ['10 · Final Deliverables','Full-funnel reporting sheet, stage-definition dictionary, and channel review brief.']
+      ]
+    },
+    {
+      id:'pmo', num:'09', span:'span-3', cat:'modeled exec', light:false,
+      basis:'MODELED SCENARIO · PMO',
+      title:'Project Portfolio & Delivery',
+      sub:'Milestone Gantt timeline highlighting critical-path slippage & completion %.',
+      tools:'Excel · Gantt · Risk Track',
+      theme:{bg:'#14161b',surf:'rgba(255,255,255,.045)',ink:'#f4f4f5',mut:'#a1a1aa',acc:'#d97706',btnInk:'#0b0e14',line:'rgba(217,119,6,.28)',chip:'rgba(217,119,6,.12)',glow:'rgba(217,119,6,.14)'},
+      kpis:[['78%','Portfolio Done'],['2','At-Risk Tracks'],['6 / 8','On-Schedule']],
+      chartLabel:'Program Delivery Timeline (Weeks 1–12)',
+      chartType:'gantt',
+      data:[
+        {l:'Discovery & Scope',s:0,d:3,p:100,c:'#22c55e',note:'Completed on schedule'},
+        {l:'Data Architecture',s:2,d:4,p:100,c:'#22c55e',note:'Completed W6'},
+        {l:'ETL & DQ Testing',s:4,d:4,p:82,c:'#d97706',note:'82% · +4d variance watch'},
+        {l:'Exec Dashboards',s:7,d:4,p:55,c:'#38bdf8',note:'55% · Active build'},
+        {l:'UAT & Handover',s:10,d:2,p:15,c:'#f43f5e',note:'15% · Depends on ETL sign-off'}
+      ],
+      story:[
+        ['01 · Business Context','Modeled BI transformation rollout spanning discovery, warehouse design, automated ETL, executive dashboards, and UAT.'],
+        ['02 · Problem Definition','Static status tables mark workstreams "In Progress" without showing dependency ripple effects on launch dates.'],
+        ['03 · Analytical Objectives','Give sponsors instant visibility into elapsed duration, completion %, and critical-path blockers.'],
+        ['04 · Data Preparation','Illustrative 12-week workplan structured with start week, planned span, % complete, and RAG risk indicators.'],
+        ['05 · Analytical Methodology','Proportional horizontal Gantt mapping completed vs. remaining track length with dependency alerts on tooltips.'],
+        ['06 · Dashboard Architecture','Warm titanium surface with sage-green complete milestones, copper active-risk cues, and rose downstream dependencies.'],
+        ['07 · Key Performance Indicators','78% weighted completion · 6/8 deliverables on schedule · 2 tracks flagged for active variance monitoring.'],
+        ['08 · Business Insights','A 4-day delay in ETL testing compresses UAT directly unless stakeholder reviews run in parallel during Week 9.'],
+        ['09 · Interpretation','Re-sequence dashboard QA alongside ETL edge-case sign-off to protect the Week 12 handover milestone.'],
+        ['10 · Final Deliverables','Formula-driven Excel Gantt tracker, RAG risk log, and steering-committee one-pager.']
+      ]
+    },
+    {
+      id:'excel', num:'10', span:'span-3', cat:'real exec', light:true,
+      basis:'REAL PUBLIC DATA · 13 SHEETS',
+      title:'Advanced Excel Reporting',
+      sub:'NYC 311 13-sheet flagship workbook architecture with 6/6 reconciliation checks.',
+      tools:'XLOOKUP · SUMIFS · VBA',
+      theme:{bg:'#f2fbf7',surf:'#ffffff',ink:'#064e3b',mut:'#334155',acc:'#065f46',btnInk:'#ffffff',line:'rgba(6,95,70,.24)',chip:'rgba(6,95,70,.09)',glow:'rgba(16,185,129,.08)'},
+      kpis:[['13','Live Sheets'],['6 / 6','Checks Passing'],['0','Hardcoded KPIs']],
+      chartLabel:'Workbook Architecture & Audit Matrix',
+      chartType:'matrix',
+      data:[
+        {l:'Executive Summary',r:'KPIs · Charts · Slicers',st:'PASS'},
+        {l:'Raw Extract (48,593)',r:'Frozen source · Typed cols',st:'PASS'},
+        {l:'Agency & Borough Calcs',r:'COUNTIFS / SUMIFS live',st:'PASS'},
+        {l:'Breach & Backlog Aging',r:'Due-date cohort (n=393)',st:'PASS'},
+        {l:'Capacity & DQ Audit',r:'15 neg. durations isolated',st:'PASS'},
+        {l:'6-Point Reconciliation',r:'Totals = Raw (0 variance)',st:'PASS'}
+      ],
+      story:[
+        ['01 · Business Context','Flagship operating Excel workbook engineered for repeatable monthly reporting with zero fragile manual copy-pasting.'],
+        ['02 · Problem Definition','Most spreadsheets mix raw data, formulas, and visual outputs on one messy tab — breaking silently on every refresh.'],
+        ['03 · Analytical Objectives','Separate raw intake, transformation, checks, and executive visuals into a self-auditing 13-sheet architecture.'],
+        ['04 · Data Preparation','Imported 48,593-row NYC 311 extract with strict data types, lookup dimensions, and documented analyst priority tiers.'],
+        ['05 · Analytical Methodology','Header-referenced Excel formulas (XLOOKUP, COUNTIFS, SUMIFS), error-handled VBA module, and 6 automated reconciliation checks.'],
+        ['06 · Dashboard Architecture','Clean forest-emerald blueprint layout visualizing workbook layers and live check statuses at a glance.'],
+        ['07 · Key Performance Indicators','13 structured sheets · 6/6 automated checks PASS · 0 hardcoded summary totals · 48,593 rows reconciled cleanly.'],
+        ['08 · Business Insights','Built-in check flags immediately expose negative timestamps, duplicate IDs, and unmapped channels before decks reach executives.'],
+        ['09 · Interpretation','Architecture matters as much as visuals: teams trust a workbook they can audit in 30 seconds and refresh safely.'],
+        ['10 · Final Deliverables','Fully implemented & tested Excel operating workbook, VBA automation notes, and handover guide.']
+      ]
+    }
+  ];
+
+  /* Tooltip Helpers */
+  function showTip(ev, title, body){
+    if(!tip) return;
+    tip.innerHTML = '<b>'+title+'</b>'+body;
+    tip.hidden = false;
+    var x = Math.min(window.innerWidth - 260, ev.clientX + 14);
+    var y = Math.max(12, ev.clientY - 58);
+    tip.style.left = Math.max(10, x) + 'px';
+    tip.style.top = y + 'px';
+  }
+  function hideTip(){ if(tip) tip.hidden = true; }
+
+  /* Chart SVG Builders */
+  function buildSVG(s, big){
+    var W = big ? 760 : 420, H = big ? 235 : 148;
+    var a = s.theme.acc, ink = s.theme.ink, mut = s.theme.mut;
+    var gridCol = s.light ? 'rgba(15,23,42,0.09)' : 'rgba(255,255,255,0.09)';
+
+    if(s.chartType === 'area'){
+      var pl=34,pr=12,pt=16,pb=24,pw=W-pl-pr,ph=H-pt-pb,mx=5200;
+      var vPts = s.data.map(function(d,i){ return [pl+i*(pw/11), pt+ph-(d.v/mx)*ph]; });
+      var hPts = s.data.map(function(d,i){ return [pl+i*(pw/11), pt+ph-(d.h/mx)*ph]; });
+      var vPath = vPts.map(function(p,i){ return (i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1); }).join(' ');
+      var hPath = hPts.map(function(p,i){ return (i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1); }).join(' ');
+      var vArea = vPath+' L'+vPts[11][0].toFixed(1)+' '+(pt+ph)+' L'+pl+' '+(pt+ph)+' Z';
+      var hArea = hPath+' L'+hPts[11][0].toFixed(1)+' '+(pt+ph)+' L'+pl+' '+(pt+ph)+' Z';
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      for(var g=0;g<=3;g++){ var gy=pt+g*(ph/3); out+='<line x1="'+pl+'" y1="'+gy+'" x2="'+(W-pr)+'" y2="'+gy+'" stroke="'+gridCol+'"/>'; }
+      out += '<path d="'+vArea+'" fill="rgba(227,201,146,0.14)"/>';
+      out += '<path d="'+hArea+'" fill="rgba(45,212,191,0.22)"/>';
+      out += '<path class="da-draw-line" d="'+vPath+'" fill="none" stroke="#e3c992" stroke-width="2.4"/>';
+      out += '<path class="da-draw-line" d="'+hPath+'" fill="none" stroke="#2dd4bf" stroke-width="2"/>';
+      s.data.forEach(function(d,i){
+        var p=vPts[i], hp=hPts[i];
+        out += '<circle class="da-hit" cx="'+p[0]+'" cy="'+p[1]+'" r="'+(big?5:3.8)+'" fill="#e3c992" data-tt="'+d.m+' 2025" data-tb="Total: '+d.v.toLocaleString()+' · Heat/HW: '+d.h.toLocaleString()+'"/>';
+        out += '<circle class="da-hit" cx="'+hp[0]+'" cy="'+hp[1]+'" r="'+(big?4:3)+'" fill="#2dd4bf" data-tt="'+d.m+' Heat/HW" data-tb="'+d.h.toLocaleString()+' requests ('+Math.round(d.h/d.v*100)+'% of month)"/>';
+        if(big || i%2===0 || i===11) out += '<text x="'+p[0]+'" y="'+(H-6)+'" text-anchor="middle" font-size="'+(big?11:9.5)+'" fill="'+mut+'">'+d.m+'</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'waterfall'){
+      var pl=18,pr=12,pt=18,pb=28,pw=W-pl-pr,ph=H-pt-pb,mx=13.5;
+      var bw = pw/s.data.length - 10, run = 0;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      for(var g=0;g<=3;g++){ var gy=pt+g*(ph/3); out+='<line x1="'+pl+'" y1="'+gy+'" x2="'+(W-pr)+'" y2="'+gy+'" stroke="'+gridCol+'"/>'; }
+      s.data.forEach(function(d,i){
+        var x = pl + i*(pw/s.data.length) + 5;
+        var y0, h, col;
+        if(d.t==='base' || d.t==='tot'){
+          h = (d.v/mx)*ph; y0 = pt+ph-h; col = '#1d4ed8';
+          if(d.t==='base') run = d.v;
+        } else {
+          h = (Math.abs(d.v)/mx)*ph; y0 = pt+ph-(run/mx)*ph; run += d.v; col = '#be123c';
+        }
+        out += '<rect class="da-hit da-draw-vbar" x="'+x.toFixed(1)+'" y="'+y0.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(4,h).toFixed(1)+'" rx="4" fill="'+col+'" data-tt="'+d.l+'" data-tb="'+(d.v>0?'$'+d.v.toFixed(1)+'M':'−$'+Math.abs(d.v).toFixed(1)+'M')+' (modeled P&L)"/>';
+        out += '<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y0-4).toFixed(1)+'" text-anchor="middle" font-size="'+(big?11:9)+'" font-weight="700" fill="'+ink+'">'+(d.v>0?d.v.toFixed(1):d.v.toFixed(1))+'</text>';
+        out += '<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="'+(big?11:8.8)+'" fill="'+mut+'">'+d.l+'</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'reconcile' || s.chartType === 'flow'){
+      var mx = Math.max.apply(null, s.data.map(function(d){return d.v;}));
+      var rh = (H-16)/s.data.length;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      var lblW = big ? 130 : 96, valW = big ? 84 : 58, bwMax = W - lblW - valW - 14;
+      s.data.forEach(function(d,i){
+        var y = 10 + i*rh, bh = Math.min(20, rh-12), w = Math.max(8, (d.v/mx)*bwMax);
+        var valTxt = s.chartType==='reconcile' ? '£'+d.v.toFixed(2)+'M' : d.v.toLocaleString()+'k';
+        out += '<text x="4" y="'+(y+bh*0.76)+'" font-size="'+(big?12:10)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<rect x="'+lblW+'" y="'+y+'" width="'+bwMax+'" height="'+bh+'" rx="5" fill="'+gridCol+'"/>';
+        out += '<rect class="da-hit da-draw-bar" x="'+lblW+'" y="'+y+'" width="'+w.toFixed(1)+'" height="'+bh+'" rx="5" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="'+valTxt+' · '+d.note+'"/>';
+        out += '<text x="'+(W-4)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:10)+'" font-weight="800" fill="'+ink+'">'+valTxt+'</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'gauge'){
+      var r = big ? 76 : 48, cx = big ? 120 : 72, cy = big ? 125 : 80;
+      var circ = 2*Math.PI*r, dash = circ * (s.data.pct/100);
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      out += '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="'+(big?14:10)+'"/>';
+      out += '<circle class="da-hit da-draw-arc" cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="none" stroke="#f59e0b" stroke-width="'+(big?14:10)+'" stroke-linecap="round" stroke-dasharray="'+dash.toFixed(1)+' '+circ.toFixed(1)+'" transform="rotate(-90 '+cx+' '+cy+')" data-tt="Closure Rate" data-tb="97.2% closed (47,240 of 48,593)"/>';
+      out += '<text x="'+cx+'" y="'+(cy+6)+'" text-anchor="middle" font-family="Georgia,serif" font-size="'+(big?30:20)+'" font-weight="700" fill="#fff">'+s.data.pct+'%</text>';
+      out += '<text x="'+cx+'" y="'+(cy+(big?26:19))+'" text-anchor="middle" font-size="'+(big?10:8)+'" fill="'+mut+'">CLOSED</text>';
+      var bx = big ? 250 : 148, bwMax = W - bx - (big?60:44), rowH = big ? 40 : 28, topY = big ? 38 : 22;
+      s.data.bands.forEach(function(b,i){
+        var y = topY + i*rowH, w = (b.v/100)*bwMax;
+        out += '<text x="'+bx+'" y="'+y+'" font-size="'+(big?12:9.5)+'" fill="'+ink+'">'+b.l+'</text>';
+        out += '<rect x="'+bx+'" y="'+(y+5)+'" width="'+bwMax+'" height="'+(big?10:7)+'" rx="4" fill="rgba(255,255,255,0.1)"/>';
+        out += '<rect class="da-hit da-draw-bar" x="'+bx+'" y="'+(y+5)+'" width="'+w.toFixed(1)+'" height="'+(big?10:7)+'" rx="4" fill="'+(i===3?'#fb7185':'#f59e0b')+'" data-tt="'+b.l+'" data-tb="'+b.v+'% attainment"/>';
+        out += '<text x="'+(W-6)+'" y="'+(y+(big?14:11))+'" text-anchor="end" font-size="'+(big?12:9.5)+'" font-weight="800" fill="'+ink+'">'+b.v+'%</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'sim'){
+      var pl=12, rh=(H-16)/s.data.length, lblW=big?210:142, bwMax=W-lblW-(big?120:72);
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      s.data.forEach(function(d,i){
+        var y=12+i*rh, bh=Math.min(20,rh-16);
+        out += '<text x="'+pl+'" y="'+(y+bh*0.76)+'" font-size="'+(big?12:9.8)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<rect x="'+lblW+'" y="'+y+'" width="'+bwMax+'" height="'+bh+'" rx="5" fill="'+gridCol+'"/>';
+        out += '<rect class="da-hit da-draw-bar" x="'+lblW+'" y="'+y+'" width="'+(d.otd/100*bwMax).toFixed(1)+'" height="'+bh+'" rx="5" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="Network OTD: '+d.otd+'% · Cairo: '+d.cairo+'% · Cost Δ: '+d.cost+' · '+d.gmv+'"/>';
+        out += '<text x="'+(W-8)+'" y="'+(y+bh*0.76)+'" text-anchor="end" font-size="'+(big?12:10)+'" font-weight="800" fill="'+d.c+'">'+d.otd+'%</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'heatmap'){
+      var rows = s.data.rows, cols = s.data.cols;
+      var pl = big ? 58 : 40, pt = 22, cw = (W-pl-10)/cols.length, ch = (H-pt-8)/rows.length;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      cols.forEach(function(c,j){ out += '<text x="'+(pl+j*cw+cw/2)+'" y="14" text-anchor="middle" font-size="'+(big?11:9.5)+'" font-weight="700" fill="'+mut+'">'+c+'</text>'; });
+      rows.forEach(function(row,i){
+        out += '<text x="'+(pl-8)+'" y="'+(pt+i*ch+ch*0.62)+'" text-anchor="end" font-size="'+(big?11.5:9.5)+'" font-weight="700" fill="'+ink+'">'+row.r+'</text>';
+        row.v.forEach(function(val,j){
+          var op = (0.14 + (val/100)*0.78).toFixed(2);
+          out += '<rect class="da-hit" x="'+(pl+j*cw+2)+'" y="'+(pt+i*ch+2)+'" width="'+(cw-4)+'" height="'+(ch-4)+'" rx="5" fill="rgba(167,139,250,'+op+')" data-tt="'+row.r+' · '+cols[j]+'" data-tb="'+val+'% retained (modeled cohort)"/>';
+          out += '<text x="'+(pl+j*cw+cw/2)+'" y="'+(pt+i*ch+ch*0.62)+'" text-anchor="middle" font-size="'+(big?11:9)+'" font-weight="800" fill="'+(val>55?'#0b0e14':'#f5f3ff')+'">'+val+'%</text>';
+        });
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'funnel'){
+      var rh = (H-14)/s.data.length, center = W*0.54, maxW = W*0.56;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      s.data.forEach(function(d,i){
+        var y = 8+i*rh, bh = Math.min(20,rh-6);
+        var w = maxW * (1 - i*0.16);
+        out += '<text x="4" y="'+(y+bh*0.72)+'" font-size="'+(big?11.5:9.5)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<rect class="da-hit da-draw-bar" x="'+(center-w/2).toFixed(1)+'" y="'+y+'" width="'+w.toFixed(1)+'" height="'+bh+'" rx="5" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="'+d.lbl+' ('+d.pct+')"/>';
+        out += '<text x="'+center.toFixed(1)+'" y="'+(y+bh*0.72)+'" text-anchor="middle" font-size="'+(big?11:9)+'" font-weight="800" fill="#fff">'+d.lbl+'</text>';
+        out += '<text x="'+(W-4)+'" y="'+(y+bh*0.72)+'" text-anchor="end" font-size="'+(big?10.5:8.8)+'" font-weight="700" fill="'+mut+'">'+d.pct+'</text>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'gantt'){
+      var pl = big ? 136 : 98, pw = W-pl-14, pt = 20, rh = (H-pt-8)/s.data.length;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      for(var w=0;w<=12;w+=3){ var wx=pl+(w/12)*pw; out+='<line x1="'+wx+'" y1="'+pt+'" x2="'+wx+'" y2="'+(H-6)+'" stroke="'+gridCol+'"/><text x="'+wx+'" y="13" text-anchor="middle" font-size="9" fill="'+mut+'">W'+w+'</text>'; }
+      s.data.forEach(function(d,i){
+        var y=pt+i*rh+4, bh=Math.min(16,rh-10), x=pl+(d.s/12)*pw, bw=(d.d/12)*pw;
+        out += '<text x="4" y="'+(y+bh*0.8)+'" font-size="'+(big?11.5:9.2)+'" font-weight="700" fill="'+ink+'">'+d.l+'</text>';
+        out += '<rect x="'+x.toFixed(1)+'" y="'+y+'" width="'+bw.toFixed(1)+'" height="'+bh+'" rx="4" fill="rgba(255,255,255,0.12)"/>';
+        out += '<rect class="da-hit da-draw-bar" x="'+x.toFixed(1)+'" y="'+y+'" width="'+(bw*d.p/100).toFixed(1)+'" height="'+bh+'" rx="4" fill="'+d.c+'" data-tt="'+d.l+'" data-tb="'+d.p+'% complete · W'+d.s+'–W'+(d.s+d.d)+' · '+d.note+'"/>';
+      });
+      return out+'</svg>';
+    }
+
+    if(s.chartType === 'matrix'){
+      var rh = (H-10)/s.data.length;
+      var out = '<svg viewBox="0 0 '+W+' '+H+'">';
+      s.data.forEach(function(d,i){
+        var y=6+i*rh, bh=rh-4;
+        out += '<rect class="da-hit" x="2" y="'+y+'" width="'+(W-4)+'" height="'+bh+'" rx="6" fill="'+(i%2?'rgba(6,95,70,0.06)':'rgba(6,95,70,0.025)')+'" stroke="'+gridCol+'" data-tt="'+d.l+'" data-tb="'+d.r+' — Status: '+d.st+'"/>';
+        out += '<text x="12" y="'+(y+bh*0.64)+'" font-size="'+(big?12:9.6)+'" font-weight="800" fill="'+ink+'">'+d.l+'</text>';
+        out += '<text x="'+(W-(big?76:54))+'" y="'+(y+bh*0.64)+'" text-anchor="end" font-size="'+(big?11:8.6)+'" fill="'+mut+'">'+d.r+'</text>';
+        out += '<rect x="'+(W-(big?62:44))+'" y="'+(y+bh*0.2)+'" width="'+(big?52:38)+'" height="'+(bh*0.6)+'" rx="999" fill="#065f46"/>';
+        out += '<text x="'+(W-(big?36:25))+'" y="'+(y+bh*0.62)+'" text-anchor="middle" font-size="'+(big?10:8)+'" font-weight="900" fill="#ecfdf5">'+d.st+'</text>';
+      });
+      return out+'</svg>';
+    }
+    return '';
+  }
+
+  /* Render all 10 Cards */
+  grid.innerHTML = SYSTEMS.map(function(s){
+    var st = '--c-bg:'+s.theme.bg+';--c-surf:'+s.theme.surf+';--c-ink:'+s.theme.ink+';--c-mut:'+s.theme.mut+
+             ';--c-acc:'+s.theme.acc+';--c-btn-ink:'+s.theme.btnInk+';--c-line:'+s.theme.line+
+             ';--c-chip:'+s.theme.chip+';--c-glow:'+s.theme.glow;
+    return '<article class="da-card '+s.span+(s.light?' is-light':'')+'" data-da-cat="'+s.cat+'" data-da-id="'+s.id+'" style="'+st+'">'+
+      '<div class="da-top"><span class="da-num">'+s.num+' / 10</span><span class="da-basis">'+s.basis+'</span></div>'+
+      '<div class="da-title-wrap"><h4>'+s.title+'</h4><p>'+s.sub+'</p></div>'+
+      '<div class="da-kpis">'+s.kpis.map(function(k){ return '<div class="da-kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'; }).join('')+'</div>'+
+      '<div class="da-chart"><div class="da-chart-lbl"><span>'+s.chartLabel+'</span><span>Hover for data</span></div>'+buildSVG(s,false)+'</div>'+
+      '<div class="da-foot"><span class="da-tools">'+s.tools+'</span><button type="button" class="da-open" data-da-open="'+s.id+'">Explore Case Study →</button></div>'+
+    '</article>';
+  }).join('');
+
+  /* Global Tooltip Binding */
+  function bindTips(scope){
+    scope.querySelectorAll('[data-tt]').forEach(function(el){
+      el.addEventListener('pointermove', function(e){ showTip(e, el.dataset.tt, el.dataset.tb); });
+      el.addEventListener('pointerleave', hideTip);
+    });
+  }
+  bindTips(grid);
+
+  /* Pointer-Reactive Ambient Spotlight */
+  if(!reduceMotion){
+    studio.addEventListener('pointermove', function(e){
+      var r = studio.getBoundingClientRect();
+      studio.style.setProperty('--mx', ((e.clientX - r.left)/r.width*100).toFixed(1)+'%');
+      studio.style.setProperty('--my', ((e.clientY - r.top)/r.height*100).toFixed(1)+'%');
+    });
+    grid.querySelectorAll('.da-card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        card.style.setProperty('--cx', ((e.clientX - r.left)/r.width*100).toFixed(1)+'%');
+        card.style.setProperty('--cy', ((e.clientY - r.top)/r.height*100).toFixed(1)+'%');
+      });
+    });
+  }
+
+  /* Scroll-based Reveal + Chart Draw */
+  var cards = [].slice.call(grid.querySelectorAll('.da-card'));
+  if(reduceMotion || !('IntersectionObserver' in window)){
+    cards.forEach(function(c){ c.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      });
+    }, {threshold:0.12});
+    cards.forEach(function(c){ io.observe(c); });
+    setTimeout(function(){ cards.forEach(function(c){ c.classList.add('in'); }); }, 2800);
+  }
+
+  /* Filter Pills */
+  studio.querySelectorAll('[data-da-filter]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.dataset.daFilter;
+      studio.querySelectorAll('[data-da-filter]').forEach(function(x){ x.classList.toggle('active', x===btn); });
+      cards.forEach(function(c){
+        var match = f==='all' || (' '+c.dataset.daCat+' ').indexOf(' '+f+' ') > -1;
+        c.classList.toggle('is-hidden', !match);
+        if(match) c.classList.add('in');
+      });
+    });
+  });
+
+  /* 10-Part Case Study Dialog */
+  function openCase(id){
+    var s = SYSTEMS.find(function(x){ return x.id===id; });
+    if(!s || !dlg) return;
+    var st = '--c-bg:'+s.theme.bg+';--c-surf:'+s.theme.surf+';--c-ink:'+s.theme.ink+';--c-mut:'+s.theme.mut+
+             ';--c-acc:'+s.theme.acc+';--c-line:'+s.theme.line;
+    dlgInner.innerHTML =
+      '<div class="da-dlg-head"><span class="da-basis">'+s.basis+'</span><h3>'+s.num+' · '+s.title+'</h3><p>'+s.sub+'</p></div>'+
+      '<div class="da-dlg-chart" style="'+st+'">'+buildSVG(s,true)+'</div>'+
+      '<div class="da-dlg-kpis">'+s.kpis.map(function(k){ return '<div><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'; }).join('')+'</div>'+
+      '<div class="da-story-10">'+s.story.map(function(b){ return '<div class="da-blk"><b>'+b[0]+'</b><p>'+b[1]+'</p></div>'; }).join('')+'</div>';
+    bindTips(dlgInner);
+    dlg.querySelectorAll('.da-draw-line').forEach(function(p){ p.style.strokeDashoffset='0'; });
+    dlg.querySelectorAll('.da-draw-bar,.da-draw-vbar').forEach(function(b){ b.style.transform='none'; });
+    if(typeof dlg.showModal === 'function') dlg.showModal();
+    else dlg.setAttribute('open','');
+  }
+  grid.addEventListener('click', function(e){
+    var b = e.target.closest('[data-da-open]');
+    if(b) openCase(b.dataset.daOpen);
+  });
+  var closeBtn = document.getElementById('daClose');
+  if(closeBtn) closeBtn.addEventListener('click', function(){ hideTip(); dlg.close(); });
+  if(dlg) dlg.addEventListener('click', function(e){ if(e.target===dlg){ hideTip(); dlg.close(); } });
 })();
 </script>
 
